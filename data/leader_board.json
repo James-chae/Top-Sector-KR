@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-11-30",
-    "generated_at_kst": "2026-11-30 09:21:20",
+    "generated_at_kst": "2026-11-30 09:31:21",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 1,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 76.4",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 76.0",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,9 +25,9 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 76.4,
+      "score": 76.0,
       "leaders": 3,
-      "avg_change_pct": 5.82
+      "avg_change_pct": 5.36
     }
   ],
   "leaders": [
@@ -35,45 +35,45 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1193000,
-      "change_value": 83000,
-      "change_pct": 7.48,
-      "volume": 720524,
-      "trading_value_okrw": 8595.0,
+      "price": 1188000,
+      "change_value": 78000,
+      "change_pct": 7.03,
+      "volume": 869442,
+      "trading_value_okrw": 10328.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 73.2,
+      "score": 72.8,
       "rank": 1
     },
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 185400,
-      "change_value": 6300,
-      "change_pct": 3.52,
-      "volume": 2983573,
-      "trading_value_okrw": 5531.0,
+      "price": 184600,
+      "change_value": 5500,
+      "change_pct": 3.07,
+      "volume": 3594374,
+      "trading_value_okrw": 6635.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 48.5,
+      "score": 47.9,
       "rank": 2
     },
     {
       "code": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 874000,
-      "change_value": 53000,
-      "change_pct": 6.46,
-      "volume": 165067,
-      "trading_value_okrw": 1442.0,
+      "price": 870000,
+      "change_value": 49000,
+      "change_pct": 5.97,
+      "volume": 203377,
+      "trading_value_okrw": 1769.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 17.5,
+      "score": 17.3,
       "rank": 3
     }
   ]

@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-11-30",
-    "generated_at_kst": "2026-11-30 09:11:21",
+    "generated_at_kst": "2026-11-30 09:16:21",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 2,
+    "leader_count": 3,
     "sector_count": 1,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 84.5",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 76.6",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,9 +25,9 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 84.5,
-      "leaders": 2,
-      "avg_change_pct": 4.89
+      "score": 76.6,
+      "leaders": 3,
+      "avg_change_pct": 5.38
     }
   ],
   "leaders": [
@@ -35,31 +35,46 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1185000,
-      "change_value": 75000,
-      "change_pct": 6.76,
-      "volume": 478590,
-      "trading_value_okrw": 5671.0,
+      "price": 1185500,
+      "change_value": 75500,
+      "change_pct": 6.8,
+      "volume": 609558,
+      "trading_value_okrw": 7226.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 72.3,
+      "score": 72.5,
       "rank": 1
     },
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 184500,
-      "change_value": 5400,
-      "change_pct": 3.02,
-      "volume": 2039620,
-      "trading_value_okrw": 3763.0,
+      "price": 184900,
+      "change_value": 5800,
+      "change_pct": 3.24,
+      "volume": 2643165,
+      "trading_value_okrw": 4887.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 48.6,
+      "score": 50.1,
       "rank": 2
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "price": 871000,
+      "change_value": 50000,
+      "change_pct": 6.09,
+      "volume": 139158,
+      "trading_value_okrw": 1212.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 17.1,
+      "rank": 3
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "meta": {
     "trade_date": "2026-12-01",
-    "generated_at_kst": "2026-12-01 15:56:20",
+    "generated_at_kst": "2026-12-01 16:01:22",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 18,
+    "leader_count": 19,
     "sector_count": 8,
     "market_bias": "반도체 중심 강세 / 상위섹터 점수 59.5",
     "filtered_etf": "ETF 제외 적용",
@@ -31,9 +31,9 @@
     },
     {
       "sector": "양자암호",
-      "score": 35.9,
+      "score": 36.7,
       "leaders": 2,
-      "avg_change_pct": 13.42
+      "avg_change_pct": 14.09
     },
     {
       "sector": "지주사",
@@ -54,6 +54,12 @@
       "avg_change_pct": 2.67
     },
     {
+      "sector": "로봇",
+      "score": 19.5,
+      "leaders": 2,
+      "avg_change_pct": 1.31
+    },
+    {
       "sector": "조선",
       "score": 19.4,
       "leaders": 1,
@@ -64,12 +70,6 @@
       "score": 18.8,
       "leaders": 1,
       "avg_change_pct": 6.85
-    },
-    {
-      "sector": "IT서비스",
-      "score": 15.0,
-      "leaders": 1,
-      "avg_change_pct": 3.65
     }
   ],
   "leaders": [
@@ -80,8 +80,8 @@
       "price": 1260000,
       "change_value": 23000,
       "change_pct": 1.86,
-      "volume": 4783877,
-      "trading_value_okrw": 60276.0,
+      "volume": 4784778,
+      "trading_value_okrw": 60288.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
@@ -92,15 +92,15 @@
       "code": "456010",
       "name": "아이씨티케이",
       "market": "KOSDAQ",
-      "price": 28200,
-      "change_value": 5000,
-      "change_pct": 21.55,
-      "volume": 6427881,
-      "trading_value_okrw": 1812.0,
+      "price": 28400,
+      "change_value": 5200,
+      "change_pct": 22.41,
+      "volume": 6433704,
+      "trading_value_okrw": 1827.0,
       "sector1": "기타",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 24.6,
+      "score": 25.4,
       "rank": 2
     },
     {
@@ -110,7 +110,7 @@
       "price": 941000,
       "change_value": 26000,
       "change_pct": 2.84,
-      "volume": 1025722,
+      "volume": 1025724,
       "trading_value_okrw": 9652.0,
       "sector1": "반도체",
       "sector2": "",
@@ -122,15 +122,15 @@
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 19530,
-      "change_value": 980,
-      "change_pct": 5.28,
-      "volume": 13311165,
-      "trading_value_okrw": 2599.0,
+      "price": 19620,
+      "change_value": 1070,
+      "change_pct": 5.77,
+      "volume": 13316820,
+      "trading_value_okrw": 2612.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 10.3,
+      "score": 10.8,
       "rank": 4
     },
     {
@@ -200,8 +200,8 @@
       "price": 157900,
       "change_value": 2000,
       "change_pct": 1.28,
-      "volume": 3299343,
-      "trading_value_okrw": 5209.0,
+      "volume": 3300380,
+      "trading_value_okrw": 5211.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
@@ -254,6 +254,21 @@
       "rank": 12
     },
     {
+      "code": "053800",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "price": 184700,
+      "change_value": 6700,
+      "change_pct": 3.76,
+      "volume": 789537,
+      "trading_value_okrw": 1458.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 5.5,
+      "rank": 13
+    },
+    {
       "code": "034730",
       "name": "SK",
       "market": "KOSPI",
@@ -266,21 +281,6 @@
       "sector2": "",
       "sector": "지주사",
       "score": 5.4,
-      "rank": 13
-    },
-    {
-      "code": "053800",
-      "name": "안랩",
-      "market": "KOSDAQ",
-      "price": 184500,
-      "change_value": 6500,
-      "change_pct": 3.65,
-      "volume": 789525,
-      "trading_value_okrw": 1456.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 5.3,
       "rank": 14
     },
     {
@@ -299,18 +299,18 @@
       "rank": 15
     },
     {
-      "code": "277810",
-      "name": "레인보우로보틱스",
+      "code": "030530",
+      "name": "원익홀딩스",
       "market": "KOSDAQ",
-      "price": 584000,
-      "change_value": 11000,
-      "change_pct": 1.92,
-      "volume": 271984,
-      "trading_value_okrw": 1588.0,
+      "price": 33400,
+      "change_value": 350,
+      "change_pct": 1.06,
+      "volume": 4832335,
+      "trading_value_okrw": 1613.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 3.7,
+      "score": 3.6,
       "rank": 16
     },
     {
@@ -329,6 +329,21 @@
       "rank": 17
     },
     {
+      "code": "277810",
+      "name": "레인보우로보틱스",
+      "market": "KOSDAQ",
+      "price": 582000,
+      "change_value": 9000,
+      "change_pct": 1.57,
+      "volume": 272007,
+      "trading_value_okrw": 1583.0,
+      "sector1": "로봇",
+      "sector2": "",
+      "sector": "로봇",
+      "score": 3.3,
+      "rank": 18
+    },
+    {
       "code": "012450",
       "name": "한화에어로스페이스",
       "market": "KOSPI",
@@ -341,7 +356,7 @@
       "sector2": "",
       "sector": "방산",
       "score": 2.6,
-      "rank": 18
+      "rank": 19
     }
   ]
 }

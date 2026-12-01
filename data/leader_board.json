@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-01",
-    "generated_at_kst": "2026-12-01 09:41:20",
+    "generated_at_kst": "2026-12-01 09:46:21",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 3,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 85.1",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 85.3",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,19 +25,19 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 85.1,
+      "score": 85.3,
       "leaders": 1,
-      "avg_change_pct": 1.46
+      "avg_change_pct": 1.62
     },
     {
       "sector": "양자암호",
-      "score": 26.8,
+      "score": 29.3,
       "leaders": 1,
-      "avg_change_pct": 4.15
+      "avg_change_pct": 6.52
     },
     {
       "sector": "지주사",
-      "score": 16.2,
+      "score": 16.1,
       "leaders": 1,
       "avg_change_pct": 1.56
     }
@@ -47,30 +47,30 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1255000,
-      "change_value": 18000,
-      "change_pct": 1.46,
-      "volume": 957763,
-      "trading_value_okrw": 12019.0,
+      "price": 1257000,
+      "change_value": 20000,
+      "change_pct": 1.62,
+      "volume": 1016947,
+      "trading_value_okrw": 12783.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 67.1,
+      "score": 67.3,
       "rank": 1
     },
     {
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 19320,
-      "change_value": 770,
-      "change_pct": 4.15,
-      "volume": 7621658,
-      "trading_value_okrw": 1472.0,
+      "price": 19760,
+      "change_value": 1210,
+      "change_pct": 6.52,
+      "volume": 7883022,
+      "trading_value_okrw": 1557.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 17.1,
+      "score": 19.4,
       "rank": 2
     },
     {
@@ -80,12 +80,12 @@
       "price": 782000,
       "change_value": 12000,
       "change_pct": 1.56,
-      "volume": 138391,
-      "trading_value_okrw": 1082.0,
+      "volume": 142670,
+      "trading_value_okrw": 1115.0,
       "sector1": "지주사",
       "sector2": "",
       "sector": "지주사",
-      "score": 7.5,
+      "score": 7.3,
       "rank": 3
     }
   ]

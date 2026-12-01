@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-01",
-    "generated_at_kst": "2026-12-01 09:21:20",
+    "generated_at_kst": "2026-12-01 09:26:20",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 2,
-    "sector_count": 2,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 84.9",
+    "leader_count": 1,
+    "sector_count": 1,
+    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 30.4",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,48 +24,27 @@
   },
   "top_sectors": [
     {
-      "sector": "반도체",
-      "score": 84.9,
-      "leaders": 1,
-      "avg_change_pct": 1.29
-    },
-    {
       "sector": "양자암호",
-      "score": 28.6,
+      "score": 30.4,
       "leaders": 1,
-      "avg_change_pct": 5.88
+      "avg_change_pct": 7.55
     }
   ],
   "leaders": [
     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1253000,
-      "change_value": 16000,
-      "change_pct": 1.29,
-      "volume": 639268,
-      "trading_value_okrw": 8010.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 66.9,
-      "rank": 1
-    },
-    {
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 19640,
-      "change_value": 1090,
-      "change_pct": 5.88,
-      "volume": 5628189,
-      "trading_value_okrw": 1105.0,
+      "price": 19950,
+      "change_value": 1400,
+      "change_pct": 7.55,
+      "volume": 6223392,
+      "trading_value_okrw": 1241.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 19.9,
-      "rank": 2
+      "score": 21.3,
+      "rank": 1
     }
   ]
 }

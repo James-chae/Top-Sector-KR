@@ -1,10 +1,10 @@
 {
   "meta": {
     "trade_date": "2026-12-01",
-    "generated_at_kst": "2026-12-01 15:31:21",
+    "generated_at_kst": "2026-12-01 15:36:21",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 16,
+    "leader_count": 18,
     "sector_count": 8,
     "market_bias": "반도체 중심 강세 / 상위섹터 점수 59.5",
     "filtered_etf": "ETF 제외 적용",
@@ -37,15 +37,21 @@
     },
     {
       "sector": "지주사",
-      "score": 30.6,
+      "score": 31.8,
       "leaders": 2,
-      "avg_change_pct": 3.85
+      "avg_change_pct": 4.36
     },
     {
       "sector": "전력",
-      "score": 23.3,
+      "score": 29.2,
+      "leaders": 3,
+      "avg_change_pct": 6.03
+    },
+    {
+      "sector": "금융",
+      "score": 19.6,
       "leaders": 2,
-      "avg_change_pct": 6.06
+      "avg_change_pct": 2.67
     },
     {
       "sector": "조선",
@@ -55,7 +61,7 @@
     },
     {
       "sector": "화장품",
-      "score": 18.5,
+      "score": 18.8,
       "leaders": 1,
       "avg_change_pct": 6.85
     },
@@ -64,12 +70,6 @@
       "score": 15.0,
       "leaders": 1,
       "avg_change_pct": 3.65
-    },
-    {
-      "sector": "원전",
-      "score": 14.2,
-      "leaders": 1,
-      "avg_change_pct": 3.42
     }
   ],
   "leaders": [
@@ -134,6 +134,21 @@
       "rank": 4
     },
     {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "market": "KOSPI",
+      "price": 805000,
+      "change_value": 35000,
+      "change_pct": 4.55,
+      "volume": 634766,
+      "trading_value_okrw": 5109.0,
+      "sector1": "지주사",
+      "sector2": "",
+      "sector": "지주사",
+      "score": 10.2,
+      "rank": 5
+    },
+    {
       "code": "010140",
       "name": "삼성중공업",
       "market": "KOSPI",
@@ -146,7 +161,7 @@
       "sector2": "",
       "sector": "조선",
       "score": 9.8,
-      "rank": 5
+      "rank": 6
     },
     {
       "code": "010120",
@@ -161,21 +176,6 @@
       "sector2": "",
       "sector": "전력",
       "score": 9.2,
-      "rank": 6
-    },
-    {
-      "code": "402340",
-      "name": "SK스퀘어",
-      "market": "KOSPI",
-      "price": 800000,
-      "change_value": 30000,
-      "change_pct": 3.9,
-      "volume": 579774,
-      "trading_value_okrw": 4638.0,
-      "sector1": "지주사",
-      "sector2": "",
-      "sector": "지주사",
-      "score": 9.0,
       "rank": 7
     },
     {
@@ -185,12 +185,12 @@
       "price": 327500,
       "change_value": 21000,
       "change_pct": 6.85,
-      "volume": 476656,
-      "trading_value_okrw": 1561.0,
+      "volume": 496992,
+      "trading_value_okrw": 1627.0,
       "sector1": "화장품",
       "sector2": "",
       "sector": "화장품",
-      "score": 8.6,
+      "score": 8.7,
       "rank": 8
     },
     {
@@ -209,19 +209,64 @@
       "rank": 9
     },
     {
+      "code": "267260",
+      "name": "HD현대일렉트릭",
+      "market": "KOSPI",
+      "price": 480000,
+      "change_value": 27000,
+      "change_pct": 5.96,
+      "volume": 222912,
+      "trading_value_okrw": 1069.0,
+      "sector1": "전력",
+      "sector2": "",
+      "sector": "전력",
+      "score": 7.2,
+      "rank": 10
+    },
+    {
       "code": "298040",
       "name": "효성중공업",
       "market": "KOSPI",
       "price": 1985000,
       "change_value": 90000,
       "change_pct": 4.75,
-      "volume": 58070,
-      "trading_value_okrw": 1152.0,
+      "volume": 61193,
+      "trading_value_okrw": 1214.0,
       "sector1": "전력",
       "sector2": "",
       "sector": "전력",
-      "score": 6.0,
-      "rank": 10
+      "score": 6.1,
+      "rank": 11
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "price": 48500,
+      "change_value": 1700,
+      "change_pct": 3.63,
+      "volume": 2721811,
+      "trading_value_okrw": 1320.0,
+      "sector1": "원전",
+      "sector2": "",
+      "sector": "원전",
+      "score": 5.5,
+      "rank": 12
+    },
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "KOSPI",
+      "price": 549000,
+      "change_value": 22000,
+      "change_pct": 4.17,
+      "volume": 204357,
+      "trading_value_okrw": 1121.0,
+      "sector1": "지주사",
+      "sector2": "",
+      "sector": "지주사",
+      "score": 5.4,
+      "rank": 13
     },
     {
       "code": "053800",
@@ -236,52 +281,22 @@
       "sector2": "",
       "sector": "IT서비스",
       "score": 5.3,
-      "rank": 11
-    },
-    {
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "market": "KOSPI",
-      "price": 48400,
-      "change_value": 1600,
-      "change_pct": 3.42,
-      "volume": 2536944,
-      "trading_value_okrw": 1227.0,
-      "sector1": "원전",
-      "sector2": "",
-      "sector": "원전",
-      "score": 5.2,
-      "rank": 12
-    },
-    {
-      "code": "034730",
-      "name": "SK",
-      "market": "KOSPI",
-      "price": 547000,
-      "change_value": 20000,
-      "change_pct": 3.8,
-      "volume": 187536,
-      "trading_value_okrw": 1025.0,
-      "sector1": "지주사",
-      "sector2": "",
-      "sector": "지주사",
-      "score": 4.9,
-      "rank": 13
+      "rank": 14
     },
     {
       "code": "105560",
       "name": "KB금융",
       "market": "KOSPI",
-      "price": 149700,
-      "change_value": 4300,
-      "change_pct": 2.96,
-      "volume": 798687,
-      "trading_value_okrw": 1195.0,
+      "price": 150100,
+      "change_value": 4700,
+      "change_pct": 3.23,
+      "volume": 924356,
+      "trading_value_okrw": 1387.0,
       "sector1": "금융",
       "sector2": "",
       "sector": "금융",
-      "score": 4.4,
-      "rank": 14
+      "score": 4.9,
+      "rank": 15
     },
     {
       "code": "277810",
@@ -296,7 +311,22 @@
       "sector2": "",
       "sector": "로봇",
       "score": 3.7,
-      "rank": 15
+      "rank": 16
+    },
+    {
+      "code": "086790",
+      "name": "하나금융지주",
+      "market": "KOSPI",
+      "price": 121100,
+      "change_value": 2500,
+      "change_pct": 2.11,
+      "volume": 915227,
+      "trading_value_okrw": 1108.0,
+      "sector1": "금융",
+      "sector2": "",
+      "sector": "금융",
+      "score": 3.5,
+      "rank": 17
     },
     {
       "code": "012450",
@@ -311,7 +341,7 @@
       "sector2": "",
       "sector": "방산",
       "score": 2.6,
-      "rank": 16
+      "rank": 18
     }
   ]
 }

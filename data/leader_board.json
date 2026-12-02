@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-02",
-    "generated_at_kst": "2026-12-02 15:29:00",
+    "generated_at_kst": "2026-12-02 15:31:18",
     "mode": "closing",
     "session_state": "",
     "leader_count": 10,
     "sector_count": 5,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 61.6",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 74.8",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,31 +25,31 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 61.6,
+      "score": 74.8,
       "leaders": 3,
-      "avg_change_pct": 4.27
+      "avg_change_pct": 3.13
     },
     {
       "sector": "전력",
-      "score": 46.2,
+      "score": 46.1,
       "leaders": 3,
       "avg_change_pct": 15.7
     },
     {
       "sector": "지주사",
-      "score": 33.6,
+      "score": 33.3,
       "leaders": 2,
       "avg_change_pct": 4.4
     },
     {
       "sector": "통신",
-      "score": 16.8,
+      "score": 16.7,
       "leaders": 1,
       "avg_change_pct": 1.93
     },
     {
       "sector": "2차전지",
-      "score": 15.4,
+      "score": 15.3,
       "leaders": 1,
       "avg_change_pct": 5.25
     }
@@ -59,16 +59,31 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1284000,
-      "change_value": 24000,
-      "change_pct": 1.9,
-      "volume": 3414487,
-      "trading_value_okrw": 43842.0,
+      "price": 1291000,
+      "change_value": 31000,
+      "change_pct": 2.46,
+      "volume": 3600847,
+      "trading_value_okrw": 46486.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 67.5,
+      "score": 68.1,
       "rank": 1
+    },
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "price": 195500,
+      "change_value": 2300,
+      "change_pct": 1.19,
+      "volume": 15727807,
+      "trading_value_okrw": 30747.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 47.0,
+      "rank": 2
     },
     {
       "code": "006340",
@@ -77,13 +92,13 @@
       "price": 11020,
       "change_value": 2540,
       "change_pct": 29.95,
-      "volume": 28289742,
-      "trading_value_okrw": 3117.0,
+      "volume": 28331679,
+      "trading_value_okrw": 3122.0,
       "sector1": "전력",
       "sector2": "",
       "sector": "전력",
-      "score": 39.6,
-      "rank": 2
+      "score": 39.3,
+      "rank": 3
     },
     {
       "code": "009150",
@@ -92,13 +107,13 @@
       "price": 995000,
       "change_value": 54000,
       "change_pct": 5.74,
-      "volume": 929814,
-      "trading_value_okrw": 9251.0,
+      "volume": 968480,
+      "trading_value_okrw": 9636.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 19.6,
-      "rank": 3
+      "score": 19.4,
+      "rank": 4
     },
     {
       "code": "402340",
@@ -112,8 +127,8 @@
       "sector1": "지주사",
       "sector2": "",
       "sector": "지주사",
-      "score": 12.1,
-      "rank": 4
+      "score": 11.6,
+      "rank": 5
     },
     {
       "code": "062040",
@@ -127,8 +142,8 @@
       "sector1": "전력",
       "sector2": "",
       "sector": "전력",
-      "score": 11.6,
-      "rank": 5
+      "score": 11.5,
+      "rank": 6
     },
     {
       "code": "010120",
@@ -137,13 +152,13 @@
       "price": 151700,
       "change_value": 10400,
       "change_pct": 7.36,
-      "volume": 1152974,
-      "trading_value_okrw": 1749.0,
+      "volume": 1176257,
+      "trading_value_okrw": 1784.0,
       "sector1": "전력",
       "sector2": "",
       "sector": "전력",
-      "score": 10.2,
-      "rank": 6
+      "score": 10.1,
+      "rank": 7
     },
     {
       "code": "069540",
@@ -152,27 +167,12 @@
       "price": 3695,
       "change_value": 70,
       "change_pct": 1.93,
-      "volume": 27339640,
-      "trading_value_okrw": 1010.0,
+      "volume": 27419375,
+      "trading_value_okrw": 1013.0,
       "sector1": "통신",
       "sector2": "",
       "sector": "통신",
-      "score": 8.3,
-      "rank": 7
-    },
-    {
-      "code": "403870",
-      "name": "HPSP",
-      "market": "KOSDAQ",
-      "price": 43850,
-      "change_value": 2150,
-      "change_pct": 5.16,
-      "volume": 3010831,
-      "trading_value_okrw": 1320.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 7.7,
+      "score": 8.2,
       "rank": 8
     },
     {
@@ -182,12 +182,12 @@
       "price": 669000,
       "change_value": 33000,
       "change_pct": 5.19,
-      "volume": 179265,
-      "trading_value_okrw": 1199.0,
+      "volume": 183192,
+      "trading_value_okrw": 1225.0,
       "sector1": "지주사",
       "sector2": "",
       "sector": "지주사",
-      "score": 7.0,
+      "score": 6.9,
       "rank": 9
     },
     {
@@ -197,12 +197,12 @@
       "price": 124300,
       "change_value": 6200,
       "change_pct": 5.25,
-      "volume": 813967,
-      "trading_value_okrw": 1011.0,
+      "volume": 817468,
+      "trading_value_okrw": 1016.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 6.9,
+      "score": 6.8,
       "rank": 10
     }
   ]

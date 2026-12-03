@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-03",
-    "generated_at_kst": "2026-12-03 09:16:20",
+    "generated_at_kst": "2026-12-03 09:21:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 1,
-    "sector_count": 1,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 31.5",
+    "leader_count": 2,
+    "sector_count": 2,
+    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 45.2",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,27 +24,48 @@
   },
   "top_sectors": [
     {
-      "sector": "반도체",
-      "score": 31.5,
+      "sector": "양자암호",
+      "score": 45.2,
       "leaders": 1,
-      "avg_change_pct": 1.21
+      "avg_change_pct": 16.33
+    },
+    {
+      "sector": "반도체",
+      "score": 32.4,
+      "leaders": 1,
+      "avg_change_pct": 2.01
     }
   ],
   "leaders": [
     {
+      "code": "356680",
+      "name": "엑스게이트",
+      "market": "KOSDAQ",
+      "price": 23150,
+      "change_value": 3250,
+      "change_pct": 16.33,
+      "volume": 4516742,
+      "trading_value_okrw": 1045.0,
+      "sector1": "보안",
+      "sector2": "양자암호",
+      "sector": "양자암호",
+      "score": 36.6,
+      "rank": 1
+    },
+    {
       "code": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 1007000,
-      "change_value": 12000,
-      "change_pct": 1.21,
-      "volume": 108257,
-      "trading_value_okrw": 1090.0,
+      "price": 1015000,
+      "change_value": 20000,
+      "change_pct": 2.01,
+      "volume": 123957,
+      "trading_value_okrw": 1258.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 22.8,
-      "rank": 1
+      "score": 23.3,
+      "rank": 2
     }
   ]
 }

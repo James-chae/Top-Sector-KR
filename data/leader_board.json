@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-03",
-    "generated_at_kst": "2026-12-03 09:31:19",
+    "generated_at_kst": "2026-12-03 09:36:19",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 3,
-    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 42.8",
+    "market_bias": "전력 중심 강세 / 상위섹터 점수 47.5",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,68 +24,68 @@
   },
   "top_sectors": [
     {
-      "sector": "양자암호",
-      "score": 42.8,
+      "sector": "전력",
+      "score": 47.5,
       "leaders": 1,
-      "avg_change_pct": 14.32
+      "avg_change_pct": 9.8
     },
     {
-      "sector": "전력",
-      "score": 42.1,
+      "sector": "양자암호",
+      "score": 40.0,
       "leaders": 1,
-      "avg_change_pct": 8.26
+      "avg_change_pct": 12.56
     },
     {
       "sector": "반도체",
-      "score": 35.1,
+      "score": 34.0,
       "leaders": 1,
-      "avg_change_pct": 2.21
+      "avg_change_pct": 1.61
     }
   ],
   "leaders": [
     {
-      "code": "356680",
-      "name": "엑스게이트",
-      "market": "KOSDAQ",
-      "price": 22750,
-      "change_value": 2850,
-      "change_pct": 14.32,
-      "volume": 5815188,
-      "trading_value_okrw": 1322.0,
-      "sector1": "보안",
-      "sector2": "양자암호",
-      "sector": "양자암호",
-      "score": 33.5,
-      "rank": 1
-    },
-    {
       "code": "006340",
       "name": "대원전선",
       "market": "KOSPI",
-      "price": 11930,
-      "change_value": 910,
-      "change_pct": 8.26,
-      "volume": 12553499,
-      "trading_value_okrw": 1497.0,
+      "price": 12100,
+      "change_value": 1080,
+      "change_pct": 9.8,
+      "volume": 15749081,
+      "trading_value_okrw": 1905.0,
       "sector1": "전력",
       "sector2": "",
       "sector": "전력",
-      "score": 32.4,
+      "score": 36.7,
+      "rank": 1
+    },
+    {
+      "code": "356680",
+      "name": "엑스게이트",
+      "market": "KOSDAQ",
+      "price": 22400,
+      "change_value": 2500,
+      "change_pct": 12.56,
+      "volume": 6213350,
+      "trading_value_okrw": 1391.0,
+      "sector1": "보안",
+      "sector2": "양자암호",
+      "sector": "양자암호",
+      "score": 30.5,
       "rank": 2
     },
     {
       "code": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 1017000,
-      "change_value": 22000,
-      "change_pct": 2.21,
-      "volume": 172938,
-      "trading_value_okrw": 1758.0,
+      "price": 1011000,
+      "change_value": 16000,
+      "change_pct": 1.61,
+      "volume": 186265,
+      "trading_value_okrw": 1883.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 24.7,
+      "score": 23.3,
       "rank": 3
     }
   ]

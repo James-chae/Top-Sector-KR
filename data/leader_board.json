@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-04",
-    "generated_at_kst": "2026-12-04 11:51:17",
+    "generated_at_kst": "2026-12-04 11:56:17",
     "mode": "closing",
     "session_state": "",
     "leader_count": 5,
     "sector_count": 3,
-    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 38.8",
+    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 38.0",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,21 +25,21 @@
   "top_sectors": [
     {
       "sector": "양자암호",
-      "score": 38.8,
+      "score": 38.0,
       "leaders": 2,
-      "avg_change_pct": 10.58
+      "avg_change_pct": 10.15
     },
     {
       "sector": "IT서비스",
-      "score": 26.6,
+      "score": 26.8,
       "leaders": 2,
-      "avg_change_pct": 4.58
+      "avg_change_pct": 4.88
     },
     {
       "sector": "건설",
-      "score": 15.2,
+      "score": 14.8,
       "leaders": 1,
-      "avg_change_pct": 3.96
+      "avg_change_pct": 3.5
     }
   ],
   "leaders": [
@@ -47,61 +47,46 @@
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 30800,
-      "change_value": 4950,
-      "change_pct": 19.15,
-      "volume": 10731588,
-      "trading_value_okrw": 3305.0,
+      "price": 30500,
+      "change_value": 4650,
+      "change_pct": 17.99,
+      "volume": 10792456,
+      "trading_value_okrw": 3291.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 27.3,
+      "score": 25.7,
       "rank": 1
     },
     {
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 52600,
-      "change_value": 3050,
-      "change_pct": 6.16,
-      "volume": 4378868,
-      "trading_value_okrw": 2303.0,
+      "price": 52900,
+      "change_value": 3350,
+      "change_pct": 6.76,
+      "volume": 4413435,
+      "trading_value_okrw": 2334.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 11.4,
+      "score": 11.8,
       "rank": 2
     },
     {
       "code": "203650",
       "name": "드림시큐리티",
       "market": "KOSDAQ",
-      "price": 3530,
-      "change_value": 70,
-      "change_pct": 2.02,
-      "volume": 37498623,
-      "trading_value_okrw": 1323.0,
+      "price": 3540,
+      "change_value": 80,
+      "change_pct": 2.31,
+      "volume": 37764252,
+      "trading_value_okrw": 1336.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 9.7,
+      "score": 9.9,
       "rank": 3
-    },
-    {
-      "code": "028050",
-      "name": "삼성E&A",
-      "market": "KOSPI",
-      "price": 68300,
-      "change_value": 2600,
-      "change_pct": 3.96,
-      "volume": 1617862,
-      "trading_value_okrw": 1104.0,
-      "sector1": "건설",
-      "sector2": "",
-      "sector": "건설",
-      "score": 6.4,
-      "rank": 4
     },
     {
       "code": "018260",
@@ -110,12 +95,27 @@
       "price": 239500,
       "change_value": 7000,
       "change_pct": 3.01,
-      "volume": 667675,
-      "trading_value_okrw": 1599.0,
+      "volume": 676417,
+      "trading_value_okrw": 1620.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 6.3,
+      "score": 6.2,
+      "rank": 4
+    },
+    {
+      "code": "028050",
+      "name": "삼성E&A",
+      "market": "KOSPI",
+      "price": 68000,
+      "change_value": 2300,
+      "change_pct": 3.5,
+      "volume": 1694953,
+      "trading_value_okrw": 1152.0,
+      "sector1": "건설",
+      "sector2": "",
+      "sector": "건설",
+      "score": 5.9,
       "rank": 5
     }
   ]

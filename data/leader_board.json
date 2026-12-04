@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-04",
-    "generated_at_kst": "2026-12-04 12:26:18",
+    "generated_at_kst": "2026-12-04 12:31:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 5,
-    "sector_count": 3,
-    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 43.0",
+    "leader_count": 6,
+    "sector_count": 4,
+    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 42.9",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,21 +25,27 @@
   "top_sectors": [
     {
       "sector": "양자암호",
-      "score": 43.0,
+      "score": 42.9,
       "leaders": 2,
-      "avg_change_pct": 14.1
+      "avg_change_pct": 13.78
     },
     {
       "sector": "IT서비스",
       "score": 27.2,
       "leaders": 2,
-      "avg_change_pct": 5.52
+      "avg_change_pct": 5.5
     },
     {
       "sector": "건설",
       "score": 14.3,
       "leaders": 1,
-      "avg_change_pct": 3.04
+      "avg_change_pct": 2.89
+    },
+    {
+      "sector": "통신",
+      "score": 11.6,
+      "leaders": 1,
+      "avg_change_pct": 1.13
     }
   ],
   "leaders": [
@@ -50,8 +56,8 @@
       "price": 32150,
       "change_value": 6300,
       "change_pct": 24.37,
-      "volume": 11878223,
-      "trading_value_okrw": 3818.0,
+      "volume": 12191198,
+      "trading_value_okrw": 3919.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
@@ -62,61 +68,76 @@
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 53200,
-      "change_value": 3650,
-      "change_pct": 7.37,
-      "volume": 4605786,
-      "trading_value_okrw": 2450.0,
+      "price": 53300,
+      "change_value": 3750,
+      "change_pct": 7.57,
+      "volume": 4639696,
+      "trading_value_okrw": 2472.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 11.8,
+      "score": 11.9,
       "rank": 2
     },
     {
       "code": "203650",
       "name": "드림시큐리티",
       "market": "KOSDAQ",
-      "price": 3592,
-      "change_value": 132,
-      "change_pct": 3.82,
-      "volume": 38824277,
-      "trading_value_okrw": 1394.0,
+      "price": 3570,
+      "change_value": 110,
+      "change_pct": 3.18,
+      "volume": 39018466,
+      "trading_value_okrw": 1392.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 11.0,
+      "score": 10.3,
       "rank": 3
     },
     {
       "code": "018260",
       "name": "삼성에스디에스",
       "market": "KOSPI",
-      "price": 241000,
-      "change_value": 8500,
-      "change_pct": 3.66,
-      "volume": 711549,
-      "trading_value_okrw": 1714.0,
+      "price": 240500,
+      "change_value": 8000,
+      "change_pct": 3.44,
+      "volume": 717526,
+      "trading_value_okrw": 1725.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 6.4,
+      "score": 6.2,
       "rank": 4
     },
     {
       "code": "028050",
       "name": "삼성E&A",
       "market": "KOSPI",
-      "price": 67700,
-      "change_value": 2000,
-      "change_pct": 3.04,
-      "volume": 1841539,
-      "trading_value_okrw": 1246.0,
+      "price": 67600,
+      "change_value": 1900,
+      "change_pct": 2.89,
+      "volume": 1884680,
+      "trading_value_okrw": 1274.0,
       "sector1": "건설",
       "sector2": "",
       "sector": "건설",
-      "score": 5.2,
+      "score": 5.1,
       "rank": 5
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "KOSPI",
+      "price": 71900,
+      "change_value": 800,
+      "change_pct": 1.13,
+      "volume": 1470611,
+      "trading_value_okrw": 1057.0,
+      "sector1": "통신",
+      "sector2": "",
+      "sector": "통신",
+      "score": 2.9,
+      "rank": 6
     }
   ]
 }

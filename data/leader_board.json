@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 09:36:18",
+    "generated_at_kst": "2026-12-07 09:41:19",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 2,
-    "market_bias": "보안 중심 강세 / 상위섹터 점수 60.1",
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 60.3",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "보안",
-      "score": 60.1,
+      "score": 60.3,
       "leaders": 1,
       "avg_change_pct": 29.93
     },
     {
       "sector": "IT서비스",
-      "score": 34.4,
+      "score": 33.9,
       "leaders": 2,
-      "avg_change_pct": 9.75
+      "avg_change_pct": 8.96
     }
   ],
   "leaders": [
@@ -44,42 +44,42 @@
       "price": 10940,
       "change_value": 2520,
       "change_pct": 29.93,
-      "volume": 18684643,
-      "trading_value_okrw": 2044.0,
+      "volume": 20016009,
+      "trading_value_okrw": 2189.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 49.0,
+      "score": 48.9,
       "rank": 1
     },
     {
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 63600,
-      "change_value": 9200,
-      "change_pct": 16.91,
-      "volume": 2014680,
-      "trading_value_okrw": 1281.0,
+      "price": 62800,
+      "change_value": 8400,
+      "change_pct": 15.44,
+      "volume": 2232160,
+      "trading_value_okrw": 1401.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 26.4,
+      "score": 25.2,
       "rank": 2
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 87200,
-      "change_value": 2200,
-      "change_pct": 2.59,
-      "volume": 1320620,
-      "trading_value_okrw": 1151.0,
+      "price": 87100,
+      "change_value": 2100,
+      "change_pct": 2.47,
+      "volume": 1380242,
+      "trading_value_okrw": 1202.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 12.1,
+      "score": 11.6,
       "rank": 3
     }
   ]

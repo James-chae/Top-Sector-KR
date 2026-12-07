@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 10:16:19",
+    "generated_at_kst": "2026-12-07 10:21:19",
     "mode": "closing",
     "session_state": "",
     "leader_count": 5,
     "sector_count": 3,
-    "market_bias": "보안 중심 강세 / 상위섹터 점수 51.3",
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 50.8",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,21 +25,21 @@
   "top_sectors": [
     {
       "sector": "보안",
-      "score": 51.3,
+      "score": 50.8,
       "leaders": 1,
       "avg_change_pct": 29.93
     },
     {
       "sector": "IT서비스",
-      "score": 42.4,
+      "score": 44.2,
       "leaders": 3,
-      "avg_change_pct": 12.85
+      "avg_change_pct": 14.61
     },
     {
       "sector": "양자암호",
-      "score": 26.6,
+      "score": 26.4,
       "leaders": 1,
-      "avg_change_pct": 8.83
+      "avg_change_pct": 7.73
     }
   ],
   "leaders": [
@@ -50,72 +50,72 @@
       "price": 10940,
       "change_value": 2520,
       "change_pct": 29.93,
-      "volume": 25890845,
-      "trading_value_okrw": 2832.0,
+      "volume": 25915049,
+      "trading_value_okrw": 2835.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 38.2,
+      "score": 37.7,
       "rank": 1
     },
     {
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 67700,
-      "change_value": 13300,
-      "change_pct": 24.45,
-      "volume": 3735588,
-      "trading_value_okrw": 2528.0,
+      "price": 68800,
+      "change_value": 14400,
+      "change_pct": 26.47,
+      "volume": 3845896,
+      "trading_value_okrw": 2645.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 28.9,
+      "score": 30.3,
       "rank": 2
     },
     {
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 34500,
-      "change_value": 2800,
-      "change_pct": 8.83,
-      "volume": 5426390,
-      "trading_value_okrw": 1872.0,
+      "price": 34150,
+      "change_value": 2450,
+      "change_pct": 7.73,
+      "volume": 5770456,
+      "trading_value_okrw": 1970.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 16.0,
+      "score": 15.4,
       "rank": 3
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 89500,
-      "change_value": 4500,
-      "change_pct": 5.29,
-      "volume": 2210881,
-      "trading_value_okrw": 1978.0,
+      "price": 91000,
+      "change_value": 6000,
+      "change_pct": 7.06,
+      "volume": 2405873,
+      "trading_value_okrw": 2189.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 13.6,
+      "score": 15.4,
       "rank": 4
     },
     {
       "code": "018260",
       "name": "삼성에스디에스",
       "market": "KOSPI",
-      "price": 259000,
-      "change_value": 21000,
-      "change_pct": 8.82,
-      "volume": 458954,
-      "trading_value_okrw": 1188.0,
+      "price": 262500,
+      "change_value": 24500,
+      "change_pct": 10.29,
+      "volume": 503634,
+      "trading_value_okrw": 1322.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 11.6,
+      "score": 13.0,
       "rank": 5
     }
   ]

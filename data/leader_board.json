@@ -1,12 +1,12 @@
 {
   "meta": {
-    "trade_date": "2026-12-05",
-    "generated_at_kst": "2026-12-05 07:51:19",
+    "trade_date": "2026-12-07",
+    "generated_at_kst": "2026-12-07 09:01:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 9,
-    "sector_count": 5,
-    "market_bias": "양자암호 중심 강세 / 상위섹터 점수 43.3",
+    "leader_count": 1,
+    "sector_count": 1,
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 79.3",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,171 +24,27 @@
   },
   "top_sectors": [
     {
-      "sector": "양자암호",
-      "score": 43.3,
-      "leaders": 2,
-      "avg_change_pct": 12.45
-    },
-    {
-      "sector": "보안",
-      "score": 41.5,
-      "leaders": 2,
-      "avg_change_pct": 23.61
-    },
-    {
-      "sector": "IT서비스",
-      "score": 34.5,
-      "leaders": 3,
-      "avg_change_pct": 4.96
-    },
-    {
-      "sector": "건설",
-      "score": 15.4,
+      "sector": "반도체",
+      "score": 79.3,
       "leaders": 1,
-      "avg_change_pct": 2.13
-    },
-    {
-      "sector": "금융",
-      "score": 11.9,
-      "leaders": 1,
-      "avg_change_pct": 1.8
+      "avg_change_pct": 2.15
     }
   ],
   "leaders": [
     {
-      "code": "053300",
-      "name": "한국정보인증",
-      "market": "KOSDAQ",
-      "price": 8420,
-      "change_value": 1940,
-      "change_pct": 29.94,
-      "volume": 12249665,
-      "trading_value_okrw": 1031.0,
-      "sector1": "보안",
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "price": 1280000,
+      "change_value": 27000,
+      "change_pct": 2.15,
+      "volume": 129016,
+      "trading_value_okrw": 1651.0,
+      "sector1": "반도체",
       "sector2": "",
-      "sector": "보안",
-      "score": 32.1,
+      "sector": "반도체",
+      "score": 69.2,
       "rank": 1
-    },
-    {
-      "code": "356680",
-      "name": "엑스게이트",
-      "market": "KOSDAQ",
-      "price": 31650,
-      "change_value": 5800,
-      "change_pct": 22.44,
-      "volume": 18546310,
-      "trading_value_okrw": 5869.0,
-      "sector1": "보안",
-      "sector2": "양자암호",
-      "sector": "양자암호",
-      "score": 29.5,
-      "rank": 2
-    },
-    {
-      "code": "054920",
-      "name": "한컴위드",
-      "market": "KOSDAQ",
-      "price": 5670,
-      "change_value": 835,
-      "change_pct": 17.27,
-      "volume": 22411896,
-      "trading_value_okrw": 1270.0,
-      "sector1": "보안",
-      "sector2": "",
-      "sector": "보안",
-      "score": 20.6,
-      "rank": 3
-    },
-    {
-      "code": "263860",
-      "name": "지니언스",
-      "market": "KOSDAQ",
-      "price": 54800,
-      "change_value": 5250,
-      "change_pct": 10.6,
-      "volume": 6399077,
-      "trading_value_okrw": 3506.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 14.4,
-      "rank": 4
-    },
-    {
-      "code": "203650",
-      "name": "드림시큐리티",
-      "market": "KOSDAQ",
-      "price": 3545,
-      "change_value": 85,
-      "change_pct": 2.46,
-      "volume": 51284979,
-      "trading_value_okrw": 1818.0,
-      "sector1": "보안",
-      "sector2": "양자암호",
-      "sector": "양자암호",
-      "score": 9.1,
-      "rank": 5
-    },
-    {
-      "code": "018260",
-      "name": "삼성에스디에스",
-      "market": "KOSPI",
-      "price": 239500,
-      "change_value": 7000,
-      "change_pct": 3.01,
-      "volume": 1019157,
-      "trading_value_okrw": 2440.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 5.3,
-      "rank": 6
-    },
-    {
-      "code": "028050",
-      "name": "삼성E&A",
-      "market": "KOSPI",
-      "price": 67100,
-      "change_value": 1400,
-      "change_pct": 2.13,
-      "volume": 3045641,
-      "trading_value_okrw": 2043.0,
-      "sector1": "건설",
-      "sector2": "",
-      "sector": "건설",
-      "score": 4.3,
-      "rank": 7
-    },
-    {
-      "code": "158430",
-      "name": "아톤",
-      "market": "KOSDAQ",
-      "price": 7140,
-      "change_value": 90,
-      "change_pct": 1.28,
-      "volume": 14266888,
-      "trading_value_okrw": 1018.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 3.6,
-      "rank": 8
-    },
-    {
-      "code": "086790",
-      "name": "하나금융지주",
-      "market": "KOSPI",
-      "price": 124100,
-      "change_value": 2200,
-      "change_pct": 1.8,
-      "volume": 948188,
-      "trading_value_okrw": 1176.0,
-      "sector1": "금융",
-      "sector2": "",
-      "sector": "금융",
-      "score": 3.0,
-      "rank": 9
     }
   ]
 }

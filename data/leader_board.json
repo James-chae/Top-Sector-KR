@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 09:11:19",
+    "generated_at_kst": "2026-12-07 09:16:18",
     "mode": "closing",
     "session_state": "",
     "leader_count": 1,
     "sector_count": 1,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 59.7",
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 48.0",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,26 +24,26 @@
   },
   "top_sectors": [
     {
-      "sector": "반도체",
-      "score": 59.7,
+      "sector": "보안",
+      "score": 48.0,
       "leaders": 1,
-      "avg_change_pct": 1.22
+      "avg_change_pct": 19.83
     }
   ],
   "leaders": [
     {
-      "code": "005930",
-      "name": "삼성전자",
-      "market": "KOSPI",
-      "price": 191100,
-      "change_value": 2300,
-      "change_pct": 1.22,
-      "volume": 1339829,
-      "trading_value_okrw": 2560.0,
-      "sector1": "반도체",
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "KOSDAQ",
+      "price": 10090,
+      "change_value": 1670,
+      "change_pct": 19.83,
+      "volume": 10190061,
+      "trading_value_okrw": 1028.0,
+      "sector1": "보안",
       "sector2": "",
-      "sector": "반도체",
-      "score": 47.3,
+      "sector": "보안",
+      "score": 39.4,
       "rank": 1
     }
   ]

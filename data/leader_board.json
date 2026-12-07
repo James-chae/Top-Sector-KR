@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 15:26:19",
+    "generated_at_kst": "2026-12-07 15:31:18",
     "mode": "closing",
     "session_state": "",
     "leader_count": 12,
     "sector_count": 7,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 43.0",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 44.0",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,21 +25,21 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 43.0,
+      "score": 44.0,
       "leaders": 3,
-      "avg_change_pct": 27.89
+      "avg_change_pct": 27.84
     },
     {
       "sector": "보안",
-      "score": 40.8,
+      "score": 41.8,
       "leaders": 3,
-      "avg_change_pct": 27.12
+      "avg_change_pct": 27.38
     },
     {
       "sector": "양자암호",
-      "score": 30.8,
+      "score": 31.2,
       "leaders": 2,
-      "avg_change_pct": 11.26
+      "avg_change_pct": 11.5
     },
     {
       "sector": "지주사",
@@ -49,21 +49,21 @@
     },
     {
       "sector": "건설",
-      "score": 11.8,
+      "score": 11.9,
       "leaders": 1,
       "avg_change_pct": 1.81
     },
     {
-      "sector": "전력",
-      "score": 11.4,
+      "sector": "통신",
+      "score": 11.7,
       "leaders": 1,
-      "avg_change_pct": 1.43
+      "avg_change_pct": 2.71
     },
     {
-      "sector": "통신",
+      "sector": "전력",
       "score": 11.3,
       "leaders": 1,
-      "avg_change_pct": 2.85
+      "avg_change_pct": 1.43
     }
   ],
   "leaders": [
@@ -74,12 +74,12 @@
       "price": 10940,
       "change_value": 2520,
       "change_pct": 29.93,
-      "volume": 28085553,
+      "volume": 28088586,
       "trading_value_okrw": 3072.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 17.2,
+      "score": 18.2,
       "rank": 1
     },
     {
@@ -89,12 +89,12 @@
       "price": 9170,
       "change_value": 2110,
       "change_pct": 29.89,
-      "volume": 27724691,
-      "trading_value_okrw": 2542.0,
+      "volume": 27733760,
+      "trading_value_okrw": 2543.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 16.2,
+      "score": 17.2,
       "rank": 2
     },
     {
@@ -104,72 +104,72 @@
       "price": 70700,
       "change_value": 16300,
       "change_pct": 29.96,
-      "volume": 5798693,
-      "trading_value_okrw": 4099.0,
+      "volume": 5805429,
+      "trading_value_okrw": 4104.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 16.0,
+      "score": 16.9,
       "rank": 3
     },
     {
       "code": "054920",
       "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 7340,
-      "change_value": 1440,
-      "change_pct": 24.41,
-      "volume": 35339482,
-      "trading_value_okrw": 2593.0,
+      "price": 7330,
+      "change_value": 1430,
+      "change_pct": 24.24,
+      "volume": 35442055,
+      "trading_value_okrw": 2597.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 15.9,
+      "score": 16.7,
       "rank": 4
-    },
-    {
-      "code": "443670",
-      "name": "에스피소프트",
-      "market": "KOSDAQ",
-      "price": 7690,
-      "change_value": 1480,
-      "change_pct": 23.83,
-      "volume": 21803050,
-      "trading_value_okrw": 1676.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 12.2,
-      "rank": 5
     },
     {
       "code": "041460",
       "name": "한국전자인증",
       "market": "KOSDAQ",
-      "price": 4700,
-      "change_value": 1000,
-      "change_pct": 27.03,
-      "volume": 23277822,
-      "trading_value_okrw": 1094.0,
+      "price": 4735,
+      "change_value": 1035,
+      "change_pct": 27.97,
+      "volume": 23389428,
+      "trading_value_okrw": 1107.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 12.1,
+      "score": 13.5,
+      "rank": 5
+    },
+    {
+      "code": "443670",
+      "name": "에스피소프트",
+      "market": "KOSDAQ",
+      "price": 7680,
+      "change_value": 1470,
+      "change_pct": 23.67,
+      "volume": 22000837,
+      "trading_value_okrw": 1689.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 13.1,
       "rank": 6
     },
     {
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 33850,
-      "change_value": 2150,
-      "change_pct": 6.78,
-      "volume": 11712838,
-      "trading_value_okrw": 3964.0,
+      "price": 34000,
+      "change_value": 2300,
+      "change_pct": 7.26,
+      "volume": 11796912,
+      "trading_value_okrw": 4010.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 10.7,
+      "score": 10.9,
       "rank": 7
     },
     {
@@ -184,7 +184,7 @@
       "sector1": "기타",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 7.0,
+      "score": 7.6,
       "rank": 8
     },
     {
@@ -199,8 +199,23 @@
       "sector1": "지주사",
       "sector2": "",
       "sector": "지주사",
-      "score": 3.9,
+      "score": 4.0,
       "rank": 9
+    },
+    {
+      "code": "017670",
+      "name": "SK텔레콤",
+      "market": "KOSPI",
+      "price": 72100,
+      "change_value": 1900,
+      "change_pct": 2.71,
+      "volume": 1529442,
+      "trading_value_okrw": 1102.0,
+      "sector1": "통신",
+      "sector2": "",
+      "sector": "통신",
+      "score": 3.0,
+      "rank": 10
     },
     {
       "code": "028050",
@@ -209,27 +224,12 @@
       "price": 67400,
       "change_value": 1200,
       "change_pct": 1.81,
-      "volume": 1738807,
-      "trading_value_okrw": 1171.0,
+      "volume": 1787909,
+      "trading_value_okrw": 1205.0,
       "sector1": "건설",
       "sector2": "",
       "sector": "건설",
       "score": 2.9,
-      "rank": 10
-    },
-    {
-      "code": "017670",
-      "name": "SK텔레콤",
-      "market": "KOSPI",
-      "price": 72200,
-      "change_value": 2000,
-      "change_pct": 2.85,
-      "volume": 1404021,
-      "trading_value_okrw": 1013.0,
-      "sector1": "통신",
-      "sector2": "",
-      "sector": "통신",
-      "score": 2.8,
       "rank": 11
     },
     {

@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 09:06:18",
+    "generated_at_kst": "2026-12-07 09:11:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 2,
+    "leader_count": 1,
     "sector_count": 1,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 75.7",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 59.7",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,41 +25,26 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 75.7,
-      "leaders": 2,
-      "avg_change_pct": 1.78
+      "score": 59.7,
+      "leaders": 1,
+      "avg_change_pct": 1.22
     }
   ],
   "leaders": [
     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1273000,
-      "change_value": 20000,
-      "change_pct": 1.6,
-      "volume": 218448,
-      "trading_value_okrw": 2780.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 66.9,
-      "rank": 1
-    },
-    {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 192500,
-      "change_value": 3700,
-      "change_pct": 1.96,
-      "volume": 964884,
-      "trading_value_okrw": 1857.0,
+      "price": 191100,
+      "change_value": 2300,
+      "change_pct": 1.22,
+      "volume": 1339829,
+      "trading_value_okrw": 2560.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 46.6,
-      "rank": 2
+      "score": 47.3,
+      "rank": 1
     }
   ]
 }

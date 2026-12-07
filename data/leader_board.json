@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 09:41:19",
+    "generated_at_kst": "2026-12-07 09:46:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 3,
+    "leader_count": 2,
     "sector_count": 2,
-    "market_bias": "보안 중심 강세 / 상위섹터 점수 60.3",
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 56.6",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "보안",
-      "score": 60.3,
+      "score": 56.6,
       "leaders": 1,
-      "avg_change_pct": 29.93
+      "avg_change_pct": 26.13
     },
     {
       "sector": "IT서비스",
-      "score": 33.9,
-      "leaders": 2,
-      "avg_change_pct": 8.96
+      "score": 33.1,
+      "leaders": 1,
+      "avg_change_pct": 13.97
     }
   ],
   "leaders": [
@@ -41,46 +41,31 @@
       "code": "053300",
       "name": "한국정보인증",
       "market": "KOSDAQ",
-      "price": 10940,
-      "change_value": 2520,
-      "change_pct": 29.93,
-      "volume": 20016009,
-      "trading_value_okrw": 2189.0,
+      "price": 10620,
+      "change_value": 2200,
+      "change_pct": 26.13,
+      "volume": 21758267,
+      "trading_value_okrw": 2310.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 48.9,
+      "score": 44.9,
       "rank": 1
     },
     {
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 62800,
-      "change_value": 8400,
-      "change_pct": 15.44,
-      "volume": 2232160,
-      "trading_value_okrw": 1401.0,
+      "price": 62000,
+      "change_value": 7600,
+      "change_pct": 13.97,
+      "volume": 2369032,
+      "trading_value_okrw": 1468.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 25.2,
+      "score": 23.4,
       "rank": 2
-    },
-    {
-      "code": "064400",
-      "name": "LG씨엔에스",
-      "market": "KOSPI",
-      "price": 87100,
-      "change_value": 2100,
-      "change_pct": 2.47,
-      "volume": 1380242,
-      "trading_value_okrw": 1202.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 11.6,
-      "rank": 3
     }
   ]
 }

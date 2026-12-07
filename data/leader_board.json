@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 04:07:37",
+    "generated_at_kst": "2026-12-07 15:16:20",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 7,
-    "sector_count": 3,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 41.2",
+    "leader_count": 11,
+    "sector_count": 6,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 42.8",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,21 +25,39 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 41.2,
+      "score": 42.8,
       "leaders": 3,
-      "avg_change_pct": 20.33
+      "avg_change_pct": 27.41
     },
     {
       "sector": "보안",
-      "score": 34.6,
-      "leaders": 2,
-      "avg_change_pct": 25.22
+      "score": 40.8,
+      "leaders": 3,
+      "avg_change_pct": 27.14
     },
     {
       "sector": "양자암호",
-      "score": 26.5,
+      "score": 30.4,
       "leaders": 2,
-      "avg_change_pct": 9.9
+      "avg_change_pct": 11.21
+    },
+    {
+      "sector": "지주사",
+      "score": 13.4,
+      "leaders": 1,
+      "avg_change_pct": 5.6
+    },
+    {
+      "sector": "건설",
+      "score": 11.8,
+      "leaders": 1,
+      "avg_change_pct": 1.96
+    },
+    {
+      "sector": "전력",
+      "score": 11.3,
+      "leaders": 1,
+      "avg_change_pct": 1.43
     }
   ],
   "leaders": [
@@ -50,13 +68,28 @@
       "price": 10940,
       "change_value": 2520,
       "change_pct": 29.93,
-      "volume": 27963873,
-      "trading_value_okrw": 3059.0,
+      "volume": 28072897,
+      "trading_value_okrw": 3071.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 17.8,
+      "score": 17.2,
       "rank": 1
+    },
+    {
+      "code": "158430",
+      "name": "아톤",
+      "market": "KOSDAQ",
+      "price": 9170,
+      "change_value": 2110,
+      "change_pct": 29.89,
+      "volume": 27686122,
+      "trading_value_okrw": 2538.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 16.2,
+      "rank": 2
     },
     {
       "code": "263860",
@@ -65,88 +98,133 @@
       "price": 70700,
       "change_value": 16300,
       "change_pct": 29.96,
-      "volume": 5577506,
-      "trading_value_okrw": 3943.0,
+      "volume": 5787068,
+      "trading_value_okrw": 4091.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 15.9,
-      "rank": 2
-    },
-    {
-      "code": "158430",
-      "name": "아톤",
-      "market": "KOSDAQ",
-      "price": 8960,
-      "change_value": 1900,
-      "change_pct": 26.91,
-      "volume": 20989609,
-      "trading_value_okrw": 1880.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 13.1,
+      "score": 16.0,
       "rank": 3
     },
     {
       "code": "054920",
       "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 7110,
-      "change_value": 1210,
-      "change_pct": 20.51,
-      "volume": 24329028,
-      "trading_value_okrw": 1729.0,
+      "price": 7320,
+      "change_value": 1420,
+      "change_pct": 24.07,
+      "volume": 35114410,
+      "trading_value_okrw": 2570.0,
+      "sector1": "보안",
+      "sector2": "",
+      "sector": "보안",
+      "score": 15.8,
+      "rank": 4
+    },
+    {
+      "code": "041460",
+      "name": "한국전자인증",
+      "market": "KOSDAQ",
+      "price": 4715,
+      "change_value": 1015,
+      "change_pct": 27.43,
+      "volume": 23127185,
+      "trading_value_okrw": 1090.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
       "score": 12.2,
-      "rank": 4
+      "rank": 5
     },
     {
-      "code": "064400",
-      "name": "LG씨엔에스",
-      "market": "KOSPI",
-      "price": 88500,
-      "change_value": 3500,
-      "change_pct": 4.12,
-      "volume": 4361342,
-      "trading_value_okrw": 3859.0,
+      "code": "443670",
+      "name": "에스피소프트",
+      "market": "KOSDAQ",
+      "price": 7600,
+      "change_value": 1390,
+      "change_pct": 22.38,
+      "volume": 21312194,
+      "trading_value_okrw": 1619.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 10.8,
-      "rank": 5
+      "score": 11.7,
+      "rank": 6
     },
     {
       "code": "356680",
       "name": "엑스게이트",
       "market": "KOSDAQ",
-      "price": 32850,
-      "change_value": 1150,
-      "change_pct": 3.63,
-      "volume": 8586980,
-      "trading_value_okrw": 2820.0,
+      "price": 33300,
+      "change_value": 1600,
+      "change_pct": 5.05,
+      "volume": 11584675,
+      "trading_value_okrw": 3857.0,
       "sector1": "보안",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 9.0,
-      "rank": 6
+      "score": 10.1,
+      "rank": 7
     },
     {
       "code": "456010",
       "name": "아이씨티케이",
       "market": "KOSDAQ",
-      "price": 39150,
-      "change_value": 5450,
-      "change_pct": 16.17,
-      "volume": 2605653,
-      "trading_value_okrw": 1020.0,
+      "price": 39550,
+      "change_value": 5850,
+      "change_pct": 17.36,
+      "volume": 3519038,
+      "trading_value_okrw": 1391.0,
       "sector1": "기타",
       "sector2": "양자암호",
       "sector": "양자암호",
-      "score": 5.8,
-      "rank": 7
+      "score": 7.5,
+      "rank": 8
+    },
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "KOSPI",
+      "price": 585000,
+      "change_value": 31000,
+      "change_pct": 5.6,
+      "volume": 235552,
+      "trading_value_okrw": 1377.0,
+      "sector1": "지주사",
+      "sector2": "",
+      "sector": "지주사",
+      "score": 4.0,
+      "rank": 9
+    },
+    {
+      "code": "028050",
+      "name": "삼성E&A",
+      "market": "KOSPI",
+      "price": 67500,
+      "change_value": 1300,
+      "change_pct": 1.96,
+      "volume": 1727004,
+      "trading_value_okrw": 1165.0,
+      "sector1": "건설",
+      "sector2": "",
+      "sector": "건설",
+      "score": 2.9,
+      "rank": 10
+    },
+    {
+      "code": "298040",
+      "name": "효성중공업",
+      "market": "KOSPI",
+      "price": 2198000,
+      "change_value": 31000,
+      "change_pct": 1.43,
+      "volume": 51641,
+      "trading_value_okrw": 1135.0,
+      "sector1": "전력",
+      "sector2": "",
+      "sector": "전력",
+      "score": 2.5,
+      "rank": 11
     }
   ]
 }

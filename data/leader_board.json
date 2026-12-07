@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-07",
-    "generated_at_kst": "2026-12-07 09:21:19",
+    "generated_at_kst": "2026-12-07 09:26:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 1,
-    "sector_count": 1,
-    "market_bias": "보안 중심 강세 / 상위섹터 점수 49.6",
+    "leader_count": 4,
+    "sector_count": 3,
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 53.6",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,9 +25,21 @@
   "top_sectors": [
     {
       "sector": "보안",
-      "score": 49.6,
+      "score": 53.6,
       "leaders": 1,
-      "avg_change_pct": 20.9
+      "avg_change_pct": 22.92
+    },
+    {
+      "sector": "IT서비스",
+      "score": 33.3,
+      "leaders": 2,
+      "avg_change_pct": 8.01
+    },
+    {
+      "sector": "반도체",
+      "score": 27.4,
+      "leaders": 1,
+      "avg_change_pct": 1.55
     }
   ],
   "leaders": [
@@ -35,16 +47,61 @@
       "code": "053300",
       "name": "한국정보인증",
       "market": "KOSDAQ",
-      "price": 10180,
-      "change_value": 1760,
-      "change_pct": 20.9,
-      "volume": 12674333,
-      "trading_value_okrw": 1290.0,
+      "price": 10350,
+      "change_value": 1930,
+      "change_pct": 22.92,
+      "volume": 15044819,
+      "trading_value_okrw": 1557.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 40.3,
+      "score": 43.7,
       "rank": 1
+    },
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "market": "KOSDAQ",
+      "price": 60100,
+      "change_value": 5700,
+      "change_pct": 10.48,
+      "volume": 1701615,
+      "trading_value_okrw": 1022.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 21.4,
+      "rank": 2
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "KOSPI",
+      "price": 980000,
+      "change_value": 15000,
+      "change_pct": 1.55,
+      "volume": 159955,
+      "trading_value_okrw": 1567.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 17.5,
+      "rank": 3
+    },
+    {
+      "code": "064400",
+      "name": "LG씨엔에스",
+      "market": "KOSPI",
+      "price": 89700,
+      "change_value": 4700,
+      "change_pct": 5.53,
+      "volume": 1132650,
+      "trading_value_okrw": 1015.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 16.2,
+      "rank": 4
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-08",
-    "generated_at_kst": "2026-12-08 11:56:18",
+    "generated_at_kst": "2026-12-08 12:01:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 6,
+    "leader_count": 5,
     "sector_count": 3,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 59.3",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 34.8",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,114 +24,99 @@
   },
   "top_sectors": [
     {
-      "sector": "반도체",
-      "score": 59.3,
-      "leaders": 2,
-      "avg_change_pct": 2.52
-    },
-    {
       "sector": "IT서비스",
-      "score": 31.1,
+      "score": 34.8,
       "leaders": 3,
-      "avg_change_pct": 6.35
+      "avg_change_pct": 6.75
     },
     {
       "sector": "2차전지",
-      "score": 14.6,
+      "score": 17.0,
       "leaders": 1,
-      "avg_change_pct": 5.1
+      "avg_change_pct": 4.87
+    },
+    {
+      "sector": "반도체",
+      "score": 15.5,
+      "leaders": 1,
+      "avg_change_pct": 3.85
     }
   ],
   "leaders": [
     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1248000,
-      "change_value": 14000,
-      "change_pct": 1.13,
-      "volume": 1520577,
-      "trading_value_okrw": 18976.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 65.7,
-      "rank": 1
-    },
-    {
       "code": "443670",
       "name": "에스피소프트",
       "market": "KOSDAQ",
-      "price": 8730,
-      "change_value": 1050,
-      "change_pct": 13.67,
-      "volume": 20159525,
-      "trading_value_okrw": 1759.0,
+      "price": 8820,
+      "change_value": 1140,
+      "change_pct": 14.84,
+      "volume": 20309011,
+      "trading_value_okrw": 1791.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 14.3,
-      "rank": 2
+      "score": 22.4,
+      "rank": 1
     },
     {
       "code": "018260",
       "name": "삼성에스디에스",
       "market": "KOSPI",
-      "price": 271250,
-      "change_value": 9250,
-      "change_pct": 3.53,
-      "volume": 557547,
-      "trading_value_okrw": 1512.0,
+      "price": 271000,
+      "change_value": 9000,
+      "change_pct": 3.44,
+      "volume": 560758,
+      "trading_value_okrw": 1519.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 6.4,
-      "rank": 3
+      "score": 8.1,
+      "rank": 2
     },
     {
       "code": "006400",
       "name": "삼성SDI",
       "market": "KOSPI",
-      "price": 464000,
-      "change_value": 22500,
-      "change_pct": 5.1,
-      "volume": 249553,
-      "trading_value_okrw": 1157.0,
+      "price": 463000,
+      "change_value": 21500,
+      "change_pct": 4.87,
+      "volume": 251787,
+      "trading_value_okrw": 1165.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 5.7,
+      "score": 8.1,
+      "rank": 3
+    },
+    {
+      "code": "036930",
+      "name": "주성엔지니어링",
+      "market": "KOSDAQ",
+      "price": 151100,
+      "change_value": 5600,
+      "change_pct": 3.85,
+      "volume": 694175,
+      "trading_value_okrw": 1048.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 6.9,
       "rank": 4
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 87600,
-      "change_value": 1600,
-      "change_pct": 1.86,
-      "volume": 1432106,
-      "trading_value_okrw": 1254.0,
+      "price": 87700,
+      "change_value": 1700,
+      "change_pct": 1.98,
+      "volume": 1461081,
+      "trading_value_okrw": 1281.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 5.2,
+      "score": 6.3,
       "rank": 5
-    },
-    {
-      "code": "036930",
-      "name": "주성엔지니어링",
-      "market": "KOSDAQ",
-      "price": 151200,
-      "change_value": 5700,
-      "change_pct": 3.92,
-      "volume": 689785,
-      "trading_value_okrw": 1042.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 5.0,
-      "rank": 6
     }
   ]
 }

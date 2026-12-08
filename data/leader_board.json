@@ -1,11 +1,11 @@
 {
   "meta": {
     "trade_date": "2026-12-08",
-    "generated_at_kst": "2026-12-08 11:21:18",
+    "generated_at_kst": "2026-12-08 11:26:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 2,
-    "sector_count": 1,
+    "leader_count": 3,
+    "sector_count": 2,
     "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 27.3",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
@@ -28,6 +28,12 @@
       "score": 27.3,
       "leaders": 2,
       "avg_change_pct": 8.95
+    },
+    {
+      "sector": "2차전지",
+      "score": 13.9,
+      "leaders": 1,
+      "avg_change_pct": 3.96
     }
   ],
   "leaders": [
@@ -38,8 +44,8 @@
       "price": 8850,
       "change_value": 1170,
       "change_pct": 15.23,
-      "volume": 18960524,
-      "trading_value_okrw": 1678.0,
+      "volume": 19159780,
+      "trading_value_okrw": 1695.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
@@ -53,13 +59,28 @@
       "price": 269000,
       "change_value": 7000,
       "change_pct": 2.67,
-      "volume": 525296,
-      "trading_value_okrw": 1413.0,
+      "volume": 529204,
+      "trading_value_okrw": 1423.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 6.9,
+      "score": 6.8,
       "rank": 2
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "market": "KOSPI",
+      "price": 459000,
+      "change_value": 17500,
+      "change_pct": 3.96,
+      "volume": 218452,
+      "trading_value_okrw": 1002.0,
+      "sector1": "2차전지",
+      "sector2": "",
+      "sector": "2차전지",
+      "score": 5.4,
+      "rank": 3
     }
   ]
 }

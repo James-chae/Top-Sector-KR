@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-08",
-    "generated_at_kst": "2026-12-08 11:41:18",
+    "generated_at_kst": "2026-12-08 11:46:24",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 6,
+    "leader_count": 5,
     "sector_count": 3,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 59.4",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 31.3",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,54 +24,39 @@
   },
   "top_sectors": [
     {
-      "sector": "반도체",
-      "score": 59.4,
-      "leaders": 2,
-      "avg_change_pct": 2.52
-    },
-    {
       "sector": "IT서비스",
-      "score": 31.0,
+      "score": 31.3,
       "leaders": 3,
-      "avg_change_pct": 6.05
+      "avg_change_pct": 6.56
     },
     {
       "sector": "2차전지",
-      "score": 14.5,
+      "score": 14.3,
       "leaders": 1,
-      "avg_change_pct": 4.87
+      "avg_change_pct": 4.42
+    },
+    {
+      "sector": "반도체",
+      "score": 13.5,
+      "leaders": 1,
+      "avg_change_pct": 3.57
     }
   ],
   "leaders": [
     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1248000,
-      "change_value": 14000,
-      "change_pct": 1.13,
-      "volume": 1419664,
-      "trading_value_okrw": 17717.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 65.6,
-      "rank": 1
-    },
-    {
       "code": "443670",
       "name": "에스피소프트",
       "market": "KOSDAQ",
-      "price": 8730,
-      "change_value": 1050,
-      "change_pct": 13.67,
-      "volume": 19727674,
-      "trading_value_okrw": 1722.0,
+      "price": 8830,
+      "change_value": 1150,
+      "change_pct": 14.97,
+      "volume": 19966419,
+      "trading_value_okrw": 1763.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 14.6,
-      "rank": 2
+      "score": 15.1,
+      "rank": 1
     },
     {
       "code": "018260",
@@ -80,58 +65,58 @@
       "price": 271000,
       "change_value": 9000,
       "change_pct": 3.44,
-      "volume": 543541,
-      "trading_value_okrw": 1472.0,
+      "volume": 547637,
+      "trading_value_okrw": 1484.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
       "score": 6.6,
-      "rank": 3
+      "rank": 2
     },
     {
       "code": "006400",
       "name": "삼성SDI",
       "market": "KOSPI",
-      "price": 463000,
-      "change_value": 21500,
-      "change_pct": 4.87,
-      "volume": 240242,
-      "trading_value_okrw": 1112.0,
+      "price": 461000,
+      "change_value": 19500,
+      "change_pct": 4.42,
+      "volume": 243338,
+      "trading_value_okrw": 1121.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 5.7,
+      "score": 5.5,
+      "rank": 3
+    },
+    {
+      "code": "064400",
+      "name": "LG씨엔에스",
+      "market": "KOSPI",
+      "price": 87100,
+      "change_value": 1100,
+      "change_pct": 1.28,
+      "volume": 1376942,
+      "trading_value_okrw": 1199.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 5.0,
       "rank": 4
     },
     {
       "code": "036930",
       "name": "주성엔지니어링",
       "market": "KOSDAQ",
-      "price": 151200,
-      "change_value": 5700,
-      "change_pct": 3.92,
-      "volume": 671680,
-      "trading_value_okrw": 1015.0,
+      "price": 150700,
+      "change_value": 5200,
+      "change_pct": 3.57,
+      "volume": 678405,
+      "trading_value_okrw": 1022.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 5.1,
+      "score": 5.0,
       "rank": 5
-    },
-    {
-      "code": "064400",
-      "name": "LG씨엔에스",
-      "market": "KOSPI",
-      "price": 86900,
-      "change_value": 900,
-      "change_pct": 1.05,
-      "volume": 1361173,
-      "trading_value_okrw": 1182.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 4.9,
-      "rank": 6
     }
   ]
 }

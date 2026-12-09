@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 10:11:19",
+    "generated_at_kst": "2026-12-09 10:16:20",
     "mode": "closing",
     "session_state": "",
     "leader_count": 2,
     "sector_count": 2,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 29.6",
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 28.2",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "자동차",
-      "score": 29.6,
+      "score": 28.2,
       "leaders": 1,
-      "avg_change_pct": 9.86
+      "avg_change_pct": 8.55
     },
     {
       "sector": "IT서비스",
-      "score": 22.0,
+      "score": 21.6,
       "leaders": 1,
-      "avg_change_pct": 2.22
+      "avg_change_pct": 1.67
     }
   ],
   "leaders": [
@@ -41,30 +41,30 @@
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 379000,
-      "change_value": 34000,
-      "change_pct": 9.86,
-      "volume": 315723,
-      "trading_value_okrw": 1196.0,
+      "price": 374500,
+      "change_value": 29500,
+      "change_pct": 8.55,
+      "volume": 329226,
+      "trading_value_okrw": 1232.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 20.6,
+      "score": 19.1,
       "rank": 1
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 91900,
-      "change_value": 2000,
-      "change_pct": 2.22,
-      "volume": 1188342,
-      "trading_value_okrw": 1092.0,
+      "price": 91400,
+      "change_value": 1500,
+      "change_pct": 1.67,
+      "volume": 1257478,
+      "trading_value_okrw": 1149.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 13.3,
+      "score": 12.8,
       "rank": 2
     }
   ]

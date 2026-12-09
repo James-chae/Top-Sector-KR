@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 10:26:19",
+    "generated_at_kst": "2026-12-09 10:31:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 3,
-    "sector_count": 2,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 31.1",
+    "leader_count": 4,
+    "sector_count": 3,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 30.2",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,21 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 31.1,
+      "score": 30.2,
       "leaders": 2,
-      "avg_change_pct": 4.05
+      "avg_change_pct": 2.63
     },
     {
       "sector": "자동차",
-      "score": 30.3,
+      "score": 29.7,
       "leaders": 1,
-      "avg_change_pct": 10.58
+      "avg_change_pct": 9.57
+    },
+    {
+      "sector": "보안",
+      "score": 27.0,
+      "leaders": 1,
+      "avg_change_pct": 5.48
     }
   ],
   "leaders": [
@@ -41,46 +47,61 @@
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 381500,
-      "change_value": 36500,
-      "change_pct": 10.58,
-      "volume": 350511,
-      "trading_value_okrw": 1337.0,
+      "price": 378000,
+      "change_value": 33000,
+      "change_pct": 9.57,
+      "volume": 358096,
+      "trading_value_okrw": 1353.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 21.0,
+      "score": 20.3,
       "rank": 1
+    },
+    {
+      "code": "054920",
+      "name": "한컴위드",
+      "market": "KOSDAQ",
+      "price": 7310,
+      "change_value": 380,
+      "change_pct": 5.48,
+      "volume": 13767902,
+      "trading_value_okrw": 1006.0,
+      "sector1": "보안",
+      "sector2": "",
+      "sector": "보안",
+      "score": 18.5,
+      "rank": 2
     },
     {
       "code": "158430",
       "name": "아톤",
       "market": "KOSDAQ",
-      "price": 9730,
-      "change_value": 560,
-      "change_pct": 6.11,
-      "volume": 11763728,
-      "trading_value_okrw": 1144.0,
+      "price": 9480,
+      "change_value": 310,
+      "change_pct": 3.38,
+      "volume": 12678616,
+      "trading_value_okrw": 1201.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 19.6,
-      "rank": 2
+      "score": 17.9,
+      "rank": 3
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 91700,
-      "change_value": 1800,
-      "change_pct": 2.0,
-      "volume": 1302478,
-      "trading_value_okrw": 1194.0,
+      "price": 91600,
+      "change_value": 1700,
+      "change_pct": 1.89,
+      "volume": 1320450,
+      "trading_value_okrw": 1209.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 12.6,
-      "rank": 3
+      "score": 12.4,
+      "rank": 4
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 10:16:20",
+    "generated_at_kst": "2026-12-09 10:21:20",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 2,
+    "leader_count": 3,
     "sector_count": 2,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 28.2",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 33.4",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,48 +24,63 @@
   },
   "top_sectors": [
     {
-      "sector": "자동차",
-      "score": 28.2,
-      "leaders": 1,
-      "avg_change_pct": 8.55
+      "sector": "IT서비스",
+      "score": 33.4,
+      "leaders": 2,
+      "avg_change_pct": 7.16
     },
     {
-      "sector": "IT서비스",
-      "score": 21.6,
+      "sector": "자동차",
+      "score": 29.0,
       "leaders": 1,
-      "avg_change_pct": 1.67
+      "avg_change_pct": 9.42
     }
   ],
   "leaders": [
     {
+      "code": "158430",
+      "name": "아톤",
+      "market": "KOSDAQ",
+      "price": 10290,
+      "change_value": 1120,
+      "change_pct": 12.21,
+      "volume": 10297542,
+      "trading_value_okrw": 1059.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 24.0,
+      "rank": 1
+    },
+    {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 374500,
-      "change_value": 29500,
-      "change_pct": 8.55,
-      "volume": 329226,
-      "trading_value_okrw": 1232.0,
+      "price": 377500,
+      "change_value": 32500,
+      "change_pct": 9.42,
+      "volume": 337161,
+      "trading_value_okrw": 1272.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 19.1,
-      "rank": 1
+      "score": 19.8,
+      "rank": 2
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 91400,
-      "change_value": 1500,
-      "change_pct": 1.67,
-      "volume": 1257478,
-      "trading_value_okrw": 1149.0,
+      "price": 91800,
+      "change_value": 1900,
+      "change_pct": 2.11,
+      "volume": 1284171,
+      "trading_value_okrw": 1178.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 12.8,
-      "rank": 2
+      "score": 13.0,
+      "rank": 3
     }
   ]
 }

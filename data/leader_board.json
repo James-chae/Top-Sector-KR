@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 13:26:18",
+    "generated_at_kst": "2026-12-09 13:31:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 5,
+    "leader_count": 7,
     "sector_count": 3,
-    "market_bias": "바이오 중심 강세 / 상위섹터 점수 36.3",
+    "market_bias": "바이오 중심 강세 / 상위섹터 점수 42.7",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,83 +25,113 @@
   "top_sectors": [
     {
       "sector": "바이오",
-      "score": 36.3,
-      "leaders": 1,
-      "avg_change_pct": 16.95
-    },
-    {
-      "sector": "자동차",
-      "score": 29.2,
+      "score": 42.7,
       "leaders": 2,
-      "avg_change_pct": 5.53
+      "avg_change_pct": 18.6
     },
     {
       "sector": "IT서비스",
-      "score": 24.4,
+      "score": 32.4,
+      "leaders": 3,
+      "avg_change_pct": 1.58
+    },
+    {
+      "sector": "자동차",
+      "score": 28.9,
       "leaders": 2,
-      "avg_change_pct": 1.6
+      "avg_change_pct": 5.33
     }
   ],
   "leaders": [
     {
-      "code": "950160",
-      "name": "코오롱티슈진",
-      "market": "KOSDAQ",
-      "price": 10210,
-      "change_value": 1480,
-      "change_pct": 16.95,
-      "volume": 14572428,
-      "trading_value_okrw": 1487.0,
+      "code": "004310",
+      "name": "현대약품",
+      "market": "KOSPI",
+      "price": 7800,
+      "change_value": 1350,
+      "change_pct": 20.93,
+      "volume": 12921653,
+      "trading_value_okrw": 1007.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 26.5,
+      "score": 28.1,
       "rank": 1
+    },
+    {
+      "code": "950160",
+      "name": "코오롱티슈진",
+      "market": "KOSDAQ",
+      "price": 10150,
+      "change_value": 1420,
+      "change_pct": 16.27,
+      "volume": 14720769,
+      "trading_value_okrw": 1494.0,
+      "sector1": "바이오",
+      "sector2": "",
+      "sector": "바이오",
+      "score": 25.8,
+      "rank": 2
     },
     {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 378000,
-      "change_value": 33000,
-      "change_pct": 9.57,
-      "volume": 553337,
-      "trading_value_okrw": 2091.0,
+      "price": 376000,
+      "change_value": 31000,
+      "change_pct": 8.99,
+      "volume": 558721,
+      "trading_value_okrw": 2100.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 18.0,
-      "rank": 2
+      "score": 17.3,
+      "rank": 3
+    },
+    {
+      "code": "158430",
+      "name": "아톤",
+      "market": "KOSDAQ",
+      "price": 9300,
+      "change_value": 130,
+      "change_pct": 1.42,
+      "volume": 19896860,
+      "trading_value_okrw": 1850.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 13.6,
+      "rank": 4
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 91800,
-      "change_value": 1900,
-      "change_pct": 2.11,
-      "volume": 1986070,
-      "trading_value_okrw": 1823.0,
+      "price": 91900,
+      "change_value": 2000,
+      "change_pct": 2.22,
+      "volume": 1998017,
+      "trading_value_okrw": 1836.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 9.8,
-      "rank": 3
+      "score": 9.9,
+      "rank": 5
     },
     {
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 274500,
-      "change_value": 4000,
-      "change_pct": 1.48,
-      "volume": 396648,
-      "trading_value_okrw": 1088.0,
+      "price": 275000,
+      "change_value": 4500,
+      "change_pct": 1.66,
+      "volume": 398721,
+      "trading_value_okrw": 1096.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 5.9,
-      "rank": 4
+      "score": 6.0,
+      "rank": 6
     },
     {
       "code": "018260",
@@ -110,13 +140,13 @@
       "price": 278500,
       "change_value": 3000,
       "change_pct": 1.09,
-      "volume": 424280,
-      "trading_value_okrw": 1181.0,
+      "volume": 427145,
+      "trading_value_okrw": 1189.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 5.9,
-      "rank": 5
+      "score": 5.8,
+      "rank": 7
     }
   ]
 }

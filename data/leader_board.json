@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 11:26:20",
+    "generated_at_kst": "2026-12-09 11:31:19",
     "mode": "closing",
     "session_state": "",
     "leader_count": 5,
     "sector_count": 4,
-    "market_bias": "바이오 중심 강세 / 상위섹터 점수 37.0",
+    "market_bias": "바이오 중심 강세 / 상위섹터 점수 35.0",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,27 +25,27 @@
   "top_sectors": [
     {
       "sector": "바이오",
-      "score": 37.0,
+      "score": 35.0,
       "leaders": 1,
-      "avg_change_pct": 17.41
+      "avg_change_pct": 15.46
     },
     {
       "sector": "IT서비스",
-      "score": 31.3,
+      "score": 31.0,
       "leaders": 2,
-      "avg_change_pct": 3.74
+      "avg_change_pct": 3.49
     },
     {
       "sector": "자동차",
-      "score": 29.4,
+      "score": 28.6,
       "leaders": 1,
-      "avg_change_pct": 9.42
+      "avg_change_pct": 8.7
     },
     {
       "sector": "보안",
-      "score": 21.9,
+      "score": 22.2,
       "leaders": 1,
-      "avg_change_pct": 2.31
+      "avg_change_pct": 2.6
     }
   ],
   "leaders": [
@@ -53,60 +53,60 @@
       "code": "950160",
       "name": "코오롱티슈진",
       "market": "KOSDAQ",
-      "price": 10250,
-      "change_value": 1520,
-      "change_pct": 17.41,
-      "volume": 11433729,
-      "trading_value_okrw": 1171.0,
+      "price": 10080,
+      "change_value": 1350,
+      "change_pct": 15.46,
+      "volume": 11638240,
+      "trading_value_okrw": 1173.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 28.1,
+      "score": 26.1,
       "rank": 1
     },
     {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 377500,
-      "change_value": 32500,
-      "change_pct": 9.42,
-      "volume": 429477,
-      "trading_value_okrw": 1621.0,
+      "price": 375000,
+      "change_value": 30000,
+      "change_pct": 8.7,
+      "volume": 431736,
+      "trading_value_okrw": 1619.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 19.4,
+      "score": 18.5,
       "rank": 2
     },
     {
       "code": "158430",
       "name": "아톤",
       "market": "KOSDAQ",
-      "price": 9590,
-      "change_value": 420,
-      "change_pct": 4.58,
-      "volume": 16080111,
-      "trading_value_okrw": 1542.0,
+      "price": 9545,
+      "change_value": 375,
+      "change_pct": 4.09,
+      "volume": 16141899,
+      "trading_value_okrw": 1540.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 18.9,
+      "score": 18.3,
       "rank": 3
     },
     {
       "code": "054920",
       "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 7090,
-      "change_value": 160,
-      "change_pct": 2.31,
-      "volume": 14809286,
-      "trading_value_okrw": 1049.0,
+      "price": 7110,
+      "change_value": 180,
+      "change_pct": 2.6,
+      "volume": 14870403,
+      "trading_value_okrw": 1057.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 13.3,
+      "score": 13.5,
       "rank": 4
     },
     {
@@ -116,8 +116,8 @@
       "price": 92500,
       "change_value": 2600,
       "change_pct": 2.89,
-      "volume": 1525968,
-      "trading_value_okrw": 1411.0,
+      "volume": 1543894,
+      "trading_value_okrw": 1428.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",

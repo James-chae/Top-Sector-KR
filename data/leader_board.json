@@ -1,12 +1,12 @@
 {
   "meta": {
-    "trade_date": "2026-12-08",
-    "generated_at_kst": "2026-12-08 15:31:19",
+    "trade_date": "2026-12-09",
+    "generated_at_kst": "2026-12-09 09:11:22",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 13,
-    "sector_count": 8,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 60.1",
+    "leader_count": 1,
+    "sector_count": 1,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 35.1",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,249 +24,27 @@
   },
   "top_sectors": [
     {
-      "sector": "반도체",
-      "score": 60.1,
-      "leaders": 2,
-      "avg_change_pct": 4.69
-    },
-    {
       "sector": "IT서비스",
-      "score": 39.4,
-      "leaders": 3,
-      "avg_change_pct": 13.21
-    },
-    {
-      "sector": "2차전지",
-      "score": 29.7,
-      "leaders": 3,
-      "avg_change_pct": 7.95
-    },
-    {
-      "sector": "보안",
-      "score": 25.3,
+      "score": 35.1,
       "leaders": 1,
-      "avg_change_pct": 29.96
-    },
-    {
-      "sector": "원전",
-      "score": 14.6,
-      "leaders": 1,
-      "avg_change_pct": 5.74
-    },
-    {
-      "sector": "지주사",
-      "score": 13.6,
-      "leaders": 1,
-      "avg_change_pct": 2.23
-    },
-    {
-      "sector": "금융",
-      "score": 12.8,
-      "leaders": 1,
-      "avg_change_pct": 3.62
-    },
-    {
-      "sector": "건설",
-      "score": 11.8,
-      "leaders": 1,
-      "avg_change_pct": 1.93
+      "avg_change_pct": 5.91
     }
   ],
   "leaders": [
     {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1270000,
-      "change_value": 36000,
-      "change_pct": 2.92,
-      "volume": 3094118,
-      "trading_value_okrw": 39295.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 66.6,
-      "rank": 1
-    },
-    {
-      "code": "443670",
-      "name": "에스피소프트",
+      "code": "263860",
+      "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 9980,
-      "change_value": 2300,
-      "change_pct": 29.95,
-      "volume": 37294701,
-      "trading_value_okrw": 3722.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 23.6,
-      "rank": 2
-    },
-    {
-      "code": "067920",
-      "name": "이글루",
-      "market": "KOSDAQ",
-      "price": 12580,
-      "change_value": 2900,
-      "change_pct": 29.96,
-      "volume": 10391153,
-      "trading_value_okrw": 1307.0,
-      "sector1": "보안",
-      "sector2": "",
-      "sector": "보안",
-      "score": 16.1,
-      "rank": 3
-    },
-    {
-      "code": "006400",
-      "name": "삼성SDI",
-      "market": "KOSPI",
-      "price": 474500,
-      "change_value": 33000,
-      "change_pct": 7.47,
-      "volume": 473064,
-      "trading_value_okrw": 2244.0,
-      "sector1": "2차전지",
-      "sector2": "",
-      "sector": "2차전지",
-      "score": 6.9,
-      "rank": 4
-    },
-    {
-      "code": "018260",
-      "name": "삼성에스디에스",
-      "market": "KOSPI",
-      "price": 275500,
-      "change_value": 13500,
-      "change_pct": 5.15,
-      "volume": 934524,
-      "trading_value_okrw": 2574.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 6.5,
-      "rank": 5
-    },
-    {
-      "code": "064400",
-      "name": "LG씨엔에스",
-      "market": "KOSPI",
-      "price": 89900,
+      "price": 69900,
       "change_value": 3900,
-      "change_pct": 4.53,
-      "volume": 2536888,
-      "trading_value_okrw": 2280.0,
+      "change_pct": 5.91,
+      "volume": 1057964,
+      "trading_value_okrw": 739.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 6.0,
-      "rank": 6
-    },
-    {
-      "code": "005490",
-      "name": "POSCO홀딩스",
-      "market": "KOSPI",
-      "price": 289500,
-      "change_value": 22500,
-      "change_pct": 8.43,
-      "volume": 504219,
-      "trading_value_okrw": 1459.0,
-      "sector1": "2차전지",
-      "sector2": "",
-      "sector": "2차전지",
-      "score": 6.0,
-      "rank": 7
-    },
-    {
-      "code": "036930",
-      "name": "주성엔지니어링",
-      "market": "KOSDAQ",
-      "price": 154900,
-      "change_value": 9400,
-      "change_pct": 6.46,
-      "volume": 1067614,
-      "trading_value_okrw": 1653.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 5.6,
-      "rank": 8
-    },
-    {
-      "code": "373220",
-      "name": "LG에너지솔루션",
-      "market": "KOSPI",
-      "price": 326000,
-      "change_value": 24000,
-      "change_pct": 7.95,
-      "volume": 374166,
-      "trading_value_okrw": 1219.0,
-      "sector1": "2차전지",
-      "sector2": "",
-      "sector": "2차전지",
-      "score": 5.4,
-      "rank": 9
-    },
-    {
-      "code": "028260",
-      "name": "삼성물산",
-      "market": "KOSPI",
-      "price": 313000,
-      "change_value": 17000,
-      "change_pct": 5.74,
-      "volume": 470150,
-      "trading_value_okrw": 1471.0,
-      "sector1": "원전",
-      "sector2": "",
-      "sector": "원전",
-      "score": 4.9,
-      "rank": 10
-    },
-    {
-      "code": "105560",
-      "name": "KB금융",
-      "market": "KOSPI",
-      "price": 154700,
-      "change_value": 5400,
-      "change_pct": 3.62,
-      "volume": 806393,
-      "trading_value_okrw": 1247.0,
-      "sector1": "금융",
-      "sector2": "",
-      "sector": "금융",
-      "score": 3.7,
-      "rank": 11
-    },
-    {
-      "code": "034730",
-      "name": "SK",
-      "market": "KOSPI",
-      "price": 595000,
-      "change_value": 13000,
-      "change_pct": 2.23,
-      "volume": 269187,
-      "trading_value_okrw": 1601.0,
-      "sector1": "지주사",
-      "sector2": "",
-      "sector": "지주사",
-      "score": 3.6,
-      "rank": 12
-    },
-    {
-      "code": "028050",
-      "name": "삼성E&A",
-      "market": "KOSPI",
-      "price": 68700,
-      "change_value": 1300,
-      "change_pct": 1.93,
-      "volume": 1655411,
-      "trading_value_okrw": 1137.0,
-      "sector1": "건설",
-      "sector2": "",
-      "sector": "건설",
-      "score": 2.9,
-      "rank": 13
+      "score": 27.3,
+      "rank": 1
     }
   ]
 }

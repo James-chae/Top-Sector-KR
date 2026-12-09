@@ -1,11 +1,11 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 15:16:19",
+    "generated_at_kst": "2026-12-09 15:21:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 11,
-    "sector_count": 6,
+    "leader_count": 12,
+    "sector_count": 7,
     "market_bias": "바이오 중심 강세 / 상위섹터 점수 49.7",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
@@ -27,37 +27,43 @@
       "sector": "바이오",
       "score": 49.7,
       "leaders": 2,
-      "avg_change_pct": 23.55
+      "avg_change_pct": 23.61
     },
     {
       "sector": "로봇",
       "score": 40.8,
       "leaders": 3,
-      "avg_change_pct": 15.1
+      "avg_change_pct": 15.01
+    },
+    {
+      "sector": "기타",
+      "score": 38.5,
+      "leaders": 1,
+      "avg_change_pct": 25.78
     },
     {
       "sector": "보안",
-      "score": 39.2,
+      "score": 37.2,
       "leaders": 1,
-      "avg_change_pct": 21.53
+      "avg_change_pct": 19.5
     },
     {
       "sector": "자동차",
-      "score": 29.6,
+      "score": 29.7,
       "leaders": 2,
-      "avg_change_pct": 5.45
+      "avg_change_pct": 5.47
     },
     {
       "sector": "IT서비스",
-      "score": 25.7,
+      "score": 25.4,
       "leaders": 2,
-      "avg_change_pct": 1.97
+      "avg_change_pct": 1.66
     },
     {
       "sector": "2차전지",
-      "score": 13.6,
+      "score": 13.4,
       "leaders": 1,
-      "avg_change_pct": 1.99
+      "avg_change_pct": 1.84
     }
   ],
   "leaders": [
@@ -68,88 +74,103 @@
       "price": 8380,
       "change_value": 1930,
       "change_pct": 29.92,
-      "volume": 21170086,
+      "volume": 21179963,
       "trading_value_okrw": 1774.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 39.7,
+      "score": 39.5,
       "rank": 1
     },
     {
       "code": "264850",
       "name": "이랜시스",
       "market": "KOSDAQ",
-      "price": 7170,
-      "change_value": 1500,
-      "change_pct": 26.46,
-      "volume": 15807747,
-      "trading_value_okrw": 1133.0,
+      "price": 7150,
+      "change_value": 1480,
+      "change_pct": 26.1,
+      "volume": 16333686,
+      "trading_value_okrw": 1167.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 33.2,
+      "score": 33.0,
       "rank": 2
+    },
+    {
+      "code": "488280",
+      "name": "에스투더블유",
+      "market": "KOSDAQ",
+      "price": 16100,
+      "change_value": 3300,
+      "change_pct": 25.78,
+      "volume": 6241544,
+      "trading_value_okrw": 1004.0,
+      "sector1": "기타",
+      "sector2": "",
+      "sector": "기타",
+      "score": 30.0,
+      "rank": 3
     },
     {
       "code": "041460",
       "name": "한국전자인증",
       "market": "KOSDAQ",
-      "price": 5390,
-      "change_value": 955,
-      "change_pct": 21.53,
-      "volume": 22935411,
-      "trading_value_okrw": 1236.0,
+      "price": 5300,
+      "change_value": 865,
+      "change_pct": 19.5,
+      "volume": 23514178,
+      "trading_value_okrw": 1246.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 30.1,
-      "rank": 3
+      "score": 28.1,
+      "rank": 4
     },
     {
       "code": "950160",
       "name": "코오롱티슈진",
       "market": "KOSDAQ",
-      "price": 10230,
-      "change_value": 1500,
-      "change_pct": 17.18,
-      "volume": 18050777,
-      "trading_value_okrw": 1846.0,
+      "price": 10240,
+      "change_value": 1510,
+      "change_pct": 17.3,
+      "volume": 18144681,
+      "trading_value_okrw": 1858.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
       "score": 26.5,
-      "rank": 4
+      "rank": 5
     },
     {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 377500,
-      "change_value": 32500,
-      "change_pct": 9.42,
-      "volume": 672133,
-      "trading_value_okrw": 2537.0,
+      "price": 377000,
+      "change_value": 32000,
+      "change_pct": 9.28,
+      "volume": 681324,
+      "trading_value_okrw": 2568.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 17.0,
-      "rank": 5
+      "score": 16.9,
+      "rank": 6
     },
     {
       "code": "060720",
       "name": "KH바텍",
       "market": "KOSDAQ",
-      "price": 17220,
-      "change_value": 1520,
-      "change_pct": 9.68,
-      "volume": 6192422,
-      "trading_value_okrw": 1066.0,
+      "price": 17230,
+      "change_value": 1530,
+      "change_pct": 9.75,
+      "volume": 6217603,
+      "trading_value_okrw": 1071.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
       "score": 14.2,
-      "rank": 6
+      "rank": 7
     },
     {
       "code": "437730",
@@ -158,73 +179,73 @@
       "price": 66700,
       "change_value": 5600,
       "change_pct": 9.17,
-      "volume": 1561874,
-      "trading_value_okrw": 1041.0,
+      "volume": 1570082,
+      "trading_value_okrw": 1047.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 12.6,
-      "rank": 7
+      "score": 12.5,
+      "rank": 8
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 92300,
-      "change_value": 2400,
-      "change_pct": 2.67,
-      "volume": 2488393,
-      "trading_value_okrw": 2296.0,
+      "price": 91900,
+      "change_value": 2000,
+      "change_pct": 2.22,
+      "volume": 2507107,
+      "trading_value_okrw": 2304.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 9.9,
-      "rank": 8
+      "score": 9.4,
+      "rank": 9
     },
     {
       "code": "018260",
       "name": "삼성에스디에스",
       "market": "KOSPI",
-      "price": 279000,
-      "change_value": 3500,
-      "change_pct": 1.27,
-      "volume": 558163,
-      "trading_value_okrw": 1557.0,
+      "price": 278500,
+      "change_value": 3000,
+      "change_pct": 1.09,
+      "volume": 569969,
+      "trading_value_okrw": 1587.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 5.9,
-      "rank": 9
+      "score": 5.8,
+      "rank": 10
     },
     {
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 274500,
-      "change_value": 4000,
-      "change_pct": 1.48,
-      "volume": 500711,
-      "trading_value_okrw": 1374.0,
+      "price": 275000,
+      "change_value": 4500,
+      "change_pct": 1.66,
+      "volume": 505867,
+      "trading_value_okrw": 1391.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 5.6,
-      "rank": 10
+      "score": 5.8,
+      "rank": 11
     },
     {
       "code": "373220",
       "name": "LG에너지솔루션",
       "market": "KOSPI",
-      "price": 332500,
-      "change_value": 6500,
-      "change_pct": 1.99,
-      "volume": 306253,
-      "trading_value_okrw": 1018.0,
+      "price": 332000,
+      "change_value": 6000,
+      "change_pct": 1.84,
+      "volume": 309565,
+      "trading_value_okrw": 1027.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 5.0,
-      "rank": 11
+      "score": 4.9,
+      "rank": 12
     }
   ]
 }

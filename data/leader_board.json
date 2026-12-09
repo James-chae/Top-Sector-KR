@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 09:36:18",
+    "generated_at_kst": "2026-12-09 09:41:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 1,
-    "sector_count": 1,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 27.0",
+    "leader_count": 3,
+    "sector_count": 3,
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 26.1",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,27 +24,69 @@
   },
   "top_sectors": [
     {
-      "sector": "IT서비스",
-      "score": 27.0,
+      "sector": "보안",
+      "score": 26.1,
       "leaders": 1,
-      "avg_change_pct": 1.21
+      "avg_change_pct": 3.61
+    },
+    {
+      "sector": "자동차",
+      "score": 24.4,
+      "leaders": 1,
+      "avg_change_pct": 6.81
+    },
+    {
+      "sector": "IT서비스",
+      "score": 22.0,
+      "leaders": 1,
+      "avg_change_pct": 2.0
     }
   ],
   "leaders": [
     {
-      "code": "263860",
-      "name": "지니언스",
+      "code": "054920",
+      "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 66800,
-      "change_value": 800,
-      "change_pct": 1.21,
-      "volume": 1669042,
-      "trading_value_okrw": 1114.0,
+      "price": 7180,
+      "change_value": 250,
+      "change_pct": 3.61,
+      "volume": 9982154,
+      "trading_value_okrw": 716.0,
+      "sector1": "보안",
+      "sector2": "",
+      "sector": "보안",
+      "score": 18.3,
+      "rank": 1
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "market": "KOSPI",
+      "price": 368500,
+      "change_value": 23500,
+      "change_pct": 6.81,
+      "volume": 195170,
+      "trading_value_okrw": 719.0,
+      "sector1": "자동차",
+      "sector2": "",
+      "sector": "자동차",
+      "score": 16.6,
+      "rank": 2
+    },
+    {
+      "code": "064400",
+      "name": "LG씨엔에스",
+      "market": "KOSPI",
+      "price": 91700,
+      "change_value": 1800,
+      "change_pct": 2.0,
+      "volume": 925398,
+      "trading_value_okrw": 848.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 18.2,
-      "rank": 1
+      "score": 13.9,
+      "rank": 3
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 12:01:20",
+    "generated_at_kst": "2026-12-09 12:06:19",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 5,
+    "leader_count": 6,
     "sector_count": 4,
-    "market_bias": "바이오 중심 강세 / 상위섹터 점수 43.6",
+    "market_bias": "바이오 중심 강세 / 상위섹터 점수 40.2",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,27 +25,27 @@
   "top_sectors": [
     {
       "sector": "바이오",
-      "score": 43.6,
+      "score": 40.2,
       "leaders": 1,
-      "avg_change_pct": 23.02
+      "avg_change_pct": 19.7
     },
     {
       "sector": "IT서비스",
-      "score": 29.9,
-      "leaders": 2,
-      "avg_change_pct": 2.76
+      "score": 33.2,
+      "leaders": 3,
+      "avg_change_pct": 2.15
     },
     {
       "sector": "자동차",
-      "score": 29.6,
+      "score": 30.4,
       "leaders": 1,
-      "avg_change_pct": 10.0
+      "avg_change_pct": 10.72
     },
     {
       "sector": "보안",
-      "score": 20.4,
+      "score": 20.1,
       "leaders": 1,
-      "avg_change_pct": 1.44
+      "avg_change_pct": 1.3
     }
   ],
   "leaders": [
@@ -53,76 +53,91 @@
       "code": "950160",
       "name": "코오롱티슈진",
       "market": "KOSDAQ",
-      "price": 10740,
-      "change_value": 2010,
-      "change_pct": 23.02,
-      "volume": 12824317,
-      "trading_value_okrw": 1377.0,
+      "price": 10450,
+      "change_value": 1720,
+      "change_pct": 19.7,
+      "volume": 13220153,
+      "trading_value_okrw": 1381.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 34.1,
+      "score": 30.7,
       "rank": 1
     },
     {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 379500,
-      "change_value": 34500,
-      "change_pct": 10.0,
-      "volume": 455582,
-      "trading_value_okrw": 1728.0,
+      "price": 382000,
+      "change_value": 37000,
+      "change_pct": 10.72,
+      "volume": 463628,
+      "trading_value_okrw": 1771.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 19.3,
+      "score": 20.0,
       "rank": 2
     },
     {
       "code": "158430",
       "name": "아톤",
       "market": "KOSDAQ",
-      "price": 9380,
-      "change_value": 210,
-      "change_pct": 2.29,
-      "volume": 16741245,
-      "trading_value_okrw": 1570.0,
+      "price": 9310,
+      "change_value": 140,
+      "change_pct": 1.53,
+      "volume": 16827167,
+      "trading_value_okrw": 1566.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 15.6,
+      "score": 14.6,
       "rank": 3
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 92800,
-      "change_value": 2900,
-      "change_pct": 3.23,
-      "volume": 1723127,
-      "trading_value_okrw": 1599.0,
+      "price": 92700,
+      "change_value": 2800,
+      "change_pct": 3.11,
+      "volume": 1736784,
+      "trading_value_okrw": 1609.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 12.2,
+      "score": 11.9,
       "rank": 4
     },
     {
       "code": "054920",
       "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 7030,
-      "change_value": 100,
-      "change_pct": 1.44,
-      "volume": 15360893,
-      "trading_value_okrw": 1079.0,
+      "price": 7020,
+      "change_value": 90,
+      "change_pct": 1.3,
+      "volume": 15407536,
+      "trading_value_okrw": 1081.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 11.7,
+      "score": 11.4,
       "rank": 5
+    },
+    {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "market": "KOSPI",
+      "price": 280500,
+      "change_value": 5000,
+      "change_pct": 1.81,
+      "volume": 359103,
+      "trading_value_okrw": 1007.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 7.1,
+      "rank": 6
     }
   ]
 }

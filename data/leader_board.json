@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-09",
-    "generated_at_kst": "2026-12-09 09:51:18",
+    "generated_at_kst": "2026-12-09 09:56:20",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 3,
-    "sector_count": 3,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 27.3",
+    "leader_count": 1,
+    "sector_count": 1,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 23.1",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -24,69 +24,27 @@
   },
   "top_sectors": [
     {
-      "sector": "자동차",
-      "score": 27.3,
-      "leaders": 1,
-      "avg_change_pct": 8.55
-    },
-    {
-      "sector": "보안",
-      "score": 27.1,
-      "leaders": 1,
-      "avg_change_pct": 4.76
-    },
-    {
       "sector": "IT서비스",
-      "score": 24.2,
+      "score": 23.1,
       "leaders": 1,
-      "avg_change_pct": 3.34
+      "avg_change_pct": 2.56
     }
   ],
   "leaders": [
     {
-      "code": "012330",
-      "name": "현대모비스",
-      "market": "KOSPI",
-      "price": 374500,
-      "change_value": 29500,
-      "change_pct": 8.55,
-      "volume": 230812,
-      "trading_value_okrw": 864.0,
-      "sector1": "자동차",
-      "sector2": "",
-      "sector": "자동차",
-      "score": 19.2,
-      "rank": 1
-    },
-    {
-      "code": "054920",
-      "name": "한컴위드",
-      "market": "KOSDAQ",
-      "price": 7260,
-      "change_value": 330,
-      "change_pct": 4.76,
-      "volume": 10641222,
-      "trading_value_okrw": 772.0,
-      "sector1": "보안",
-      "sector2": "",
-      "sector": "보안",
-      "score": 19.1,
-      "rank": 2
-    },
-    {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 92900,
-      "change_value": 3000,
-      "change_pct": 3.34,
-      "volume": 1052335,
-      "trading_value_okrw": 977.0,
+      "price": 92200,
+      "change_value": 2300,
+      "change_pct": 2.56,
+      "volume": 1096723,
+      "trading_value_okrw": 1011.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 15.7,
-      "rank": 3
+      "score": 14.6,
+      "rank": 1
     }
   ]
 }

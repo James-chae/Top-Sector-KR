@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-11",
-    "generated_at_kst": "2026-12-11 10:31:18",
+    "generated_at_kst": "2026-12-11 10:33:34",
     "mode": "closing",
     "session_state": "",
     "leader_count": 2,
     "sector_count": 2,
-    "market_bias": "희토류 중심 강세 / 상위섹터 점수 85.5",
+    "market_bias": "희토류 중심 강세 / 상위섹터 점수 85.1",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "희토류",
-      "score": 85.5,
+      "score": 85.1,
       "leaders": 1,
       "avg_change_pct": 215.15
     },
     {
       "sector": "로봇",
-      "score": 20.6,
+      "score": 20.5,
       "leaders": 1,
-      "avg_change_pct": 5.45
+      "avg_change_pct": 5.17
     }
   ],
   "leaders": [
@@ -44,27 +44,27 @@
       "price": 52000,
       "change_value": 35500,
       "change_pct": 215.15,
-      "volume": 10744740,
-      "trading_value_okrw": 5587.0,
+      "volume": 10794295,
+      "trading_value_okrw": 5613.0,
       "sector1": "희토류",
       "sector2": "",
       "sector": "희토류",
-      "score": 67.5,
+      "score": 67.1,
       "rank": 1
     },
     {
       "code": "125490",
       "name": "한라캐스트",
       "market": "KOSDAQ",
-      "price": 15290,
-      "change_value": 790,
-      "change_pct": 5.45,
-      "volume": 8352436,
-      "trading_value_okrw": 1277.0,
+      "price": 15250,
+      "change_value": 750,
+      "change_pct": 5.17,
+      "volume": 8411935,
+      "trading_value_okrw": 1282.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 11.4,
+      "score": 11.3,
       "rank": 2
     }
   ]

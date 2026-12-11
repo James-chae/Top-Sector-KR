@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-11",
-    "generated_at_kst": "2026-12-11 11:58:33",
+    "generated_at_kst": "2026-12-11 12:01:17",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 2,
-    "market_bias": "희토류 중심 강세 / 상위섹터 점수 76.7",
+    "market_bias": "희토류 중심 강세 / 상위섹터 점수 76.8",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "희토류",
-      "score": 76.7,
+      "score": 76.8,
       "leaders": 1,
-      "avg_change_pct": 190.61
+      "avg_change_pct": 192.73
     },
     {
       "sector": "로봇",
-      "score": 24.2,
+      "score": 24.1,
       "leaders": 2,
-      "avg_change_pct": 12.88
+      "avg_change_pct": 12.79
     }
   ],
   "leaders": [
@@ -41,25 +41,25 @@
       "code": "000910",
       "name": "엔키화이트햇",
       "market": "KOSDAQ",
-      "price": 47950,
-      "change_value": 31450,
-      "change_pct": 190.61,
-      "volume": 13198734,
-      "trading_value_okrw": 6328.0,
+      "price": 48300,
+      "change_value": 31800,
+      "change_pct": 192.73,
+      "volume": 13216347,
+      "trading_value_okrw": 6383.0,
       "sector1": "희토류",
       "sector2": "",
       "sector": "희토류",
-      "score": 58.7,
+      "score": 58.8,
       "rank": 1
     },
     {
       "code": "125490",
       "name": "한라캐스트",
       "market": "KOSDAQ",
-      "price": 14940,
-      "change_value": 440,
-      "change_pct": 3.03,
-      "volume": 9678068,
+      "price": 14910,
+      "change_value": 410,
+      "change_pct": 2.83,
+      "volume": 9694628,
       "trading_value_okrw": 1445.0,
       "sector1": "로봇",
       "sector2": "",
@@ -74,12 +74,12 @@
       "price": 86900,
       "change_value": 16100,
       "change_pct": 22.74,
-      "volume": 1216575,
-      "trading_value_okrw": 1057.0,
+      "volume": 1218489,
+      "trading_value_okrw": 1058.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 8.1,
+      "score": 8.0,
       "rank": 3
     }
   ]

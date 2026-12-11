@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-11",
-    "generated_at_kst": "2026-12-11 12:01:17",
+    "generated_at_kst": "2026-12-11 12:03:33",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 2,
-    "market_bias": "희토류 중심 강세 / 상위섹터 점수 76.8",
+    "market_bias": "희토류 중심 강세 / 상위섹터 점수 76.5",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "희토류",
-      "score": 76.8,
+      "score": 76.5,
       "leaders": 1,
-      "avg_change_pct": 192.73
+      "avg_change_pct": 190.91
     },
     {
       "sector": "로봇",
-      "score": 24.1,
+      "score": 24.4,
       "leaders": 2,
-      "avg_change_pct": 12.79
+      "avg_change_pct": 14.02
     }
   ],
   "leaders": [
@@ -41,26 +41,26 @@
       "code": "000910",
       "name": "엔키화이트햇",
       "market": "KOSDAQ",
-      "price": 48300,
-      "change_value": 31800,
-      "change_pct": 192.73,
-      "volume": 13216347,
-      "trading_value_okrw": 6383.0,
+      "price": 48000,
+      "change_value": 31500,
+      "change_pct": 190.91,
+      "volume": 13234118,
+      "trading_value_okrw": 6352.0,
       "sector1": "희토류",
       "sector2": "",
       "sector": "희토류",
-      "score": 58.8,
+      "score": 58.5,
       "rank": 1
     },
     {
       "code": "125490",
       "name": "한라캐스트",
       "market": "KOSDAQ",
-      "price": 14910,
-      "change_value": 410,
-      "change_pct": 2.83,
-      "volume": 9694628,
-      "trading_value_okrw": 1445.0,
+      "price": 14940,
+      "change_value": 440,
+      "change_pct": 3.03,
+      "volume": 9702214,
+      "trading_value_okrw": 1449.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
@@ -71,15 +71,15 @@
       "code": "448900",
       "name": "한국피아이엠",
       "market": "KOSDAQ",
-      "price": 86900,
-      "change_value": 16100,
-      "change_pct": 22.74,
-      "volume": 1218489,
-      "trading_value_okrw": 1058.0,
+      "price": 88500,
+      "change_value": 17700,
+      "change_pct": 25.0,
+      "volume": 1237122,
+      "trading_value_okrw": 1094.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 8.0,
+      "score": 8.5,
       "rank": 3
     }
   ]

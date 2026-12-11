@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-11",
-    "generated_at_kst": "2026-12-11 10:48:34",
+    "generated_at_kst": "2026-12-11 10:51:19",
     "mode": "closing",
     "session_state": "",
     "leader_count": 2,
     "sector_count": 2,
-    "market_bias": "희토류 중심 강세 / 상위섹터 점수 83.4",
+    "market_bias": "희토류 중심 강세 / 상위섹터 점수 82.3",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,15 +25,15 @@
   "top_sectors": [
     {
       "sector": "희토류",
-      "score": 83.4,
+      "score": 82.3,
       "leaders": 1,
-      "avg_change_pct": 217.58
+      "avg_change_pct": 212.12
     },
     {
       "sector": "로봇",
       "score": 19.8,
       "leaders": 1,
-      "avg_change_pct": 3.03
+      "avg_change_pct": 3.1
     }
   ],
   "leaders": [
@@ -41,30 +41,30 @@
       "code": "000910",
       "name": "엔키화이트햇",
       "market": "KOSDAQ",
-      "price": 52400,
-      "change_value": 35900,
-      "change_pct": 217.58,
-      "volume": 11219250,
-      "trading_value_okrw": 5878.0,
+      "price": 51500,
+      "change_value": 35000,
+      "change_pct": 212.12,
+      "volume": 11335109,
+      "trading_value_okrw": 5837.0,
       "sector1": "희토류",
       "sector2": "",
       "sector": "희토류",
-      "score": 65.4,
+      "score": 64.3,
       "rank": 1
     },
     {
       "code": "125490",
       "name": "한라캐스트",
       "market": "KOSDAQ",
-      "price": 14940,
-      "change_value": 440,
-      "change_pct": 3.03,
-      "volume": 8795444,
-      "trading_value_okrw": 1314.0,
+      "price": 14950,
+      "change_value": 450,
+      "change_pct": 3.1,
+      "volume": 8910736,
+      "trading_value_okrw": 1332.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 10.5,
+      "score": 10.4,
       "rank": 2
     }
   ]

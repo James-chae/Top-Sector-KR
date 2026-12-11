@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-11",
-    "generated_at_kst": "2026-12-11 15:26:23",
+    "generated_at_kst": "2026-12-11 15:31:22",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 5,
-    "sector_count": 3,
-    "market_bias": "희토류 중심 강세 / 상위섹터 점수 82.4",
+    "leader_count": 4,
+    "sector_count": 2,
+    "market_bias": "희토류 중심 강세 / 상위섹터 점수 79.8",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,21 +25,15 @@
   "top_sectors": [
     {
       "sector": "희토류",
-      "score": 82.4,
+      "score": 79.8,
       "leaders": 1,
-      "avg_change_pct": 230.3
+      "avg_change_pct": 239.39
     },
     {
       "sector": "로봇",
-      "score": 27.2,
+      "score": 26.9,
       "leaders": 3,
-      "avg_change_pct": 7.79
-    },
-    {
-      "sector": "IT서비스",
-      "score": 12.0,
-      "leaders": 1,
-      "avg_change_pct": 1.87
+      "avg_change_pct": 8.09
     }
   ],
   "leaders": [
@@ -47,45 +41,45 @@
       "code": "000910",
       "name": "엔키화이트햇",
       "market": "KOSDAQ",
-      "price": 54500,
-      "change_value": 38000,
-      "change_pct": 230.3,
-      "volume": 24223083,
-      "trading_value_okrw": 13201.0,
+      "price": 56000,
+      "change_value": 39500,
+      "change_pct": 239.39,
+      "volume": 24410874,
+      "trading_value_okrw": 13670.0,
       "sector1": "희토류",
       "sector2": "",
       "sector": "희토류",
-      "score": 64.4,
+      "score": 61.9,
       "rank": 1
     },
     {
       "code": "125490",
       "name": "한라캐스트",
       "market": "KOSDAQ",
-      "price": 14780,
-      "change_value": 280,
-      "change_pct": 1.93,
-      "volume": 11274176,
-      "trading_value_okrw": 1666.0,
+      "price": 14850,
+      "change_value": 350,
+      "change_pct": 2.41,
+      "volume": 11315463,
+      "trading_value_okrw": 1680.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 6.3,
+      "score": 5.9,
       "rank": 2
     },
     {
       "code": "448900",
       "name": "한국피아이엠",
       "market": "KOSDAQ",
-      "price": 84100,
-      "change_value": 13300,
-      "change_pct": 18.79,
-      "volume": 1554265,
-      "trading_value_okrw": 1307.0,
+      "price": 84400,
+      "change_value": 13600,
+      "change_pct": 19.21,
+      "volume": 1563020,
+      "trading_value_okrw": 1319.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 5.7,
+      "score": 5.3,
       "rank": 3
     },
     {
@@ -95,28 +89,13 @@
       "price": 289500,
       "change_value": 7500,
       "change_pct": 2.66,
-      "volume": 406714,
-      "trading_value_okrw": 1177.0,
+      "volume": 412218,
+      "trading_value_okrw": 1193.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 3.0,
+      "score": 2.8,
       "rank": 4
-    },
-    {
-      "code": "053800",
-      "name": "안랩",
-      "market": "KOSDAQ",
-      "price": 217500,
-      "change_value": 4000,
-      "change_pct": 1.87,
-      "volume": 546898,
-      "trading_value_okrw": 1189.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 3.0,
-      "rank": 5
     }
   ]
 }

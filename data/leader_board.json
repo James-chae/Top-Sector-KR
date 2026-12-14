@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-14",
-    "generated_at_kst": "2026-12-14 09:16:19",
+    "generated_at_kst": "2026-12-14 09:21:19",
     "mode": "closing",
     "session_state": "",
     "leader_count": 3,
     "sector_count": 2,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 84.2",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 87.2",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,61 +25,61 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 84.2,
+      "score": 87.2,
       "leaders": 2,
-      "avg_change_pct": 3.06
+      "avg_change_pct": 2.34
     },
     {
       "sector": "희토류",
-      "score": 65.0,
+      "score": 83.8,
       "leaders": 1,
-      "avg_change_pct": 10.54
+      "avg_change_pct": 18.39
     }
   ],
   "leaders": [
     {
+      "code": "000910",
+      "name": "엔키화이트햇",
+      "market": "KOSDAQ",
+      "price": 66300,
+      "change_value": 10300,
+      "change_pct": 18.39,
+      "volume": 4117896,
+      "trading_value_okrw": 2730.0,
+      "sector1": "희토류",
+      "sector2": "",
+      "sector": "희토류",
+      "score": 71.0,
+      "rank": 1
+    },
+    {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1213000,
-      "change_value": 48000,
-      "change_pct": 4.12,
-      "volume": 251740,
-      "trading_value_okrw": 3053.0,
+      "price": 1205000,
+      "change_value": 40000,
+      "change_pct": 3.43,
+      "volume": 290051,
+      "trading_value_okrw": 3495.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 69.2,
-      "rank": 1
+      "score": 68.6,
+      "rank": 2
     },
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 179400,
-      "change_value": 3500,
-      "change_pct": 1.99,
-      "volume": 1495717,
-      "trading_value_okrw": 2683.0,
+      "price": 178100,
+      "change_value": 2200,
+      "change_pct": 1.25,
+      "volume": 1877612,
+      "trading_value_okrw": 3344.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 59.9,
-      "rank": 2
-    },
-    {
-      "code": "000910",
-      "name": "엔키화이트햇",
-      "market": "KOSDAQ",
-      "price": 61900,
-      "change_value": 5900,
-      "change_pct": 10.54,
-      "volume": 3180579,
-      "trading_value_okrw": 1968.0,
-      "sector1": "희토류",
-      "sector2": "",
-      "sector": "희토류",
-      "score": 54.1,
+      "score": 64.3,
       "rank": 3
     }
   ]

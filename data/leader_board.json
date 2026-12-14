@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-14",
-    "generated_at_kst": "2026-12-14 09:06:18",
+    "generated_at_kst": "2026-12-14 09:11:18",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 2,
-    "sector_count": 1,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 84.5",
+    "leader_count": 3,
+    "sector_count": 2,
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 83.7",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,9 +25,15 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 84.5,
+      "score": 83.7,
       "leaders": 2,
-      "avg_change_pct": 2.51
+      "avg_change_pct": 3.13
+    },
+    {
+      "sector": "희토류",
+      "score": 53.5,
+      "leaders": 1,
+      "avg_change_pct": 9.82
     }
   ],
   "leaders": [
@@ -35,31 +41,46 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1205000,
-      "change_value": 40000,
-      "change_pct": 3.43,
-      "volume": 143261,
-      "trading_value_okrw": 1726.0,
+      "price": 1214000,
+      "change_value": 49000,
+      "change_pct": 4.21,
+      "volume": 207646,
+      "trading_value_okrw": 2520.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 68.6,
+      "score": 69.4,
       "rank": 1
     },
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 178700,
-      "change_value": 2800,
-      "change_pct": 1.59,
-      "volume": 966086,
-      "trading_value_okrw": 1726.0,
+      "price": 179500,
+      "change_value": 3600,
+      "change_pct": 2.05,
+      "volume": 1261632,
+      "trading_value_okrw": 2264.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 67.8,
+      "score": 61.4,
       "rank": 2
+    },
+    {
+      "code": "000910",
+      "name": "엔키화이트햇",
+      "market": "KOSDAQ",
+      "price": 61500,
+      "change_value": 5500,
+      "change_pct": 9.82,
+      "volume": 2077326,
+      "trading_value_okrw": 1277.0,
+      "sector1": "희토류",
+      "sector2": "",
+      "sector": "희토류",
+      "score": 44.4,
+      "rank": 3
     }
   ]
 }

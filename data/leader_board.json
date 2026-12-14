@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-14",
-    "generated_at_kst": "2026-12-14 10:41:18",
+    "generated_at_kst": "2026-12-14 10:46:17",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 7,
-    "sector_count": 5,
-    "market_bias": "희토류 중심 강세 / 상위섹터 점수 78.4",
+    "leader_count": 8,
+    "sector_count": 6,
+    "market_bias": "희토류 중심 강세 / 상위섹터 점수 77.4",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,33 +25,39 @@
   "top_sectors": [
     {
       "sector": "희토류",
-      "score": 78.4,
+      "score": 77.4,
       "leaders": 1,
       "avg_change_pct": 30.0
     },
     {
       "sector": "반도체",
-      "score": 59.8,
+      "score": 59.6,
       "leaders": 3,
-      "avg_change_pct": 2.35
+      "avg_change_pct": 2.3
+    },
+    {
+      "sector": "보안",
+      "score": 44.8,
+      "leaders": 1,
+      "avg_change_pct": 24.6
     },
     {
       "sector": "IT서비스",
-      "score": 38.2,
+      "score": 37.8,
       "leaders": 1,
-      "avg_change_pct": 19.77
+      "avg_change_pct": 19.3
     },
     {
       "sector": "2차전지",
-      "score": 26.0,
+      "score": 25.8,
       "leaders": 1,
-      "avg_change_pct": 6.5
+      "avg_change_pct": 6.39
     },
     {
       "sector": "항공/여행",
-      "score": 23.6,
+      "score": 23.3,
       "leaders": 1,
-      "avg_change_pct": 7.19
+      "avg_change_pct": 6.87
     }
   ],
   "leaders": [
@@ -59,15 +65,15 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1201000,
-      "change_value": 36000,
-      "change_pct": 3.09,
-      "volume": 821874,
-      "trading_value_okrw": 9870.0,
+      "price": 1202000,
+      "change_value": 37000,
+      "change_pct": 3.18,
+      "volume": 849982,
+      "trading_value_okrw": 10216.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 68.3,
+      "score": 68.4,
       "rank": 1
     },
     {
@@ -77,88 +83,103 @@
       "price": 72800,
       "change_value": 16800,
       "change_pct": 30.0,
-      "volume": 6165875,
-      "trading_value_okrw": 4488.0,
+      "volume": 6167053,
+      "trading_value_okrw": 4489.0,
       "sector1": "희토류",
       "sector2": "",
       "sector": "희토류",
-      "score": 61.2,
+      "score": 60.2,
       "rank": 2
+    },
+    {
+      "code": "041460",
+      "name": "한국전자인증",
+      "market": "KOSDAQ",
+      "price": 5900,
+      "change_value": 1165,
+      "change_pct": 24.6,
+      "volume": 17950586,
+      "trading_value_okrw": 1059.0,
+      "sector1": "보안",
+      "sector2": "",
+      "sector": "보안",
+      "score": 36.1,
+      "rank": 3
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 257500,
-      "change_value": 42500,
-      "change_pct": 19.77,
-      "volume": 524213,
-      "trading_value_okrw": 1349.0,
+      "price": 256500,
+      "change_value": 41500,
+      "change_pct": 19.3,
+      "volume": 545347,
+      "trading_value_okrw": 1398.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 28.8,
-      "rank": 3
+      "score": 28.3,
+      "rank": 4
     },
     {
       "code": "006400",
       "name": "삼성SDI",
       "market": "KOSPI",
-      "price": 483000,
-      "change_value": 29500,
-      "change_pct": 6.5,
-      "volume": 306187,
-      "trading_value_okrw": 1478.0,
+      "price": 482500,
+      "change_value": 29000,
+      "change_pct": 6.39,
+      "volume": 311465,
+      "trading_value_okrw": 1502.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 16.3,
-      "rank": 4
+      "score": 16.0,
+      "rank": 5
     },
     {
       "code": "003490",
       "name": "대한항공",
       "market": "KOSPI",
-      "price": 33550,
-      "change_value": 2250,
-      "change_pct": 7.19,
-      "volume": 3155090,
-      "trading_value_okrw": 1058.0,
+      "price": 33450,
+      "change_value": 2150,
+      "change_pct": 6.87,
+      "volume": 3226834,
+      "trading_value_okrw": 1079.0,
       "sector1": "항공/여행",
       "sector2": "",
       "sector": "항공/여행",
-      "score": 15.0,
-      "rank": 5
+      "score": 14.6,
+      "rank": 6
     },
     {
       "code": "005935",
       "name": "삼성전자우",
       "market": "KOSPI",
-      "price": 150700,
-      "change_value": 2900,
-      "change_pct": 1.96,
-      "volume": 1014563,
-      "trading_value_okrw": 1528.0,
+      "price": 150650,
+      "change_value": 2850,
+      "change_pct": 1.93,
+      "volume": 1030172,
+      "trading_value_okrw": 1551.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 12.3,
-      "rank": 6
+      "score": 12.1,
+      "rank": 7
     },
     {
       "code": "009150",
       "name": "삼성전기",
       "market": "KOSPI",
-      "price": 913000,
-      "change_value": 18000,
-      "change_pct": 2.01,
-      "volume": 111939,
-      "trading_value_okrw": 1022.0,
+      "price": 911000,
+      "change_value": 16000,
+      "change_pct": 1.79,
+      "volume": 114722,
+      "trading_value_okrw": 1045.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 8.8,
-      "rank": 7
+      "score": 8.5,
+      "rank": 8
     }
   ]
 }

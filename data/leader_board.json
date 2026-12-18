@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-18",
-    "generated_at_kst": "2026-12-18 01:47:22",
+    "generated_at_kst": "2026-12-18 02:00:36",
     "mode": "closing",
     "session_state": "",
-    "leader_count": 6,
-    "sector_count": 5,
-    "market_bias": "물류 중심 강세 / 상위섹터 점수 91.6",
+    "leader_count": 4,
+    "sector_count": 4,
+    "market_bias": "물류 중심 강세 / 상위섹터 점수 93.7",
     "filtered_etf": "ETF 제외 적용",
     "source_status": "score_leaders_from_market_raw_real",
     "config": {
@@ -25,33 +25,27 @@
   "top_sectors": [
     {
       "sector": "물류",
-      "score": 91.6,
+      "score": 93.7,
       "leaders": 1,
-      "avg_change_pct": 170.0
-    },
-    {
-      "sector": "반도체",
-      "score": 63.0,
-      "leaders": 2,
-      "avg_change_pct": 1.19
+      "avg_change_pct": 179.0
     },
     {
       "sector": "자동차",
-      "score": 18.0,
+      "score": 18.4,
       "leaders": 1,
-      "avg_change_pct": 6.67
-    },
-    {
-      "sector": "건설",
-      "score": 14.6,
-      "leaders": 1,
-      "avg_change_pct": 5.7
+      "avg_change_pct": 7.31
     },
     {
       "sector": "보안",
-      "score": 14.6,
+      "score": 14.8,
       "leaders": 1,
-      "avg_change_pct": 5.06
+      "avg_change_pct": 6.12
+    },
+    {
+      "sector": "건설",
+      "score": 14.8,
+      "leaders": 1,
+      "avg_change_pct": 5.85
     }
   ],
   "leaders": [
@@ -59,91 +53,61 @@
       "code": "000120",
       "name": "다비오",
       "market": "KOSDAQ",
-      "price": 27000,
-      "change_value": 17000,
-      "change_pct": 170.0,
-      "volume": 36580574,
-      "trading_value_okrw": 9876.0,
+      "price": 27900,
+      "change_value": 17900,
+      "change_pct": 179.0,
+      "volume": 38299389,
+      "trading_value_okrw": 10685.0,
       "sector1": "물류",
       "sector2": "",
       "sector": "물류",
-      "score": 73.6,
+      "score": 75.7,
       "rank": 1
-    },
-    {
-      "code": "000660",
-      "name": "SK하이닉스",
-      "market": "KOSPI",
-      "price": 1238000,
-      "change_value": 14000,
-      "change_pct": 1.14,
-      "volume": 1342727,
-      "trading_value_okrw": 16622.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 65.4,
-      "rank": 2
-    },
-    {
-      "code": "009150",
-      "name": "삼성전기",
-      "market": "KOSPI",
-      "price": 988000,
-      "change_value": 12000,
-      "change_pct": 1.23,
-      "volume": 321254,
-      "trading_value_okrw": 3173.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 12.7,
-      "rank": 3
     },
     {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 416000,
-      "change_value": 26000,
-      "change_pct": 6.67,
-      "volume": 405553,
-      "trading_value_okrw": 1687.0,
+      "price": 418500,
+      "change_value": 28500,
+      "change_pct": 7.31,
+      "volume": 421677,
+      "trading_value_okrw": 1764.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 7.8,
-      "rank": 4
+      "score": 8.0,
+      "rank": 2
     },
     {
       "code": "136540",
       "name": "윈스테크넷",
       "market": "KOSDAQ",
-      "price": 24900,
-      "change_value": 1200,
-      "change_pct": 5.06,
-      "volume": 4464875,
-      "trading_value_okrw": 1111.0,
+      "price": 25150,
+      "change_value": 1450,
+      "change_pct": 6.12,
+      "volume": 4525938,
+      "trading_value_okrw": 1138.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 5.8,
-      "rank": 5
+      "score": 6.0,
+      "rank": 3
     },
     {
       "code": "028050",
       "name": "삼성E&A",
       "market": "KOSPI",
-      "price": 72300,
-      "change_value": 3900,
-      "change_pct": 5.7,
-      "volume": 1591751,
-      "trading_value_okrw": 1150.0,
+      "price": 72400,
+      "change_value": 4000,
+      "change_pct": 5.85,
+      "volume": 1658477,
+      "trading_value_okrw": 1200.0,
       "sector1": "건설",
       "sector2": "",
       "sector": "건설",
-      "score": 5.7,
-      "rank": 6
+      "score": 5.8,
+      "rank": 4
     }
   ]
 }

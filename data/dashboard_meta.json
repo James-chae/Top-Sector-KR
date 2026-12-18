@@ -1,15 +1,15 @@
 {
   "trade_date": "2026-12-18",
-  "generated_at_kst": "2026-12-18 11:00:35 KST",
+  "generated_at_kst": "2026-12-18 13:13:04 KST",
   "mode": "closing",
   "session_state": "",
   "pipeline_ok": true,
   "source": "run_kr_pipeline_real",
   "counts": {
-    "latest_krx_rows": 4002,
-    "market_raw_rows": 2586,
-    "leader_count": 4,
-    "sector_count": 4,
+    "latest_krx_rows": 4005,
+    "market_raw_rows": 2590,
+    "leader_count": 6,
+    "sector_count": 5,
     "calendar_days": 120
   },
   "notes": "real pipeline: fetch -> market_raw -> score -> calendar"

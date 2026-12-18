@@ -23,6 +23,7 @@ fetch_latest_krx.py (2026-09 개편 대응 버전)
 from __future__ import annotations
 
 import json
+import math
 import re
 import sys
 import time
@@ -110,6 +111,12 @@ def normalize_code(value) -> str:
     s = clean_text(value)
     if not s:
         return ""
+    # 2026-12-18 버그 수정: 신규 상장 종목은 영문이 섞인 6자리 코드(예: 0012A0)를 쓴다.
+    # 예전에는 숫자만 남겨 0012A0 -> 000120(CJ대한통운)처럼 다른 종목과 겹쳤다.
+    # -> 영문·숫자 6자리 코드는 그대로(대문자) 쓴다.
+    up = s.upper()
+    if re.fullmatch(r"[0-9A-Z]{6}", up):
+        return up
     m = re.search(r"(\d{6})", s)
     if m:
         return m.group(1)
@@ -279,6 +286,97 @@ def dedupe_rows(rows: list[dict]) -> list[dict]:
     return list(best.values())
 
 
+# ------------------------------------------------------------
+# 2026-12-18 추가: KRX + NXT 통합 거래대금·거래량
+# 목록 API(siseListJson)는 KRX 값만 준다. 네이버 실시간 배치 API로
+# KRX 누적값 + NXT(overMarketPriceInfo) 누적값을 더해 덮어쓴다.
+# 실패하거나 응답이 부족하면 기존 값(가격×거래량)을 그대로 쓴다.
+# ------------------------------------------------------------
+POLLING_URL = "https://polling.finance.naver.com/api/realtime/domestic/stock/{codes}"
+POLLING_BATCH = 100
+NXT_MIN_COVERAGE = 0.8
+
+
+def _raw_num(value) -> float:
+    s = clean_text(value).replace(",", "")
+    try:
+        return float(s) if s not in {"", "-"} else 0.0
+    except Exception:
+        return 0.0
+
+
+def _poll_items(payload) -> list:
+    if isinstance(payload, dict):
+        for key in ("datas", "data", "result", "items"):
+            v = payload.get(key)
+            if isinstance(v, list):
+                return v
+            if isinstance(v, dict):
+                return _poll_items(v)
+    return payload if isinstance(payload, list) else []
+
+
+def integrated_volume_value(item: dict) -> tuple[float, float]:
+    """(거래량, 거래대금 원 단위 그대로) — KRX + NXT, 둘 다 비면 integratedPriceInfo."""
+    nxt = item.get("overMarketPriceInfo") or {}
+    vol = _raw_num(item.get("accumulatedTradingVolumeRaw")) + _raw_num(nxt.get("accumulatedTradingVolumeRaw"))
+    val = _raw_num(item.get("accumulatedTradingValueRaw")) + _raw_num(nxt.get("accumulatedTradingValueRaw"))
+    if vol == 0 and val == 0:
+        integ = item.get("integratedPriceInfo") or {}
+        vol = _raw_num(integ.get("accumulatedTradingVolumeRaw"))
+        val = _raw_num(integ.get("accumulatedTradingValueRaw"))
+    return vol, val
+
+
+def _value_unit(samples: list[tuple[float, float]]) -> float:
+    """거래대금 Raw 단위를 가격×거래량과 비교해 원(1)·천원(1e3)·백만원(1e6) 중에서 고른다."""
+    import statistics
+    ratios = [est / raw for raw, est in samples if raw > 0 and est > 0]
+    if not ratios:
+        return 1.0
+    med = statistics.median(ratios)
+    return min((1.0, 1e3, 1e6), key=lambda u: abs(math.log10(med) - math.log10(u)))
+
+
+def enrich_with_nxt(session: requests.Session, rows: list[dict]) -> str:
+    by_code = {r["code"]: r for r in rows}
+    codes = list(by_code)
+    got: dict[str, tuple[float, float]] = {}
+    for i in range(0, len(codes), POLLING_BATCH):
+        chunk = codes[i:i + POLLING_BATCH]
+        try:
+            resp = session.get(POLLING_URL.format(codes=",".join(chunk)), headers=HEADERS, timeout=REQUEST_TIMEOUT)
+            resp.raise_for_status()
+            for item in _poll_items(resp.json()):
+                code = normalize_code(item.get("itemCode") or item.get("cd") or item.get("code"))
+                if code in by_code:
+                    got[code] = integrated_volume_value(item)
+        except Exception as exc:
+            print(f"[WARN] NXT polling batch {i // POLLING_BATCH + 1} failed: {exc}")
+        time.sleep(REQUEST_SLEEP_SEC)
+
+    if len(got) < len(rows) * NXT_MIN_COVERAGE:
+        print(f"[WARN] NXT polling coverage too low ({len(got)}/{len(rows)}) -> KRX-only values kept")
+        return "krx_only_price_x_volume"
+
+    samples = []
+    for code, (vol, val) in got.items():
+        r = by_code[code]
+        krx_vol = to_int(r.get("volume"), 0)
+        if krx_vol and vol >= krx_vol:
+            samples.append((val * krx_vol / vol, r["price"] * krx_vol))
+    unit = _value_unit(samples)
+
+    for code, (vol, val) in got.items():
+        r = by_code[code]
+        if vol > 0:
+            r["volume"] = int(vol)
+        if val > 0:
+            r["trading_value_okrw"] = int(val * unit / 100000000)
+    print(f"[INFO] NXT polling applied: {len(got)}/{len(rows)} rows, value unit={unit:g}")
+    return "krx_plus_nxt_naver_polling"
+
+
 def validate_payload(rows: list[dict]) -> None:
     if not rows:
         raise RuntimeError("no rows fetched")
@@ -306,7 +404,7 @@ def validate_payload(rows: list[dict]) -> None:
         raise RuntimeError("either KOSPI or KOSDAQ rows are missing")
 
 
-def save_payload(rows: list[dict]) -> None:
+def save_payload(rows: list[dict], value_source: str = "krx_only_price_x_volume") -> None:
     now_kst = get_kst_now()
     session_state = infer_kr_session_state(now_kst)
 
@@ -320,6 +418,7 @@ def save_payload(rows: list[dict]) -> None:
             "generated_at": now_kst.strftime("%Y-%m-%d %H:%M:%S"),
             "generated_at_kst": now_kst.strftime("%Y-%m-%d %H:%M:%S KST"),
             "source": "naver mobile json api (m.stock.naver.com)",
+            "trading_value_source": value_source,
             "project_root": str(PROJECT_ROOT),
             "min_expected_total_rows": MIN_EXPECTED_TOTAL_ROWS,
             "min_expected_nonzero_trading_rows": MIN_EXPECTED_NONZERO_TRADING_ROWS,
@@ -345,8 +444,9 @@ def main() -> None:
         all_rows.extend(rows)
 
     all_rows = dedupe_rows(all_rows)
+    value_source = enrich_with_nxt(session, all_rows)
     validate_payload(all_rows)
-    save_payload(all_rows)
+    save_payload(all_rows, value_source)
 
 
 if __name__ == "__main__":

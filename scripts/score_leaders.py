@@ -101,6 +101,21 @@ def get_trading_value(row: dict[str, Any]) -> float:
     )
 
 
+PRICE_LIMIT_PCT = 30.0
+
+
+def split_outliers(rows: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """등락률이 가격제한폭(±30%)을 넘는 종목은 신규 상장 첫날이거나 시세 오류다.
+    점수 계산에서 빼고 meta.excluded_outliers 로만 남긴다."""
+    normal, outliers = [], []
+    for row in rows:
+        if abs(to_float(row.get("change_pct", 0))) > PRICE_LIMIT_PCT + 0.5:
+            outliers.append({k: row.get(k) for k in ("code", "name", "market", "change_pct", "trading_value_okrw")})
+        else:
+            normal.append(row)
+    return normal, outliers
+
+
 def build_scored_rows(rows: list[dict[str, Any]], config: dict[str, Any]) -> list[dict[str, Any]]:
     weights = config.get("weights", {})
     w_trading = to_float(weights.get("trading_value", 65))
@@ -110,6 +125,8 @@ def build_scored_rows(rows: list[dict[str, Any]], config: dict[str, Any]) -> lis
     max_trading = max((get_trading_value(row) for row in rows), default=0.0)
     max_change = max((max(0.0, to_float(row.get("change_pct", 0))) for row in rows), default=0.0)
     max_volume = max((to_float(row.get("volume", 0)) for row in rows), default=0.0)
+    # 등락률 분모는 가격제한폭(30%) 안에서만 잡는다. 이상치 한 종목이 분모를 독식하지 않게.
+    max_change = min(max_change, PRICE_LIMIT_PCT)
 
     scored_rows: list[dict[str, Any]] = []
     for row in rows:
@@ -253,7 +270,7 @@ def detect_market_bias(top_sectors: list[dict[str, Any]]) -> str:
 
 
 def infer_mode(session_state: str) -> str:
-    if session_state == "intraday":
+    if session_state in ("intraday", "live_update_window"):
         return "intraday"
     if session_state == "preopen_nxt":
         return "preopen_nxt"
@@ -261,7 +278,7 @@ def infer_mode(session_state: str) -> str:
 
 
 def build_leader_board_payload(market_raw: dict[str, Any], config: dict[str, Any]) -> dict[str, Any]:
-    source_rows = market_raw.get("rows", [])
+    source_rows, outliers = split_outliers(market_raw.get("rows", []))
     scored_rows = build_scored_rows(source_rows, config)
     candidates = filter_leader_candidates(scored_rows, config)
     leaders = select_leaders(candidates, config)
@@ -273,7 +290,7 @@ def build_leader_board_payload(market_raw: dict[str, Any], config: dict[str, Any
     meta = market_raw.get("meta", {})
     trade_date = meta.get("trade_date", "")
     generated_at_kst = meta.get("generated_at_kst", meta.get("generated_at", ""))
-    session_state = meta.get("session_state", "")
+    session_state = meta.get("session_state", "") or meta.get("latest_session_state", "")
 
     return {
         "meta": {
@@ -285,6 +302,7 @@ def build_leader_board_payload(market_raw: dict[str, Any], config: dict[str, Any
             "sector_count": len(top_sectors),
             "market_bias": detect_market_bias(top_sectors),
             "filtered_etf": "ETF 제외 적용",
+            "excluded_outliers": outliers,
             "source_status": "score_leaders_from_market_raw_real",
             "config": {
                 "leader_count": int(config.get("leader_count", 20)),

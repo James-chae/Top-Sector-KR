@@ -19,7 +19,8 @@ from __future__ import annotations
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Optional
 
@@ -59,6 +60,28 @@ ETF_KEYWORDS = [
 ]
 
 
+KST = ZoneInfo("Asia/Seoul")
+
+
+def _holidays() -> set:
+    try:
+        path = Path(__file__).resolve().parent.parent / "data" / "krx_holidays.json"
+        return set(json.loads(path.read_text(encoding="utf-8")).get("holidays", []))
+    except Exception:
+        return set()
+
+
+def last_trade_date(now_kst: datetime) -> str:
+    """09:00 전이거나 주말·휴장일이면 직전 거래일, 아니면 오늘(한국 시간)."""
+    hol = _holidays()
+    d = now_kst.date()
+    if now_kst.hour < 9:
+        d -= timedelta(days=1)
+    while d.weekday() >= 5 or d.strftime("%Y-%m-%d") in hol:
+        d -= timedelta(days=1)
+    return d.strftime("%Y-%m-%d")
+
+
 def clean_text(value) -> str:
     if pd.isna(value):
         return ""
@@ -69,6 +92,12 @@ def normalize_code(value) -> str:
     s = clean_text(value)
     if not s:
         return ""
+    # 2026-12-18 버그 수정: 신규 상장 종목은 영문이 섞인 6자리 코드(예: 0012A0)를 쓴다.
+    # 예전에는 숫자만 남겨 0012A0 -> 000120(CJ대한통운)처럼 다른 종목과 겹쳤다.
+    # -> 영문·숫자 6자리 코드는 그대로(대문자) 쓴다.
+    up = s.upper()
+    if re.fullmatch(r"[0-9A-Z]{6}", up):
+        return up
     m = re.search(r"(\d{6})", s)
     if m:
         return m.group(1)
@@ -313,13 +342,21 @@ def build_market_raw() -> dict:
     if not rows:
         raise RuntimeError("market_raw 최종 rows 가 비어 있음. 섹터 매핑 또는 latest 데이터 확인 필요")
 
-    generated_at = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    trade_date = datetime.now().strftime("%Y-%m-%d")
+    # 2026-12-18 버그 수정: GitHub Actions 서버는 UTC라서 datetime.now()가 9시간 늦게 찍혔다
+    # (13:13 KST 실행이 "04:13"으로 기록). 항상 한국 시간으로 기록한다.
+    now_kst = datetime.now(KST)
+    generated_at = now_kst.strftime("%Y-%m-%d %H:%M:%S")
+    trade_date = last_trade_date(now_kst)
+    latest_state = clean_text(
+        latest_payload.get("meta", {}).get("session_state", latest_payload.get("session_state", ""))
+    )
 
     payload = {
         "meta": {
             "trade_date": trade_date,
             "generated_at": generated_at,
+            "generated_at_kst": generated_at,
+            "session_state": latest_state,
             "project_root": str(PROJECT_ROOT),
             "source_latest_file": str(LATEST_PATH),
             "source_sector_file": str(EXCEL_PATH),

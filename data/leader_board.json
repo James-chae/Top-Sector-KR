@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 10:23:44",
+    "generated_at_kst": "2026-12-22 10:26:27",
     "mode": "intraday",
     "session_state": "intraday",
     "leader_count": 5,
     "sector_count": 4,
-    "market_bias": "보안 중심 강세 / 상위섹터 점수 43.5",
+    "market_bias": "보안 중심 강세 / 상위섹터 점수 47.9",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,27 +26,27 @@
   "top_sectors": [
     {
       "sector": "보안",
-      "score": 43.5,
+      "score": 47.9,
       "leaders": 1,
-      "avg_change_pct": 23.21
+      "avg_change_pct": 27.26
     },
     {
       "sector": "자동차",
       "score": 39.9,
       "leaders": 2,
-      "avg_change_pct": 1.52
+      "avg_change_pct": 1.61
     },
     {
       "sector": "IT서비스",
-      "score": 34.5,
+      "score": 34.3,
       "leaders": 1,
-      "avg_change_pct": 7.12
+      "avg_change_pct": 6.89
     },
     {
       "sector": "반도체",
-      "score": 20.2,
+      "score": 19.9,
       "leaders": 1,
-      "avg_change_pct": 5.52
+      "avg_change_pct": 5.31
     }
   ],
   "leaders": [
@@ -54,26 +54,26 @@
       "code": "054920",
       "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 7910,
-      "change_value": 1490,
-      "change_pct": 23.21,
-      "volume": 18845796,
-      "trading_value_okrw": 1438.0,
+      "price": 8170,
+      "change_value": 1750,
+      "change_pct": 27.26,
+      "volume": 19579666,
+      "trading_value_okrw": 1498.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 33.9,
+      "score": 38.1,
       "rank": 1
     },
     {
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 320000,
-      "change_value": 6000,
-      "change_pct": 1.91,
-      "volume": 1811199,
-      "trading_value_okrw": 5807.0,
+      "price": 320250,
+      "change_value": 6250,
+      "change_pct": 1.99,
+      "volume": 1825533,
+      "trading_value_okrw": 5853.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
@@ -84,45 +84,45 @@
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 353500,
-      "change_value": 23500,
-      "change_pct": 7.12,
-      "volume": 957076,
-      "trading_value_okrw": 3262.0,
+      "price": 352750,
+      "change_value": 22750,
+      "change_pct": 6.89,
+      "volume": 968126,
+      "trading_value_okrw": 3301.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 20.3,
+      "score": 20.1,
       "rank": 3
     },
     {
       "code": "033240",
       "name": "자화전자",
       "market": "KOSPI",
-      "price": 24850,
-      "change_value": 1300,
-      "change_pct": 5.52,
-      "volume": 4498577,
-      "trading_value_okrw": 1155.0,
+      "price": 24800,
+      "change_value": 1250,
+      "change_pct": 5.31,
+      "volume": 4505979,
+      "trading_value_okrw": 1157.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 11.3,
+      "score": 11.0,
       "rank": 4
     },
     {
       "code": "012330",
       "name": "현대모비스",
       "market": "KOSPI",
-      "price": 452000,
-      "change_value": 5000,
-      "change_pct": 1.12,
-      "volume": 292226,
-      "trading_value_okrw": 1313.0,
+      "price": 452500,
+      "change_value": 5500,
+      "change_pct": 1.23,
+      "volume": 294359,
+      "trading_value_okrw": 1322.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 6.4,
+      "score": 6.5,
       "rank": 5
     }
   ]

@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 09:28:44",
+    "generated_at_kst": "2026-12-22 09:31:26",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 3,
-    "sector_count": 3,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 39.9",
+    "leader_count": 4,
+    "sector_count": 4,
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 41.0",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,19 +26,25 @@
   "top_sectors": [
     {
       "sector": "자동차",
-      "score": 39.9,
+      "score": 41.0,
       "leaders": 1,
-      "avg_change_pct": 2.39
+      "avg_change_pct": 2.87
     },
     {
       "sector": "IT서비스",
-      "score": 24.9,
+      "score": 26.5,
       "leaders": 1,
-      "avg_change_pct": 1.06
+      "avg_change_pct": 2.58
+    },
+    {
+      "sector": "반도체",
+      "score": 25.2,
+      "leaders": 1,
+      "avg_change_pct": 7.86
     },
     {
       "sector": "원전",
-      "score": 20.1,
+      "score": 19.8,
       "leaders": 1,
       "avg_change_pct": 2.12
     }
@@ -48,31 +54,46 @@
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 321500,
-      "change_value": 7500,
-      "change_pct": 2.39,
-      "volume": 1028423,
-      "trading_value_okrw": 3279.0,
+      "price": 323000,
+      "change_value": 9000,
+      "change_pct": 2.87,
+      "volume": 1081037,
+      "trading_value_okrw": 3449.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 25.7,
+      "score": 26.4,
       "rank": 1
+    },
+    {
+      "code": "033240",
+      "name": "자화전자",
+      "market": "KOSPI",
+      "price": 25400,
+      "change_value": 1850,
+      "change_pct": 7.86,
+      "volume": 3936092,
+      "trading_value_okrw": 1014.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 16.7,
+      "rank": 2
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 333500,
-      "change_value": 3500,
-      "change_pct": 1.06,
-      "volume": 553671,
-      "trading_value_okrw": 1862.0,
+      "price": 338500,
+      "change_value": 8500,
+      "change_pct": 2.58,
+      "volume": 574043,
+      "trading_value_okrw": 1931.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 14.3,
-      "rank": 2
+      "score": 15.7,
+      "rank": 3
     },
     {
       "code": "034020",
@@ -81,13 +102,13 @@
       "price": 53000,
       "change_value": 1100,
       "change_pct": 2.12,
-      "volume": 2098074,
-      "trading_value_okrw": 1117.0,
+      "volume": 2155153,
+      "trading_value_okrw": 1148.0,
       "sector1": "원전",
       "sector2": "",
       "sector": "원전",
-      "score": 11.3,
-      "rank": 3
+      "score": 10.9,
+      "rank": 4
     }
   ]
 }

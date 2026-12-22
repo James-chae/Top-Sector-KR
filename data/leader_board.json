@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 09:16:26",
+    "generated_at_kst": "2026-12-22 09:18:43",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 1,
-    "sector_count": 1,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 42.7",
+    "leader_count": 3,
+    "sector_count": 3,
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 40.6",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,9 +26,21 @@
   "top_sectors": [
     {
       "sector": "자동차",
-      "score": 42.7,
+      "score": 40.6,
       "leaders": 1,
-      "avg_change_pct": 2.39
+      "avg_change_pct": 1.59
+    },
+    {
+      "sector": "IT서비스",
+      "score": 26.0,
+      "leaders": 1,
+      "avg_change_pct": 1.82
+    },
+    {
+      "sector": "원전",
+      "score": 21.4,
+      "leaders": 1,
+      "avg_change_pct": 2.31
     }
   ],
   "leaders": [
@@ -36,16 +48,46 @@
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 321500,
-      "change_value": 7500,
-      "change_pct": 2.39,
-      "volume": 910562,
-      "trading_value_okrw": 2902.0,
+      "price": 319000,
+      "change_value": 5000,
+      "change_pct": 1.59,
+      "volume": 943751,
+      "trading_value_okrw": 3008.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 29.5,
+      "score": 27.1,
       "rank": 1
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "price": 336000,
+      "change_value": 6000,
+      "change_pct": 1.82,
+      "volume": 491684,
+      "trading_value_okrw": 1654.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 15.8,
+      "rank": 2
+    },
+    {
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "market": "KOSPI",
+      "price": 53100,
+      "change_value": 1200,
+      "change_pct": 2.31,
+      "volume": 1916609,
+      "trading_value_okrw": 1021.0,
+      "sector1": "원전",
+      "sector2": "",
+      "sector": "원전",
+      "score": 12.8,
+      "rank": 3
     }
   ]
 }

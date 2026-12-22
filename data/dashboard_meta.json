@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-22",
-  "generated_at_kst": "2026-12-22 12:31:28 KST",
+  "generated_at_kst": "2026-12-22 12:45:21 KST",
   "mode": "intraday",
   "session_state": "intraday",
   "pipeline_ok": true,
@@ -8,8 +8,8 @@
   "counts": {
     "latest_krx_rows": 4343,
     "market_raw_rows": 2649,
-    "leader_count": 7,
-    "sector_count": 5,
+    "leader_count": 8,
+    "sector_count": 6,
     "calendar_days": 120
   },
   "notes": "real pipeline: fetch -> market_raw -> score -> calendar"

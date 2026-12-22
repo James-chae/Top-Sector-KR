@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 09:06:27",
+    "generated_at_kst": "2026-12-22 09:08:44",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 1,
-    "sector_count": 1,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 44.5",
+    "leader_count": 2,
+    "sector_count": 2,
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 46.4",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,9 +26,15 @@
   "top_sectors": [
     {
       "sector": "자동차",
-      "score": 44.5,
+      "score": 46.4,
       "leaders": 1,
       "avg_change_pct": 1.43
+    },
+    {
+      "sector": "IT서비스",
+      "score": 28.6,
+      "leaders": 1,
+      "avg_change_pct": 1.36
     }
   ],
   "leaders": [
@@ -39,13 +45,28 @@
       "price": 318500,
       "change_value": 4500,
       "change_pct": 1.43,
-      "volume": 725392,
-      "trading_value_okrw": 2311.0,
+      "volume": 814550,
+      "trading_value_okrw": 2597.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 32.7,
+      "score": 34.0,
       "rank": 1
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "price": 334500,
+      "change_value": 4500,
+      "change_pct": 1.36,
+      "volume": 420099,
+      "trading_value_okrw": 1416.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 19.1,
+      "rank": 2
     }
   ]
 }

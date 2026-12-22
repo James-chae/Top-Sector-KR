@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 09:13:43",
+    "generated_at_kst": "2026-12-22 09:16:26",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 3,
-    "sector_count": 3,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 42.2",
+    "leader_count": 1,
+    "sector_count": 1,
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 42.7",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,21 +26,9 @@
   "top_sectors": [
     {
       "sector": "자동차",
-      "score": 42.2,
+      "score": 42.7,
       "leaders": 1,
-      "avg_change_pct": 0.8
-    },
-    {
-      "sector": "반도체",
-      "score": 32.5,
-      "leaders": 1,
-      "avg_change_pct": 11.04
-    },
-    {
-      "sector": "원전",
-      "score": 23.2,
-      "leaders": 1,
-      "avg_change_pct": 3.08
+      "avg_change_pct": 2.39
     }
   ],
   "leaders": [
@@ -48,46 +36,16 @@
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 316500,
-      "change_value": 2500,
-      "change_pct": 0.8,
-      "volume": 873350,
-      "trading_value_okrw": 2783.0,
+      "price": 321500,
+      "change_value": 7500,
+      "change_pct": 2.39,
+      "volume": 910562,
+      "trading_value_okrw": 2902.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 29.3,
+      "score": 29.5,
       "rank": 1
-    },
-    {
-      "code": "033240",
-      "name": "자화전자",
-      "market": "KOSPI",
-      "price": 26150,
-      "change_value": 2600,
-      "change_pct": 11.04,
-      "volume": 3439548,
-      "trading_value_okrw": 886.0,
-      "sector1": "반도체",
-      "sector2": "",
-      "sector": "반도체",
-      "score": 24.3,
-      "rank": 2
-    },
-    {
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "market": "KOSPI",
-      "price": 53500,
-      "change_value": 1600,
-      "change_pct": 3.08,
-      "volume": 1786638,
-      "trading_value_okrw": 952.0,
-      "sector1": "원전",
-      "sector2": "",
-      "sector": "원전",
-      "score": 14.8,
-      "rank": 3
     }
   ]
 }

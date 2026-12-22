@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 09:18:43",
+    "generated_at_kst": "2026-12-22 09:21:26",
     "mode": "intraday",
     "session_state": "intraday",
     "leader_count": 3,
     "sector_count": 3,
-    "market_bias": "자동차 중심 강세 / 상위섹터 점수 40.6",
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 39.8",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,19 +26,19 @@
   "top_sectors": [
     {
       "sector": "자동차",
-      "score": 40.6,
+      "score": 39.8,
       "leaders": 1,
-      "avg_change_pct": 1.59
+      "avg_change_pct": 1.75
     },
     {
       "sector": "IT서비스",
-      "score": 26.0,
+      "score": 27.2,
       "leaders": 1,
-      "avg_change_pct": 1.82
+      "avg_change_pct": 2.88
     },
     {
       "sector": "원전",
-      "score": 21.4,
+      "score": 21.2,
       "leaders": 1,
       "avg_change_pct": 2.31
     }
@@ -48,30 +48,30 @@
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "price": 319000,
-      "change_value": 5000,
-      "change_pct": 1.59,
-      "volume": 943751,
-      "trading_value_okrw": 3008.0,
+      "price": 319500,
+      "change_value": 5500,
+      "change_pct": 1.75,
+      "volume": 961958,
+      "trading_value_okrw": 3066.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 27.1,
+      "score": 26.2,
       "rank": 1
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 336000,
-      "change_value": 6000,
-      "change_pct": 1.82,
-      "volume": 491684,
-      "trading_value_okrw": 1654.0,
+      "price": 339500,
+      "change_value": 9500,
+      "change_pct": 2.88,
+      "volume": 521374,
+      "trading_value_okrw": 1754.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 15.8,
+      "score": 16.8,
       "rank": 2
     },
     {
@@ -81,12 +81,12 @@
       "price": 53100,
       "change_value": 1200,
       "change_pct": 2.31,
-      "volume": 1916609,
-      "trading_value_okrw": 1021.0,
+      "volume": 1988341,
+      "trading_value_okrw": 1059.0,
       "sector1": "원전",
       "sector2": "",
       "sector": "원전",
-      "score": 12.8,
+      "score": 12.5,
       "rank": 3
     }
   ]

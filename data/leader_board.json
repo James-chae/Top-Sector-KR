@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-22",
-    "generated_at_kst": "2026-12-22 09:53:44",
+    "generated_at_kst": "2026-12-22 09:56:26",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 5,
-    "sector_count": 5,
-    "market_bias": "보안 중심 강세 / 상위섹터 점수 46.3",
+    "leader_count": 4,
+    "sector_count": 4,
+    "market_bias": "자동차 중심 강세 / 상위섹터 점수 45.9",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -25,34 +25,28 @@
   },
   "top_sectors": [
     {
-      "sector": "보안",
-      "score": 46.3,
-      "leaders": 1,
-      "avg_change_pct": 26.17
-    },
-    {
       "sector": "자동차",
       "score": 45.9,
       "leaders": 1,
       "avg_change_pct": 2.07
     },
     {
-      "sector": "IT서비스",
-      "score": 26.0,
+      "sector": "보안",
+      "score": 43.5,
       "leaders": 1,
-      "avg_change_pct": 3.03
+      "avg_change_pct": 23.05
+    },
+    {
+      "sector": "IT서비스",
+      "score": 25.8,
+      "leaders": 1,
+      "avg_change_pct": 2.88
     },
     {
       "sector": "반도체",
       "score": 21.4,
       "leaders": 1,
-      "avg_change_pct": 5.73
-    },
-    {
-      "sector": "원전",
-      "score": 18.0,
-      "leaders": 1,
-      "avg_change_pct": 1.16
+      "avg_change_pct": 5.94
     }
   ],
   "leaders": [
@@ -60,15 +54,15 @@
       "code": "054920",
       "name": "한컴위드",
       "market": "KOSDAQ",
-      "price": 8100,
-      "change_value": 1680,
-      "change_pct": 26.17,
-      "volume": 15908570,
-      "trading_value_okrw": 1205.0,
+      "price": 7900,
+      "change_value": 1480,
+      "change_pct": 23.05,
+      "volume": 16697097,
+      "trading_value_okrw": 1268.0,
       "sector1": "보안",
       "sector2": "",
       "sector": "보안",
-      "score": 37.3,
+      "score": 34.3,
       "rank": 1
     },
     {
@@ -78,8 +72,8 @@
       "price": 320500,
       "change_value": 6500,
       "change_pct": 2.07,
-      "volume": 1563367,
-      "trading_value_okrw": 5013.0,
+      "volume": 1603808,
+      "trading_value_okrw": 5143.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
@@ -90,46 +84,31 @@
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 340000,
-      "change_value": 10000,
-      "change_pct": 3.03,
-      "volume": 659776,
-      "trading_value_okrw": 2222.0,
+      "price": 339500,
+      "change_value": 9500,
+      "change_pct": 2.88,
+      "volume": 668880,
+      "trading_value_okrw": 2252.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 14.5,
+      "score": 14.2,
       "rank": 3
     },
     {
       "code": "033240",
       "name": "자화전자",
       "market": "KOSPI",
-      "price": 24900,
-      "change_value": 1350,
-      "change_pct": 5.73,
-      "volume": 4276723,
-      "trading_value_okrw": 1100.0,
+      "price": 24950,
+      "change_value": 1400,
+      "change_pct": 5.94,
+      "volume": 4294827,
+      "trading_value_okrw": 1104.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 12.6,
+      "score": 12.7,
       "rank": 4
-    },
-    {
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "market": "KOSPI",
-      "price": 52500,
-      "change_value": 600,
-      "change_pct": 1.16,
-      "volume": 2502869,
-      "trading_value_okrw": 1331.0,
-      "sector1": "원전",
-      "sector2": "",
-      "sector": "원전",
-      "score": 8.7,
-      "rank": 5
     }
   ]
 }

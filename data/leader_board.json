@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-23",
-    "generated_at_kst": "2026-12-23 09:01:27",
+    "generated_at_kst": "2026-12-23 09:06:27",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 1,
+    "leader_count": 2,
     "sector_count": 1,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 29.2",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 79.6",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -25,27 +25,42 @@
   },
   "top_sectors": [
     {
-      "sector": "IT서비스",
-      "score": 29.2,
-      "leaders": 1,
-      "avg_change_pct": 1.75
+      "sector": "반도체",
+      "score": 79.6,
+      "leaders": 2,
+      "avg_change_pct": 2.13
     }
   ],
   "leaders": [
     {
-      "code": "053800",
-      "name": "안랩",
-      "market": "KOSDAQ",
-      "price": 348500,
-      "change_value": 6000,
-      "change_pct": 1.75,
-      "volume": 292572,
-      "trading_value_okrw": 1037.0,
-      "sector1": "IT서비스",
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "price": 183200,
+      "change_value": 4300,
+      "change_pct": 2.4,
+      "volume": 3525846,
+      "trading_value_okrw": 6365.0,
+      "sector1": "반도체",
       "sector2": "",
-      "sector": "IT서비스",
-      "score": 20.6,
+      "sector": "반도체",
+      "score": 71.0,
       "rank": 1
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "price": 1204000,
+      "change_value": 22000,
+      "change_pct": 1.86,
+      "volume": 313158,
+      "trading_value_okrw": 3719.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 40.2,
+      "rank": 2
     }
   ]
 }

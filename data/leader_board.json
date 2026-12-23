@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-23",
-    "generated_at_kst": "2026-12-23 10:26:27",
+    "generated_at_kst": "2026-12-23 10:31:26",
     "mode": "intraday",
     "session_state": "intraday",
     "leader_count": 6,
     "sector_count": 6,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 89.5",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 89.7",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,39 +26,39 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 89.5,
+      "score": 89.7,
       "leaders": 1,
-      "avg_change_pct": 2.01
-    },
-    {
-      "sector": "원전",
-      "score": 36.3,
-      "leaders": 1,
-      "avg_change_pct": 7.9
+      "avg_change_pct": 2.12
     },
     {
       "sector": "에너지",
-      "score": 35.8,
+      "score": 37.5,
       "leaders": 1,
-      "avg_change_pct": 21.34
+      "avg_change_pct": 22.85
+    },
+    {
+      "sector": "원전",
+      "score": 37.4,
+      "leaders": 1,
+      "avg_change_pct": 8.67
     },
     {
       "sector": "IT서비스",
-      "score": 27.9,
+      "score": 27.6,
       "leaders": 1,
-      "avg_change_pct": 3.21
+      "avg_change_pct": 2.77
     },
     {
       "sector": "우주",
-      "score": 20.2,
+      "score": 20.6,
       "leaders": 1,
-      "avg_change_pct": 4.95
+      "avg_change_pct": 5.32
     },
     {
       "sector": "지주사",
-      "score": 13.8,
+      "score": 14.2,
       "leaders": 1,
-      "avg_change_pct": 1.16
+      "avg_change_pct": 1.45
     }
   ],
   "leaders": [
@@ -66,90 +66,90 @@
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "price": 182500,
-      "change_value": 3600,
-      "change_pct": 2.01,
-      "volume": 11314908,
-      "trading_value_okrw": 20707.0,
+      "price": 182700,
+      "change_value": 3800,
+      "change_pct": 2.12,
+      "volume": 11469490,
+      "trading_value_okrw": 20989.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 71.5,
+      "score": 71.7,
       "rank": 1
     },
     {
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 48050,
-      "change_value": 8450,
-      "change_pct": 21.34,
-      "volume": 2740366,
-      "trading_value_okrw": 1308.0,
+      "price": 48650,
+      "change_value": 9050,
+      "change_pct": 22.85,
+      "volume": 2824276,
+      "trading_value_okrw": 1349.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
-      "score": 26.5,
+      "score": 28.2,
       "rank": 2
     },
     {
       "code": "034020",
       "name": "두산에너빌리티",
       "market": "KOSPI",
-      "price": 56000,
-      "change_value": 4100,
-      "change_pct": 7.9,
-      "volume": 6328625,
-      "trading_value_okrw": 3524.0,
+      "price": 56400,
+      "change_value": 4500,
+      "change_pct": 8.67,
+      "volume": 6451698,
+      "trading_value_okrw": 3593.0,
       "sector1": "원전",
       "sector2": "",
       "sector": "원전",
-      "score": 21.5,
+      "score": 22.4,
       "rank": 3
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 353500,
-      "change_value": 11000,
-      "change_pct": 3.21,
-      "volume": 938436,
-      "trading_value_okrw": 3251.0,
+      "price": 352000,
+      "change_value": 9500,
+      "change_pct": 2.77,
+      "volume": 951217,
+      "trading_value_okrw": 3296.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 13.8,
+      "score": 13.4,
       "rank": 4
     },
     {
       "code": "211270",
       "name": "AP위성",
       "market": "KOSDAQ",
-      "price": 14200,
-      "change_value": 670,
-      "change_pct": 4.95,
-      "volume": 7576799,
-      "trading_value_okrw": 1103.0,
+      "price": 14250,
+      "change_value": 720,
+      "change_pct": 5.32,
+      "volume": 7686917,
+      "trading_value_okrw": 1118.0,
       "sector1": "우주",
       "sector2": "",
       "sector": "우주",
-      "score": 11.4,
+      "score": 11.8,
       "rank": 5
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
       "market": "KOSPI",
-      "price": 699000,
-      "change_value": 8000,
-      "change_pct": 1.16,
-      "volume": 165819,
-      "trading_value_okrw": 1163.0,
+      "price": 701000,
+      "change_value": 10000,
+      "change_pct": 1.45,
+      "volume": 170525,
+      "trading_value_okrw": 1196.0,
       "sector1": "지주사",
       "sector2": "",
       "sector": "지주사",
-      "score": 4.9,
+      "score": 5.2,
       "rank": 6
     }
   ]

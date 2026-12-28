@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-28",
-    "generated_at_kst": "2026-12-28 11:24:12",
+    "generated_at_kst": "2026-12-28 11:44:40",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 5,
+    "leader_count": 6,
     "sector_count": 4,
-    "market_bias": "에너지 중심 강세 / 상위섹터 점수 43.3",
+    "market_bias": "에너지 중심 강세 / 상위섹터 점수 46.2",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [
       {
@@ -14,7 +14,7 @@
         "name": "범양건영",
         "market": "KOSPI",
         "change_pct": -95.5,
-        "trading_value_okrw": 6
+        "trading_value_okrw": 7
       }
     ],
     "source_status": "score_leaders_from_market_raw_real",
@@ -34,27 +34,27 @@
   "top_sectors": [
     {
       "sector": "에너지",
-      "score": 43.3,
+      "score": 46.2,
       "leaders": 1,
-      "avg_change_pct": 17.78
+      "avg_change_pct": 20.44
     },
     {
       "sector": "로봇",
-      "score": 35.9,
+      "score": 36.6,
       "leaders": 2,
-      "avg_change_pct": 11.43
+      "avg_change_pct": 12.15
     },
     {
       "sector": "IT서비스",
-      "score": 27.1,
-      "leaders": 1,
-      "avg_change_pct": 9.08
+      "score": 30.2,
+      "leaders": 2,
+      "avg_change_pct": 5.12
     },
     {
       "sector": "바이오",
-      "score": 20.6,
+      "score": 20.4,
       "leaders": 1,
-      "avg_change_pct": 5.66
+      "avg_change_pct": 5.42
     }
   ],
   "leaders": [
@@ -62,30 +62,30 @@
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 53000,
-      "change_value": 8000,
-      "change_pct": 17.78,
-      "volume": 5644581,
-      "trading_value_okrw": 2906.0,
+      "price": 54200,
+      "change_value": 9200,
+      "change_pct": 20.44,
+      "volume": 5941035,
+      "trading_value_okrw": 3067.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
-      "score": 30.0,
+      "score": 32.5,
       "rank": 1
     },
     {
       "code": "060720",
       "name": "KH바텍",
       "market": "KOSDAQ",
-      "price": 18950,
-      "change_value": 2680,
-      "change_pct": 16.47,
-      "volume": 7267243,
-      "trading_value_okrw": 1376.0,
+      "price": 19030,
+      "change_value": 2760,
+      "change_pct": 16.96,
+      "volume": 7384966,
+      "trading_value_okrw": 1398.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 24.4,
+      "score": 24.5,
       "rank": 2
     },
     {
@@ -95,43 +95,58 @@
       "price": 390500,
       "change_value": 32500,
       "change_pct": 9.08,
-      "volume": 548863,
-      "trading_value_okrw": 2030.0,
+      "volume": 672132,
+      "trading_value_okrw": 2513.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 16.1,
+      "score": 17.2,
       "rank": 3
     },
     {
       "code": "108490",
       "name": "로보티즈",
       "market": "KOSDAQ",
-      "price": 282500,
-      "change_value": 17000,
-      "change_pct": 6.4,
-      "volume": 719144,
-      "trading_value_okrw": 2017.0,
+      "price": 285000,
+      "change_value": 19500,
+      "change_pct": 7.34,
+      "volume": 744527,
+      "trading_value_okrw": 2089.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 13.4,
+      "score": 14.2,
       "rank": 4
     },
     {
       "code": "068270",
       "name": "셀트리온",
       "market": "KOSPI",
-      "price": 224000,
-      "change_value": 12000,
-      "change_pct": 5.66,
-      "volume": 676613,
-      "trading_value_okrw": 1485.0,
+      "price": 223500,
+      "change_value": 11500,
+      "change_pct": 5.42,
+      "volume": 705648,
+      "trading_value_okrw": 1550.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 10.9,
+      "score": 10.5,
       "rank": 5
+    },
+    {
+      "code": "064400",
+      "name": "LG씨엔에스",
+      "market": "KOSPI",
+      "price": 106000,
+      "change_value": 1200,
+      "change_pct": 1.15,
+      "volume": 1503700,
+      "trading_value_okrw": 1603.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 6.8,
+      "rank": 6
     }
   ]
 }

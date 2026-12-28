@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-28",
-    "generated_at_kst": "2026-12-28 19:55:39",
+    "generated_at_kst": "2026-12-28 19:59:28",
     "mode": "closing",
     "session_state": "closing",
-    "leader_count": 12,
+    "leader_count": 13,
     "sector_count": 8,
-    "market_bias": "에너지 중심 강세 / 상위섹터 점수 44.8",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 42.8",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [
       {
@@ -33,28 +33,28 @@
   },
   "top_sectors": [
     {
-      "sector": "에너지",
-      "score": 44.8,
-      "leaders": 1,
-      "avg_change_pct": 20.89
+      "sector": "IT서비스",
+      "score": 42.8,
+      "leaders": 3,
+      "avg_change_pct": 8.8
     },
     {
-      "sector": "IT서비스",
-      "score": 42.9,
-      "leaders": 3,
-      "avg_change_pct": 8.85
+      "sector": "에너지",
+      "score": 41.2,
+      "leaders": 2,
+      "avg_change_pct": 13.93
     },
     {
       "sector": "자동차",
-      "score": 37.3,
+      "score": 37.9,
       "leaders": 1,
-      "avg_change_pct": 25.81
+      "avg_change_pct": 26.39
     },
     {
       "sector": "로봇",
-      "score": 32.8,
+      "score": 33.0,
       "leaders": 2,
-      "avg_change_pct": 9.75
+      "avg_change_pct": 10.0
     },
     {
       "sector": "기타",
@@ -64,21 +64,21 @@
     },
     {
       "sector": "바이오",
-      "score": 20.1,
+      "score": 19.9,
       "leaders": 1,
-      "avg_change_pct": 4.25
+      "avg_change_pct": 4.01
     },
     {
       "sector": "지주사",
-      "score": 19.9,
+      "score": 19.7,
       "leaders": 1,
-      "avg_change_pct": 7.9
+      "avg_change_pct": 7.78
     },
     {
       "sector": "의료기기",
-      "score": 18.9,
+      "score": 19.1,
       "leaders": 1,
-      "avg_change_pct": 8.12
+      "avg_change_pct": 8.26
     }
   ],
   "leaders": [
@@ -86,30 +86,30 @@
       "code": "0015S0",
       "name": "페스카로",
       "market": "KOSDAQ",
-      "price": 13160,
-      "change_value": 2700,
-      "change_pct": 25.81,
-      "volume": 8928710,
-      "trading_value_okrw": 1109.0,
+      "price": 13220,
+      "change_value": 2760,
+      "change_pct": 26.39,
+      "volume": 9007950,
+      "trading_value_okrw": 1119.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 28.5,
+      "score": 29.1,
       "rank": 1
     },
     {
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 54400,
-      "change_value": 9400,
-      "change_pct": 20.89,
-      "volume": 8623578,
-      "trading_value_okrw": 4530.0,
+      "price": 54200,
+      "change_value": 9200,
+      "change_pct": 20.44,
+      "volume": 8666619,
+      "trading_value_okrw": 4553.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
-      "score": 27.4,
+      "score": 27.0,
       "rank": 2
     },
     {
@@ -124,22 +124,22 @@
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 20.5,
+      "score": 20.4,
       "rank": 3
     },
     {
       "code": "060720",
       "name": "KH바텍",
       "market": "KOSDAQ",
-      "price": 18310,
-      "change_value": 2040,
-      "change_pct": 12.54,
-      "volume": 9560751,
-      "trading_value_okrw": 1807.0,
+      "price": 18390,
+      "change_value": 2120,
+      "change_pct": 13.03,
+      "volume": 9582392,
+      "trading_value_okrw": 1811.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
-      "score": 16.1,
+      "score": 16.6,
       "rank": 4
     },
     {
@@ -149,8 +149,8 @@
       "price": 106600,
       "change_value": 11200,
       "change_pct": 11.74,
-      "volume": 1171913,
-      "trading_value_okrw": 1247.0,
+      "volume": 1173325,
+      "trading_value_okrw": 1249.0,
       "sector1": "기타",
       "sector2": "",
       "sector": "기타",
@@ -161,15 +161,15 @@
       "code": "032620",
       "name": "GC메디아이",
       "market": "KOSDAQ",
-      "price": 4450,
-      "change_value": 350,
-      "change_pct": 8.54,
-      "volume": 22426223,
-      "trading_value_okrw": 1034.0,
+      "price": 4445,
+      "change_value": 345,
+      "change_pct": 8.41,
+      "volume": 22464687,
+      "trading_value_okrw": 1035.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 13.3,
+      "score": 13.1,
       "rank": 6
     },
     {
@@ -179,8 +179,8 @@
       "price": 284000,
       "change_value": 18500,
       "change_pct": 6.97,
-      "volume": 1056589,
-      "trading_value_okrw": 2981.0,
+      "volume": 1060740,
+      "trading_value_okrw": 2993.0,
       "sector1": "로봇",
       "sector2": "",
       "sector": "로봇",
@@ -191,46 +191,61 @@
       "code": "328130",
       "name": "루닛",
       "market": "KOSDAQ",
-      "price": 14920,
-      "change_value": 1120,
-      "change_pct": 8.12,
-      "volume": 6868374,
-      "trading_value_okrw": 1016.0,
+      "price": 14940,
+      "change_value": 1140,
+      "change_pct": 8.26,
+      "volume": 6885049,
+      "trading_value_okrw": 1018.0,
       "sector1": "의료기기",
       "sector2": "",
       "sector": "의료기기",
-      "score": 10.4,
+      "score": 10.5,
       "rank": 8
     },
     {
       "code": "0126Z0",
       "name": "삼성에피스홀딩스",
       "market": "KOSPI",
-      "price": 444000,
-      "change_value": 32500,
-      "change_pct": 7.9,
-      "volume": 366682,
-      "trading_value_okrw": 1617.0,
+      "price": 443500,
+      "change_value": 32000,
+      "change_pct": 7.78,
+      "volume": 367510,
+      "trading_value_okrw": 1621.0,
       "sector1": "지주사",
       "sector2": "",
       "sector": "지주사",
-      "score": 9.8,
+      "score": 9.7,
       "rank": 9
+    },
+    {
+      "code": "010060",
+      "name": "OCI홀딩스",
+      "market": "KOSPI",
+      "price": 197100,
+      "change_value": 13600,
+      "change_pct": 7.41,
+      "volume": 509124,
+      "trading_value_okrw": 1000.0,
+      "sector1": "에너지",
+      "sector2": "",
+      "sector": "에너지",
+      "score": 8.6,
+      "rank": 10
     },
     {
       "code": "068270",
       "name": "셀트리온",
       "market": "KOSPI",
-      "price": 221000,
-      "change_value": 9000,
-      "change_pct": 4.25,
-      "volume": 1204001,
-      "trading_value_okrw": 2658.0,
+      "price": 220500,
+      "change_value": 8500,
+      "change_pct": 4.01,
+      "volume": 1207042,
+      "trading_value_okrw": 2665.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 7.5,
-      "rank": 10
+      "score": 7.2,
+      "rank": 11
     },
     {
       "code": "263860",
@@ -245,7 +260,7 @@
       "sector2": "",
       "sector": "IT서비스",
       "score": 5.0,
-      "rank": 11
+      "rank": 12
     },
     {
       "code": "090460",
@@ -254,13 +269,13 @@
       "price": 20300,
       "change_value": 400,
       "change_pct": 2.01,
-      "volume": 5895109,
-      "trading_value_okrw": 1180.0,
+      "volume": 5929732,
+      "trading_value_okrw": 1187.0,
       "sector1": "전자",
       "sector2": "",
       "sector": "전자",
       "score": 4.3,
-      "rank": 12
+      "rank": 13
     }
   ]
 }

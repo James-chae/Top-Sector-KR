@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-29",
-    "generated_at_kst": "2026-12-29 09:11:27",
+    "generated_at_kst": "2026-12-29 09:16:28",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 2,
-    "sector_count": 2,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 64.7",
+    "leader_count": 5,
+    "sector_count": 5,
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 67.5",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,15 +26,33 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 64.7,
+      "score": 67.5,
       "leaders": 1,
-      "avg_change_pct": 2.91
+      "avg_change_pct": 3.44
     },
     {
       "sector": "에너지",
-      "score": 30.2,
+      "score": 31.7,
       "leaders": 1,
-      "avg_change_pct": 5.84
+      "avg_change_pct": 7.66
+    },
+    {
+      "sector": "IT서비스",
+      "score": 20.6,
+      "leaders": 1,
+      "avg_change_pct": 6.34
+    },
+    {
+      "sector": "2차전지",
+      "score": 20.1,
+      "leaders": 1,
+      "avg_change_pct": 5.47
+    },
+    {
+      "sector": "자동차",
+      "score": 16.1,
+      "leaders": 1,
+      "avg_change_pct": 1.77
     }
   ],
   "leaders": [
@@ -42,31 +60,76 @@
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "price": 1167000,
-      "change_value": 33000,
-      "change_pct": 2.91,
-      "volume": 667169,
-      "trading_value_okrw": 7721.0,
+      "price": 1173000,
+      "change_value": 39000,
+      "change_pct": 3.44,
+      "volume": 766150,
+      "trading_value_okrw": 8881.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 46.6,
+      "score": 49.5,
       "rank": 1
     },
     {
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 58000,
-      "change_value": 3200,
-      "change_pct": 5.84,
-      "volume": 3314422,
-      "trading_value_okrw": 1956.0,
+      "price": 59000,
+      "change_value": 4200,
+      "change_pct": 7.66,
+      "volume": 3454808,
+      "trading_value_okrw": 2038.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
-      "score": 19.4,
+      "score": 20.6,
       "rank": 2
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "market": "KOSDAQ",
+      "price": 436000,
+      "change_value": 26000,
+      "change_pct": 6.34,
+      "volume": 245446,
+      "trading_value_okrw": 1053.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 11.9,
+      "rank": 3
+    },
+    {
+      "code": "006400",
+      "name": "삼성SDI",
+      "market": "KOSPI",
+      "price": 443500,
+      "change_value": 23000,
+      "change_pct": 5.47,
+      "volume": 253464,
+      "trading_value_okrw": 1107.0,
+      "sector1": "2차전지",
+      "sector2": "",
+      "sector": "2차전지",
+      "score": 11.3,
+      "rank": 4
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "market": "KOSPI",
+      "price": 316500,
+      "change_value": 5500,
+      "change_pct": 1.77,
+      "volume": 336011,
+      "trading_value_okrw": 1068.0,
+      "sector1": "자동차",
+      "sector2": "",
+      "sector": "자동차",
+      "score": 7.5,
+      "rank": 5
     }
   ]
 }

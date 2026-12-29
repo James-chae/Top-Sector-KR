@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-29",
-    "generated_at_kst": "2026-12-29 09:26:27",
+    "generated_at_kst": "2026-12-29 09:31:27",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 5,
+    "leader_count": 6,
     "sector_count": 5,
-    "market_bias": "반도체 중심 강세 / 상위섹터 점수 69.0",
+    "market_bias": "반도체 중심 강세 / 상위섹터 점수 85.1",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,27 +26,27 @@
   "top_sectors": [
     {
       "sector": "반도체",
-      "score": 69.0,
-      "leaders": 1,
-      "avg_change_pct": 2.82
+      "score": 85.1,
+      "leaders": 2,
+      "avg_change_pct": 1.96
     },
     {
       "sector": "에너지",
-      "score": 30.9,
+      "score": 29.6,
       "leaders": 1,
-      "avg_change_pct": 8.03
+      "avg_change_pct": 7.12
     },
     {
       "sector": "2차전지",
-      "score": 24.9,
+      "score": 24.3,
       "leaders": 1,
-      "avg_change_pct": 7.13
+      "avg_change_pct": 6.06
     },
     {
       "sector": "IT서비스",
-      "score": 18.5,
+      "score": 19.8,
       "leaders": 1,
-      "avg_change_pct": 1.46
+      "avg_change_pct": 1.83
     },
     {
       "sector": "자동차",
@@ -57,64 +57,79 @@
   ],
   "leaders": [
     {
-      "code": "000660",
-      "name": "SK하이닉스",
+      "code": "005930",
+      "name": "삼성전자",
       "market": "KOSPI",
-      "price": 1166000,
-      "change_value": 32000,
-      "change_pct": 2.82,
-      "volume": 931765,
-      "trading_value_okrw": 10822.0,
+      "price": 180500,
+      "change_value": 1800,
+      "change_pct": 1.01,
+      "volume": 8707537,
+      "trading_value_okrw": 15597.0,
       "sector1": "반도체",
       "sector2": "",
       "sector": "반도체",
-      "score": 51.0,
+      "score": 70.8,
       "rank": 1
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "price": 1167000,
+      "change_value": 33000,
+      "change_pct": 2.91,
+      "volume": 988126,
+      "trading_value_okrw": 11479.0,
+      "sector1": "반도체",
+      "sector2": "",
+      "sector": "반도체",
+      "score": 51.3,
+      "rank": 2
     },
     {
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 59200,
-      "change_value": 4400,
-      "change_pct": 8.03,
-      "volume": 3612641,
-      "trading_value_okrw": 2131.0,
+      "price": 58700,
+      "change_value": 3900,
+      "change_pct": 7.12,
+      "volume": 3667128,
+      "trading_value_okrw": 2163.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
-      "score": 19.6,
-      "rank": 2
+      "score": 18.2,
+      "rank": 3
     },
     {
       "code": "006400",
       "name": "삼성SDI",
       "market": "KOSPI",
-      "price": 450500,
-      "change_value": 30000,
-      "change_pct": 7.13,
-      "volume": 378646,
-      "trading_value_okrw": 1668.0,
+      "price": 446000,
+      "change_value": 25500,
+      "change_pct": 6.06,
+      "volume": 407775,
+      "trading_value_okrw": 1798.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 14.7,
-      "rank": 3
+      "score": 13.8,
+      "rank": 4
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 416000,
-      "change_value": 6000,
-      "change_pct": 1.46,
-      "volume": 368713,
-      "trading_value_okrw": 1571.0,
+      "price": 417500,
+      "change_value": 7500,
+      "change_pct": 1.83,
+      "volume": 413611,
+      "trading_value_okrw": 1758.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 8.6,
-      "rank": 4
+      "score": 9.4,
+      "rank": 5
     },
     {
       "code": "005380",
@@ -123,13 +138,13 @@
       "price": 317000,
       "change_value": 6000,
       "change_pct": 1.93,
-      "volume": 367274,
-      "trading_value_okrw": 1167.0,
+      "volume": 379473,
+      "trading_value_okrw": 1205.0,
       "sector1": "자동차",
       "sector2": "",
       "sector": "자동차",
-      "score": 7.3,
-      "rank": 5
+      "score": 7.2,
+      "rank": 6
     }
   ]
 }

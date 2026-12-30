@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-30",
-    "generated_at_kst": "2026-12-30 12:11:27",
+    "generated_at_kst": "2026-12-30 12:16:26",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 8,
-    "sector_count": 5,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 40.6",
+    "leader_count": 10,
+    "sector_count": 7,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 40.2",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,33 +26,45 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 40.6,
+      "score": 40.2,
       "leaders": 3,
-      "avg_change_pct": 5.75
+      "avg_change_pct": 5.36
     },
     {
       "sector": "우주",
-      "score": 28.5,
+      "score": 28.1,
       "leaders": 1,
-      "avg_change_pct": 11.86
+      "avg_change_pct": 11.45
     },
     {
       "sector": "2차전지",
-      "score": 27.8,
+      "score": 28.0,
       "leaders": 2,
-      "avg_change_pct": 6.43
+      "avg_change_pct": 6.71
     },
     {
       "sector": "바이오",
-      "score": 26.8,
+      "score": 26.0,
       "leaders": 1,
-      "avg_change_pct": 13.09
+      "avg_change_pct": 12.23
     },
     {
       "sector": "통신",
-      "score": 20.8,
+      "score": 21.5,
       "leaders": 1,
-      "avg_change_pct": 4.55
+      "avg_change_pct": 5.12
+    },
+    {
+      "sector": "지주사",
+      "score": 19.0,
+      "leaders": 1,
+      "avg_change_pct": 6.28
+    },
+    {
+      "sector": "자동차",
+      "score": 16.3,
+      "leaders": 1,
+      "avg_change_pct": 1.1
     }
   ],
   "leaders": [
@@ -60,60 +72,60 @@
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 84650,
-      "change_value": 7150,
-      "change_pct": 9.23,
-      "volume": 3549528,
-      "trading_value_okrw": 3222.0,
+      "price": 83800,
+      "change_value": 6300,
+      "change_pct": 8.13,
+      "volume": 3562226,
+      "trading_value_okrw": 3232.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 23.6,
+      "score": 22.4,
       "rank": 1
     },
     {
       "code": "100790",
       "name": "미래에셋벤처투자",
       "market": "KOSDAQ",
-      "price": 27350,
-      "change_value": 2900,
-      "change_pct": 11.86,
-      "volume": 5190303,
-      "trading_value_okrw": 1403.0,
+      "price": 27250,
+      "change_value": 2800,
+      "change_pct": 11.45,
+      "volume": 5213619,
+      "trading_value_okrw": 1409.0,
       "sector1": "금융",
       "sector2": "우주",
       "sector": "우주",
-      "score": 19.0,
+      "score": 18.6,
       "rank": 2
     },
     {
       "code": "000250",
       "name": "삼천당제약",
       "market": "KOSDAQ",
-      "price": 263500,
-      "change_value": 30500,
-      "change_pct": 13.09,
-      "volume": 458554,
-      "trading_value_okrw": 1133.0,
+      "price": 261500,
+      "change_value": 28500,
+      "change_pct": 12.23,
+      "volume": 464689,
+      "trading_value_okrw": 1149.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
-      "score": 18.0,
+      "score": 17.1,
       "rank": 3
     },
     {
       "code": "247540",
       "name": "에코프로비엠",
       "market": "KOSDAQ",
-      "price": 112000,
-      "change_value": 7600,
-      "change_pct": 7.28,
-      "volume": 1023147,
-      "trading_value_okrw": 1134.0,
+      "price": 112600,
+      "change_value": 8200,
+      "change_pct": 7.85,
+      "volume": 1030369,
+      "trading_value_okrw": 1142.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 12.3,
+      "score": 12.8,
       "rank": 4
     },
     {
@@ -123,13 +135,28 @@
       "price": 77700,
       "change_value": 4100,
       "change_pct": 5.57,
-      "volume": 1862046,
-      "trading_value_okrw": 1435.0,
+      "volume": 1870562,
+      "trading_value_okrw": 1442.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 12.1,
+      "score": 12.0,
       "rank": 5
+    },
+    {
+      "code": "178320",
+      "name": "서진시스템",
+      "market": "KOSDAQ",
+      "price": 36950,
+      "change_value": 1800,
+      "change_pct": 5.12,
+      "volume": 3915488,
+      "trading_value_okrw": 1411.0,
+      "sector1": "통신",
+      "sector2": "",
+      "sector": "통신",
+      "score": 11.9,
+      "rank": 6
     },
     {
       "code": "032190",
@@ -138,43 +165,58 @@
       "price": 23900,
       "change_value": 1350,
       "change_pct": 5.99,
-      "volume": 4227744,
-      "trading_value_okrw": 1054.0,
+      "volume": 4231490,
+      "trading_value_okrw": 1055.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 11.5,
-      "rank": 6
+      "score": 11.4,
+      "rank": 7
     },
     {
-      "code": "178320",
-      "name": "서진시스템",
-      "market": "KOSDAQ",
-      "price": 36750,
-      "change_value": 1600,
-      "change_pct": 4.55,
-      "volume": 3847632,
-      "trading_value_okrw": 1386.0,
-      "sector1": "통신",
+      "code": "0126Z0",
+      "name": "삼성에피스홀딩스",
+      "market": "KOSPI",
+      "price": 482500,
+      "change_value": 28500,
+      "change_pct": 6.28,
+      "volume": 211312,
+      "trading_value_okrw": 1004.0,
+      "sector1": "지주사",
       "sector2": "",
-      "sector": "통신",
-      "score": 11.3,
-      "rank": 7
+      "sector": "지주사",
+      "score": 10.5,
+      "rank": 8
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 104900,
-      "change_value": 2100,
-      "change_pct": 2.04,
-      "volume": 1403031,
-      "trading_value_okrw": 1493.0,
+      "price": 104800,
+      "change_value": 2000,
+      "change_pct": 1.95,
+      "volume": 1408189,
+      "trading_value_okrw": 1499.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 8.6,
-      "rank": 8
+      "score": 8.5,
+      "rank": 9
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "market": "KOSPI",
+      "price": 321500,
+      "change_value": 3500,
+      "change_pct": 1.1,
+      "volume": 430022,
+      "trading_value_okrw": 1365.0,
+      "sector1": "자동차",
+      "sector2": "",
+      "sector": "자동차",
+      "score": 6.9,
+      "rank": 10
     }
   ]
 }

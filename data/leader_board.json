@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-30",
-    "generated_at_kst": "2026-12-30 10:46:26",
+    "generated_at_kst": "2026-12-30 10:51:27",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 6,
-    "sector_count": 4,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 44.4",
+    "leader_count": 7,
+    "sector_count": 5,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 44.3",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,27 +26,33 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 44.4,
+      "score": 44.3,
       "leaders": 3,
-      "avg_change_pct": 5.28
+      "avg_change_pct": 5.24
     },
     {
       "sector": "우주",
-      "score": 30.5,
+      "score": 31.5,
       "leaders": 1,
-      "avg_change_pct": 14.11
+      "avg_change_pct": 14.72
     },
     {
       "sector": "2차전지",
-      "score": 23.0,
+      "score": 23.1,
       "leaders": 1,
-      "avg_change_pct": 6.93
+      "avg_change_pct": 7.07
     },
     {
       "sector": "통신",
-      "score": 20.3,
+      "score": 20.9,
       "leaders": 1,
-      "avg_change_pct": 4.41
+      "avg_change_pct": 4.98
+    },
+    {
+      "sector": "에너지",
+      "score": 16.8,
+      "leaders": 1,
+      "avg_change_pct": 1.57
     }
   ],
   "leaders": [
@@ -54,45 +60,45 @@
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 87400,
-      "change_value": 9900,
-      "change_pct": 12.77,
-      "volume": 3144724,
-      "trading_value_okrw": 2876.0,
+      "price": 87100,
+      "change_value": 9600,
+      "change_pct": 12.39,
+      "volume": 3174596,
+      "trading_value_okrw": 2902.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 28.8,
+      "score": 28.3,
       "rank": 1
     },
     {
       "code": "100790",
       "name": "미래에셋벤처투자",
       "market": "KOSDAQ",
-      "price": 27900,
-      "change_value": 3450,
-      "change_pct": 14.11,
-      "volume": 4355985,
-      "trading_value_okrw": 1172.0,
+      "price": 28050,
+      "change_value": 3600,
+      "change_pct": 14.72,
+      "volume": 4554377,
+      "trading_value_okrw": 1228.0,
       "sector1": "금융",
       "sector2": "우주",
       "sector": "우주",
-      "score": 21.5,
+      "score": 22.4,
       "rank": 2
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 386000,
-      "change_value": 6500,
-      "change_pct": 1.71,
-      "volume": 613357,
-      "trading_value_okrw": 2414.0,
+      "price": 387000,
+      "change_value": 7500,
+      "change_pct": 1.98,
+      "volume": 617692,
+      "trading_value_okrw": 2431.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 14.5,
+      "score": 14.7,
       "rank": 3
     },
     {
@@ -102,8 +108,8 @@
       "price": 299500,
       "change_value": 4000,
       "change_pct": 1.35,
-      "volume": 789624,
-      "trading_value_okrw": 2419.0,
+      "volume": 795237,
+      "trading_value_okrw": 2436.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
@@ -114,31 +120,46 @@
       "code": "086520",
       "name": "에코프로",
       "market": "KOSDAQ",
-      "price": 78700,
-      "change_value": 5100,
-      "change_pct": 6.93,
-      "volume": 1603837,
-      "trading_value_okrw": 1234.0,
+      "price": 78800,
+      "change_value": 5200,
+      "change_pct": 7.07,
+      "volume": 1626696,
+      "trading_value_okrw": 1252.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 13.9,
+      "score": 14.0,
       "rank": 5
     },
     {
       "code": "178320",
       "name": "서진시스템",
       "market": "KOSDAQ",
-      "price": 36700,
-      "change_value": 1550,
-      "change_pct": 4.41,
-      "volume": 3211528,
-      "trading_value_okrw": 1154.0,
+      "price": 36900,
+      "change_value": 1750,
+      "change_pct": 4.98,
+      "volume": 3248272,
+      "trading_value_okrw": 1167.0,
       "sector1": "통신",
       "sector2": "",
       "sector": "통신",
-      "score": 11.4,
+      "score": 11.9,
       "rank": 6
+    },
+    {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "market": "KOSPI",
+      "price": 58100,
+      "change_value": 900,
+      "change_pct": 1.57,
+      "volume": 1888673,
+      "trading_value_okrw": 1131.0,
+      "sector1": "에너지",
+      "sector2": "",
+      "sector": "에너지",
+      "score": 8.0,
+      "rank": 7
     }
   ]
 }

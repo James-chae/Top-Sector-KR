@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-30",
-    "generated_at_kst": "2026-12-30 11:36:26",
+    "generated_at_kst": "2026-12-30 11:41:26",
     "mode": "intraday",
     "session_state": "intraday",
     "leader_count": 8,
     "sector_count": 5,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 41.2",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 42.8",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,33 +26,33 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 41.2,
+      "score": 42.8,
       "leaders": 3,
-      "avg_change_pct": 6.57
+      "avg_change_pct": 6.31
     },
     {
       "sector": "우주",
-      "score": 28.9,
+      "score": 29.0,
       "leaders": 1,
-      "avg_change_pct": 11.86
+      "avg_change_pct": 12.07
     },
     {
       "sector": "2차전지",
       "score": 28.4,
       "leaders": 2,
-      "avg_change_pct": 7.01
+      "avg_change_pct": 6.98
     },
     {
       "sector": "통신",
-      "score": 20.3,
+      "score": 19.9,
       "leaders": 1,
-      "avg_change_pct": 3.98
+      "avg_change_pct": 3.56
     },
     {
       "sector": "에너지",
-      "score": 16.1,
+      "score": 15.8,
       "leaders": 1,
-      "avg_change_pct": 1.4
+      "avg_change_pct": 1.22
     }
   ],
   "leaders": [
@@ -60,46 +60,61 @@
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 85900,
-      "change_value": 8400,
-      "change_pct": 10.84,
-      "volume": 3323888,
-      "trading_value_okrw": 3031.0,
+      "price": 86400,
+      "change_value": 8900,
+      "change_pct": 11.48,
+      "volume": 3332339,
+      "trading_value_okrw": 3038.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 25.5,
+      "score": 26.0,
       "rank": 1
     },
     {
       "code": "100790",
       "name": "미래에셋벤처투자",
       "market": "KOSDAQ",
-      "price": 27350,
-      "change_value": 2900,
-      "change_pct": 11.86,
-      "volume": 5068749,
-      "trading_value_okrw": 1370.0,
+      "price": 27400,
+      "change_value": 2950,
+      "change_pct": 12.07,
+      "volume": 5083409,
+      "trading_value_okrw": 1374.0,
       "sector1": "금융",
       "sector2": "우주",
       "sector": "우주",
-      "score": 19.4,
+      "score": 19.6,
       "rank": 2
+    },
+    {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "market": "KOSPI",
+      "price": 298500,
+      "change_value": 3000,
+      "change_pct": 1.02,
+      "volume": 870137,
+      "trading_value_okrw": 2660.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 13.2,
+      "rank": 3
     },
     {
       "code": "247540",
       "name": "에코프로비엠",
       "market": "KOSDAQ",
-      "price": 112650,
-      "change_value": 8250,
-      "change_pct": 7.9,
-      "volume": 974383,
-      "trading_value_okrw": 1079.0,
+      "price": 112600,
+      "change_value": 8200,
+      "change_pct": 7.85,
+      "volume": 978507,
+      "trading_value_okrw": 1084.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 13.1,
-      "rank": 3
+      "score": 13.0,
+      "rank": 4
     },
     {
       "code": "086520",
@@ -108,13 +123,13 @@
       "price": 78100,
       "change_value": 4500,
       "change_pct": 6.11,
-      "volume": 1787113,
-      "trading_value_okrw": 1377.0,
+      "volume": 1793233,
+      "trading_value_okrw": 1382.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
       "score": 12.8,
-      "rank": 4
+      "rank": 5
     },
     {
       "code": "032190",
@@ -123,57 +138,42 @@
       "price": 24000,
       "change_value": 1450,
       "change_pct": 6.43,
-      "volume": 4183887,
-      "trading_value_okrw": 1044.0,
+      "volume": 4193783,
+      "trading_value_okrw": 1046.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 12.3,
-      "rank": 5
+      "score": 12.2,
+      "rank": 6
     },
     {
       "code": "178320",
       "name": "서진시스템",
       "market": "KOSDAQ",
-      "price": 36550,
-      "change_value": 1400,
-      "change_pct": 3.98,
-      "volume": 3706656,
-      "trading_value_okrw": 1335.0,
+      "price": 36400,
+      "change_value": 1250,
+      "change_pct": 3.56,
+      "volume": 3716760,
+      "trading_value_okrw": 1338.0,
       "sector1": "통신",
       "sector2": "",
       "sector": "통신",
-      "score": 11.0,
-      "rank": 6
-    },
-    {
-      "code": "064400",
-      "name": "LG씨엔에스",
-      "market": "KOSPI",
-      "price": 105300,
-      "change_value": 2500,
-      "change_pct": 2.43,
-      "volume": 1330369,
-      "trading_value_okrw": 1417.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 9.2,
+      "score": 10.6,
       "rank": 7
     },
     {
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 58000,
-      "change_value": 800,
-      "change_pct": 1.4,
-      "volume": 1936448,
-      "trading_value_okrw": 1159.0,
+      "price": 57900,
+      "change_value": 700,
+      "change_pct": 1.22,
+      "volume": 1940306,
+      "trading_value_okrw": 1161.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
-      "score": 7.2,
+      "score": 6.9,
       "rank": 8
     }
   ]

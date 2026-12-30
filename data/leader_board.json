@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-30",
-    "generated_at_kst": "2026-12-30 09:06:28",
+    "generated_at_kst": "2026-12-30 09:11:27",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 3,
-    "sector_count": 2,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 33.9",
+    "leader_count": 1,
+    "sector_count": 1,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 24.6",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,62 +26,26 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 33.9,
-      "leaders": 2,
-      "avg_change_pct": 8.19
-    },
-    {
-      "sector": "에너지",
-      "score": 23.8,
+      "score": 24.6,
       "leaders": 1,
-      "avg_change_pct": 3.15
+      "avg_change_pct": 4.74
     }
   ],
   "leaders": [
     {
-      "code": "032190",
-      "name": "다우데이타",
-      "market": "KOSDAQ",
-      "price": 25250,
-      "change_value": 2700,
-      "change_pct": 11.97,
-      "volume": 3097227,
-      "trading_value_okrw": 777.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 25.9,
-      "rank": 1
-    },
-    {
-      "code": "229640",
-      "name": "LS에코에너지",
-      "market": "KOSPI",
-      "price": 59000,
-      "change_value": 1800,
-      "change_pct": 3.15,
-      "volume": 1380940,
-      "trading_value_okrw": 834.0,
-      "sector1": "에너지",
-      "sector2": "",
-      "sector": "에너지",
-      "score": 15.7,
-      "rank": 2
-    },
-    {
       "code": "018260",
       "name": "삼성에스디에스",
       "market": "KOSPI",
-      "price": 308500,
-      "change_value": 13000,
-      "change_pct": 4.4,
-      "volume": 236639,
-      "trading_value_okrw": 716.0,
+      "price": 309500,
+      "change_value": 14000,
+      "change_pct": 4.74,
+      "volume": 333025,
+      "trading_value_okrw": 1015.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 14.0,
-      "rank": 3
+      "score": 16.1,
+      "rank": 1
     }
   ]
 }

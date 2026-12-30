@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-30",
-    "generated_at_kst": "2026-12-30 10:21:27",
+    "generated_at_kst": "2026-12-30 10:26:27",
     "mode": "intraday",
     "session_state": "intraday",
-    "leader_count": 5,
-    "sector_count": 3,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 44.8",
+    "leader_count": 6,
+    "sector_count": 4,
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 44.5",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,21 +26,27 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 44.8,
+      "score": 44.5,
       "leaders": 3,
-      "avg_change_pct": 5.6
+      "avg_change_pct": 5.33
     },
     {
       "sector": "2차전지",
-      "score": 21.0,
+      "score": 22.7,
       "leaders": 1,
-      "avg_change_pct": 5.84
+      "avg_change_pct": 7.2
+    },
+    {
+      "sector": "통신",
+      "score": 19.8,
+      "leaders": 1,
+      "avg_change_pct": 4.84
     },
     {
       "sector": "에너지",
       "score": 16.9,
       "leaders": 1,
-      "avg_change_pct": 1.57
+      "avg_change_pct": 1.66
     }
   ],
   "leaders": [
@@ -51,73 +57,88 @@
       "price": 87400,
       "change_value": 9900,
       "change_pct": 12.77,
-      "volume": 2973487,
-      "trading_value_okrw": 2728.0,
+      "volume": 3001496,
+      "trading_value_okrw": 2752.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 29.3,
+      "score": 29.1,
       "rank": 1
-    },
-    {
-      "code": "018260",
-      "name": "삼성에스디에스",
-      "market": "KOSPI",
-      "price": 302000,
-      "change_value": 6500,
-      "change_pct": 2.2,
-      "volume": 734468,
-      "trading_value_okrw": 2254.0,
-      "sector1": "IT서비스",
-      "sector2": "",
-      "sector": "IT서비스",
-      "score": 15.3,
-      "rank": 2
     },
     {
       "code": "053800",
       "name": "안랩",
       "market": "KOSDAQ",
-      "price": 386500,
-      "change_value": 7000,
-      "change_pct": 1.84,
-      "volume": 584510,
-      "trading_value_okrw": 2303.0,
+      "price": 386000,
+      "change_value": 6500,
+      "change_pct": 1.71,
+      "volume": 590426,
+      "trading_value_okrw": 2326.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 15.2,
+      "score": 14.9,
+      "rank": 2
+    },
+    {
+      "code": "018260",
+      "name": "삼성에스디에스",
+      "market": "KOSPI",
+      "price": 300000,
+      "change_value": 4500,
+      "change_pct": 1.52,
+      "volume": 762199,
+      "trading_value_okrw": 2337.0,
+      "sector1": "IT서비스",
+      "sector2": "",
+      "sector": "IT서비스",
+      "score": 14.8,
       "rank": 3
     },
     {
       "code": "086520",
       "name": "에코프로",
       "market": "KOSDAQ",
-      "price": 77900,
-      "change_value": 4300,
-      "change_pct": 5.84,
-      "volume": 1382830,
-      "trading_value_okrw": 1060.0,
+      "price": 78900,
+      "change_value": 5300,
+      "change_pct": 7.2,
+      "volume": 1448865,
+      "trading_value_okrw": 1112.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 12.3,
+      "score": 13.9,
       "rank": 4
+    },
+    {
+      "code": "178320",
+      "name": "서진시스템",
+      "market": "KOSDAQ",
+      "price": 36850,
+      "change_value": 1700,
+      "change_pct": 4.84,
+      "volume": 2805643,
+      "trading_value_okrw": 1004.0,
+      "sector1": "통신",
+      "sector2": "",
+      "sector": "통신",
+      "score": 11.3,
+      "rank": 5
     },
     {
       "code": "229640",
       "name": "LS에코에너지",
       "market": "KOSPI",
-      "price": 58100,
-      "change_value": 900,
-      "change_pct": 1.57,
-      "volume": 1773125,
-      "trading_value_okrw": 1065.0,
+      "price": 58150,
+      "change_value": 950,
+      "change_pct": 1.66,
+      "volume": 1780054,
+      "trading_value_okrw": 1069.0,
       "sector1": "에너지",
       "sector2": "",
       "sector": "에너지",
       "score": 8.2,
-      "rank": 5
+      "rank": 6
     }
   ]
 }

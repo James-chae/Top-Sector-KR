@@ -1,12 +1,12 @@
 {
   "meta": {
     "trade_date": "2026-12-30",
-    "generated_at_kst": "2026-12-30 12:01:31",
+    "generated_at_kst": "2026-12-30 12:02:00",
     "mode": "intraday",
     "session_state": "intraday",
     "leader_count": 8,
     "sector_count": 5,
-    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 40.4",
+    "market_bias": "IT서비스 중심 강세 / 상위섹터 점수 40.5",
     "filtered_etf": "ETF 제외 적용",
     "excluded_outliers": [],
     "source_status": "score_leaders_from_market_raw_real",
@@ -26,9 +26,9 @@
   "top_sectors": [
     {
       "sector": "IT서비스",
-      "score": 40.4,
+      "score": 40.5,
       "leaders": 3,
-      "avg_change_pct": 5.62
+      "avg_change_pct": 5.76
     },
     {
       "sector": "우주",
@@ -38,9 +38,9 @@
     },
     {
       "sector": "2차전지",
-      "score": 27.9,
+      "score": 27.8,
       "leaders": 2,
-      "avg_change_pct": 6.57
+      "avg_change_pct": 6.47
     },
     {
       "sector": "바이오",
@@ -50,9 +50,9 @@
     },
     {
       "sector": "통신",
-      "score": 20.3,
+      "score": 20.4,
       "leaders": 1,
-      "avg_change_pct": 4.13
+      "avg_change_pct": 4.27
     }
   ],
   "leaders": [
@@ -60,15 +60,15 @@
       "code": "263860",
       "name": "지니언스",
       "market": "KOSDAQ",
-      "price": 84000,
-      "change_value": 6500,
-      "change_pct": 8.39,
-      "volume": 3495093,
-      "trading_value_okrw": 3176.0,
+      "price": 84400,
+      "change_value": 6900,
+      "change_pct": 8.9,
+      "volume": 3496766,
+      "trading_value_okrw": 3177.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 22.8,
+      "score": 23.2,
       "rank": 1
     },
     {
@@ -78,8 +78,8 @@
       "price": 27650,
       "change_value": 3200,
       "change_pct": 13.09,
-      "volume": 5158798,
-      "trading_value_okrw": 1394.0,
+      "volume": 5161075,
+      "trading_value_okrw": 1395.0,
       "sector1": "금융",
       "sector2": "우주",
       "sector": "우주",
@@ -93,8 +93,8 @@
       "price": 261500,
       "change_value": 28500,
       "change_pct": 12.23,
-      "volume": 433622,
-      "trading_value_okrw": 1067.0,
+      "volume": 433855,
+      "trading_value_okrw": 1068.0,
       "sector1": "바이오",
       "sector2": "",
       "sector": "바이오",
@@ -105,15 +105,15 @@
       "code": "247540",
       "name": "에코프로비엠",
       "market": "KOSDAQ",
-      "price": 112300,
-      "change_value": 7900,
-      "change_pct": 7.57,
-      "volume": 1012759,
-      "trading_value_okrw": 1122.0,
+      "price": 112100,
+      "change_value": 7700,
+      "change_pct": 7.38,
+      "volume": 1013281,
+      "trading_value_okrw": 1123.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
-      "score": 12.6,
+      "score": 12.4,
       "rank": 4
     },
     {
@@ -123,8 +123,8 @@
       "price": 77700,
       "change_value": 4100,
       "change_pct": 5.57,
-      "volume": 1844153,
-      "trading_value_okrw": 1421.0,
+      "volume": 1846169,
+      "trading_value_okrw": 1423.0,
       "sector1": "2차전지",
       "sector2": "",
       "sector": "2차전지",
@@ -138,42 +138,42 @@
       "price": 24000,
       "change_value": 1450,
       "change_pct": 6.43,
-      "volume": 4216842,
+      "volume": 4217215,
       "trading_value_okrw": 1051.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 12.0,
+      "score": 11.9,
       "rank": 6
     },
     {
       "code": "178320",
       "name": "서진시스템",
       "market": "KOSDAQ",
-      "price": 36600,
-      "change_value": 1450,
-      "change_pct": 4.13,
-      "volume": 3797598,
+      "price": 36650,
+      "change_value": 1500,
+      "change_pct": 4.27,
+      "volume": 3799126,
       "trading_value_okrw": 1368.0,
       "sector1": "통신",
       "sector2": "",
       "sector": "통신",
-      "score": 10.9,
+      "score": 11.0,
       "rank": 7
     },
     {
       "code": "064400",
       "name": "LG씨엔에스",
       "market": "KOSPI",
-      "price": 104900,
-      "change_value": 2100,
-      "change_pct": 2.04,
-      "volume": 1375946,
-      "trading_value_okrw": 1465.0,
+      "price": 104800,
+      "change_value": 2000,
+      "change_pct": 1.95,
+      "volume": 1379927,
+      "trading_value_okrw": 1469.0,
       "sector1": "IT서비스",
       "sector2": "",
       "sector": "IT서비스",
-      "score": 8.6,
+      "score": 8.5,
       "rank": 8
     }
   ]
